@@ -1,0 +1,572 @@
+{
+  "id": "post_2",
+  "kind": "post",
+  "level": "B2",
+  "listening": [
+    {
+      "level": "B2",
+      "selection_type": "dialogue",
+      "title": "Adaptación escolar y bienestar emocional",
+      "speakers": [
+        {
+          "name": "Dra. Sofía Morales",
+          "role": "Consejera escolar"
+        },
+        {
+          "name": "Profesor Esteban Gómez",
+          "role": "Maestro de quinto grado"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Profesor Esteban Gómez",
+          "text": "Hola, Sofía, gracias por recibirme hoy. Quería consultarte sobre Mateo, el alumno que llegó recientemente de Monterrey a mi clase de quinto grado."
+        },
+        {
+          "speaker": "Dra. Sofía Morales",
+          "text": "Claro que sí, Esteban. He estado revisando su expediente académico y su evaluación inicial. ¿Qué has observado en el aula que te preocupe?"
+        },
+        {
+          "speaker": "Profesor Esteban Gómez",
+          "text": "Bueno, académicamente es muy competente en matemáticas, pero noto un aislamiento profundo desde que comenzó el programa de doble inmersión."
+        },
+        {
+          "speaker": "Dra. Sofía Morales",
+          "text": "Eso es comprensible considerando que se enfrenta a una transición drástica, no solo geográfica sino también lingüística."
+        },
+        {
+          "speaker": "Profesor Esteban Gómez",
+          "text": "Lo sé, aunque sus padres me comentaron que en México era un niño sumamente sociable y participativo."
+        },
+        {
+          "speaker": "Dra. Sofía Morales",
+          "text": "El choque cultural y la mudanza suelen alterar la confianza de los estudiantes, manifestándose a veces como timidez extrema."
+        },
+        {
+          "speaker": "Profesor Esteban Gómez",
+          "text": "Exactamente. Lo que más me inquieta es que durante los trabajos en equipo prefiere permanecer en silencio y apenas interactúa con sus compañeros."
+        },
+        {
+          "speaker": "Dra. Sofía Morales",
+          "text": "Muchos niños experimentan un periodo de silencio funcional cuando se integran a un nuevo entorno bilingüe. No debemos apresurarnos a etiquetarlo."
+        },
+        {
+          "speaker": "Profesor Esteban Gómez",
+          "text": "Tienes razón, temo que su autoestima académica se vea afectada si no intervenimos de manera oportuna y adecuada."
+        },
+        {
+          "speaker": "Dra. Sofía Morales",
+          "text": "Te sugiero que implementemos dinámicas de aprendizaje cooperativo con roles muy estructurados para que se sienta seguro participando."
+        },
+        {
+          "speaker": "Profesor Esteban Gómez",
+          "text": "Me parece una estrategia excelente. ¿Crees que convendría convocar a una junta presencial con sus padres esta misma semana?"
+        },
+        {
+          "speaker": "Dra. Sofía Morales",
+          "text": "Primero me gustaría que recopiles más observaciones durante las próximas clases y, si persiste esta actitud, los citaremos el próximo lunes."
+        }
+      ],
+      "questions": [
+        {
+          "question": "¿Qué aspecto académico destaca el profesor Esteban Gómez sobre Mateo?",
+          "options": [
+            "Sobresale en las clases de arte.",
+            "Tiene dificultades severas con la lectura.",
+            "Es muy competente en matemáticas.",
+            "Domina perfectamente el idioma inglés."
+          ],
+          "answer": "Es muy competente en matemáticas.",
+          "explanation": "El profesor menciona directamente que el alumno es muy competente en matemáticas a pesar de su aislamiento.",
+          "explanation_english": "The teacher directly mentions that the student is very competent in mathematics despite his isolation."
+        },
+        {
+          "question": "¿Cuál es el contexto principal de esta conversación?",
+          "options": [
+            "La planeación de una excursión escolar internacional.",
+            "La evaluación del rendimiento de un estudiante recién llegado en una escuela elemental.",
+            "Una queja formal sobre la falta de apoyo administrativo.",
+            "Una discusión sobre el presupuesto escolar para materiales bilingües."
+          ],
+          "answer": "La evaluación del rendimiento de un estudiante recién llegado en una escuela elemental.",
+          "explanation": "La conversación gira en torno a la adaptación y el comportamiento en el aula de un alumno que se mudó recientemente.",
+          "explanation_english": "The conversation revolves around the adaptation and classroom behavior of a student who recently moved."
+        },
+        {
+          "question": "¿Qué medida inmediata se decide tomar respecto a los padres de Mateo?",
+          "options": [
+            "Esperar y recopilar más observaciones antes de citarlos.",
+            "Llamarlos inmediatamente esa misma tarde.",
+            "Enviarles un reporte escrito por correo postal.",
+            "Visitar su domicilio para evaluar su entorno familiar."
+          ],
+          "answer": "Esperar y recopilar más observaciones antes de citarlos.",
+          "explanation": "La consejera le pide al maestro que recopile más observaciones antes de convocar a una junta con los padres.",
+          "explanation_english": "The counselor asks the teacher to gather more observations before calling a meeting with the parents."
+        },
+        {
+          "question": "¿Qué actitud demuestra la consejera Sofía Morales al analizar la situación de Mateo?",
+          "options": [
+            "Alarma ante un posible trastorno de aprendizaje irreversible.",
+            "Prudencia y comprensión hacia el proceso de transición del estudiante.",
+            "Frustración por la falta de cooperación de la familia.",
+            "Indiferencia ante las preocupaciones expresadas por el docente."
+          ],
+          "answer": "Prudencia y comprensión hacia el proceso de transición del estudiante.",
+          "explanation": "La consejera calma al maestro explicando que se trata de un periodo de transición normal y pide no apresurarse a etiquetarlo.",
+          "explanation_english": "The counselor calms the teacher by explaining that it is a normal transition period and asks not to rush into labeling him."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "the counselor and a teacher discussing a student who seems withdrawn after moving from another country",
+      "audio": "post_2_L1.mp3"
+    },
+    {
+      "level": "B2",
+      "selection_type": "narrative",
+      "title": "La victoria del esfuerzo bilingüe",
+      "speakers": [
+        {
+          "name": "Sofía Mendoza",
+          "role": "entrenadora de fútbol y maestra de educación física"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Sofía Mendoza",
+          "text": "Al principio de este año escolar en nuestra escuela primaria, las cosas en el campo de fútbol no marchaban nada bien para los Leones Bilingües. Veníamos de una racha desastrosa donde acumulamos seis derrotas consecutivas, y el ánimo de los niños estaba por los suelos. Muchos de mis alumnos de cuarto y quinto grado querían renunciar porque sentían que el esfuerzo no valía la pena. Como entrenadora y maestra, me preocupaba profundamente que esta frustración académica y deportiva afectara su confianza en las aulas del programa de doble inmersión. En lugar de regañarlos por los errores tácticos, decidí transformar nuestra estrategia pedagógica y motivacional. Empezamos a reunirnos todas las mañanas antes de las clases para desayunar juntos y hablar sobre cómo superar los obstáculos, tanto en el campo como en las matemáticas y la lectura. Insistí en que la comunicación constante en español y en inglés era nuestra mayor fortaleza para coordinar las jugadas. Poco a poco, el equipo comenzó a mostrar una cohesión admirable. Los jugadores que antes jugaban de manera aislada empezaron a pasarse el balón y a apoyarse mutuamente cuando alguien fallaba un gol. La culminación de este arduo proceso llegó el sábado pasado durante el torneo regional de distritos escolares, donde logramos remontar un marcador adverso de dos a cero contra los favoritos del torneo. Al final, no solo levantamos el trofeo de campeones, sino que vi cómo mis estudiantes recuperaron la seguridad en sí mismos, demostrando que la perseverancia y la unión bilingüe siempre dan frutos excelentes."
+        }
+      ],
+      "questions": [
+        {
+          "question": "¿Cuál fue el resultado inicial del equipo de fútbol al principio del año escolar?",
+          "options": [
+            "Renunciaron a todas las clases de deportes",
+            "Acumularon seis derrotas consecutivas",
+            "Empataron el campeonato contra los favoritos",
+            "Ganaron el torneo regional de distritos"
+          ],
+          "answer": "Acumularon seis derrotas consecutivas",
+          "explanation": "La entrenadora señala directamente que venían de una racha desastrosa donde acumularon seis derrotas consecutivas.",
+          "explanation_english": "The coach directly points out that they came from a disastrous streak where they accumulated six consecutive defeats."
+        },
+        {
+          "question": "¿Cuál es el propósito principal de este relato contado por la entrenadora?",
+          "options": [
+            "Explicar cómo el equipo superó una mala racha mediante el apoyo mutuo y la perseverancia",
+            "Describir las reglas oficiales del torneo regional de fútbol de las escuelas primarias",
+            "Criticar el bajo rendimiento académico de los estudiantes en el programa de doble inmersión",
+            "Promover la inscripción de nuevos alumnos en las clases de educación física y matemáticas"
+          ],
+          "answer": "Explicar cómo el equipo superó una mala racha mediante el apoyo mutuo y la perseverancia",
+          "explanation": "El texto relata la evolución del equipo desde sus derrotas iniciales hasta su triunfo final gracias al cambio de estrategia y actitud.",
+          "explanation_english": "The text relates the evolution of the team from its initial defeats to its final triumph thanks to the change in strategy and attitude."
+        },
+        {
+          "question": "¿Qué se puede inferir sobre el impacto de las reuniones matutinas en el equipo?",
+          "options": [
+            "Generaron más frustración entre los niños de cuarto y quinto grado",
+            "Mejoraron la confianza de los estudiantes tanto en el deporte como en la escuela",
+            "Provocaron que los alumnos dejaran de asistir a las clases de matemáticas",
+            "Hicieron que los jugadores dependieran exclusivamente del inglés para comunicarse"
+          ],
+          "answer": "Mejoraron la confianza de los estudiantes tanto en el deporte como en la escuela",
+          "explanation": "La entrenadora menciona que las reuniones buscaban superar obstáculos tanto en el campo como en las aulas para recuperar su confianza.",
+          "explanation_english": "The coach mentions that the meetings sought to overcome obstacles both on the field and in the classrooms to regain their confidence."
+        },
+        {
+          "question": "¿Cómo utilizó la entrenadora el bilingüismo durante la crisis del equipo?",
+          "options": [
+            "Como una herramienta fundamental para fortalecer la comunicación y coordinación de los jugadores",
+            "Como una distracción para que los niños olvidaran las derrotas acumuladas",
+            "Como un requisito obligatorio impuesto por la administración para evitar sanciones",
+            "Como un castigo para los alumnos que no cumplían con las reglas tácticas"
+          ],
+          "answer": "Como una herramienta fundamental para fortalecer la comunicación y coordinación de los jugadores",
+          "explanation": "La oradora insiste en que la comunicación constante en español y en inglés fue su mayor fortaleza para coordinar las jugadas.",
+          "explanation_english": "The speaker insists that constant communication in Spanish and English was their greatest strength to coordinate the plays."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "a coach recounting how the school soccer team overcame a losing season",
+      "audio": "post_2_L2.mp3"
+    },
+    {
+      "level": "B2",
+      "selection_type": "informational",
+      "title": "Los Dinosaurios de Tejas",
+      "speakers": [
+        {
+          "name": "Lucía Ramírez",
+          "role": "Guía del museo"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Lucía Ramírez",
+          "text": "Muy buenos días a todos los estudiantes y maestros de la escuela elemental que nos visitan hoy. Me llamo Lucía Ramírez y tengo el gran placer de ser su guía en este museo de historia natural. El propósito de nuestra visita guiada por la sala de paleontología es explorar la fascinante historia de los dinosaurios que alguna vez habitaron el estado de Tejas. Hace millones de años, durante el periodo Cretácico, gran parte de lo que hoy conocemos como Tejas estaba cubierto por un mar interior poco profundo y vastas llanuras costeras llenas de vegetación exuberante. Este entorno único permitió que una gran variedad de especies prosperara y dejara un registro fósil excepcionalmente rico, especialmente a lo largo de lo que hoy es el río Paluxy. Entre los descubrimientos más notables en nuestra región se encuentra el Sauroposeidon, uno de los dinosaurios más altos que jamás haya existido. Con un cuello tan largo que alcanzaba las copas de los árboles más altos, este gigantesco herbívoro dominaba el paisaje. Además de los gigantes herbívoros, Tejas fue el hogar de temibles depredadores como el Acrocanthosaurus, un pariente cercano del famoso Tiranosaurio rex, que patrullaba las zonas boscosas en busca de presas. Uno de los aspectos más emocionantes de nuestras excavaciones locales es el hallazgo de rastros fósiles o icnitas. Estos rastros nos muestran cómo interactuaban los dinosaurios carnívoros y herbívoros, permitiendo a los científicos reconstruir escenas de persecución y comportamiento social con sorprendente detalle. Es fundamental que nosotros, como comunidad educativa, valoremos este patrimonio paleontológico para que las futuras generaciones sigan protegiéndolo. Espero que al finalizar este recorrido, cada uno de ustedes se lleve una nueva apreciación por la riqueza prehistórica que yace bajo nuestros pies aquí en Tejas."
+        }
+      ],
+      "questions": [
+        {
+          "question": "¿Qué característica geográfica cubría gran parte de Tejas durante el periodo Cretácico?",
+          "options": [
+            "Un desierto árido con escasa vegetación",
+            "Un mar interior poco profundo y llanuras costeras",
+            "Montañas nevadas y profundos valles fluviales",
+            "Una selva tropical densa y montañosa"
+          ],
+          "answer": "Un mar interior poco profundo y llanuras costeras",
+          "explanation": "La guía menciona explícitamente que durante el periodo Cretácico gran parte de Tejas estaba cubierto por un mar interior poco profundo y vastas llanuras costeras.",
+          "explanation_english": "The guide explicitly mentions that during the Cretaceous period a large part of Texas was covered by a shallow inland sea and vast coastal plains."
+        },
+        {
+          "question": "¿Cuál es el tema principal de la presentación de la guía?",
+          "options": [
+            "La historia y la variedad de los dinosaurios que habitaron Tejas",
+            "Los peligros de los depredadores en los bosques antiguos",
+            "La evolución del clima en el continente americano",
+            "Las técnicas modernas de excavación de fósiles marinos"
+          ],
+          "answer": "La historia y la variedad de los dinosaurios que habitaron Tejas",
+          "explanation": "Todo el discurso se centra en presentar a los estudiantes la historia de los dinosaurios que vivieron en Tejas, mencionando especies específicas y su entorno.",
+          "explanation_english": "The entire speech focuses on presenting the history of dinosaurs that lived in Texas to the students, mentioning specific species and their environment."
+        },
+        {
+          "question": "¿Qué se puede inferir acerca de la importancia de los rastros fósiles encontrados en el río Paluxy?",
+          "options": [
+            "Indican que el clima de Tejas era extremadamente frío durante todo el año",
+            "Prueban que los depredadores evitaban las zonas costeras",
+            "Demuestran que los dinosaurios herbívoros siempre viajaban solos",
+            "Permiten a los científicos comprender mejor el comportamiento y la interacción entre diferentes especies"
+          ],
+          "answer": "Permiten a los científicos comprender mejor el comportamiento y la interacción entre diferentes especies",
+          "explanation": "La guía señala que las icnitas muestran cómo interactuaban los carnívoros y herbívoros, ayudando a reconstruir escenas de persecución y comportamiento social.",
+          "explanation_english": "The guide points out that trackways show how carnivores and herbivores interacted, helping to reconstruct scenes of pursuit and social behavior."
+        },
+        {
+          "question": "¿Con qué propósito principal la oradora menciona al Sauroposeidon y al Acrocanthosaurus?",
+          "options": [
+            "Para explicar cómo se formaron los ríos modernos en el estado",
+            "Para convencer a los estudiantes de que busquen fósiles por su cuenta",
+            "Para demostrar que los herbívoros eran más peligrosos que los carnívoros",
+            "Para ilustrar la diversidad de especies gigantescas y depredadoras que poblaron la región"
+          ],
+          "answer": "Para ilustrar la diversidad de especies gigantescas y depredadoras que poblaron la región",
+          "explanation": "La guía utiliza estos dos ejemplos específicos para destacar tanto a los grandes herbívoros como al depredador principal que dominaban el paisaje tejano prehistórico.",
+          "explanation_english": "The guide uses these two specific examples to highlight both the large herbivores and the main predator that dominated the prehistoric Texas landscape."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "a museum guide's talk about the dinosaurs that lived in Texas",
+      "audio": "post_2_L3.mp3"
+    }
+  ],
+  "reading": [
+    {
+      "topic": "human capital and the economic value of education",
+      "passage": "El concepto de capital humano ha ganado una relevancia considerable en los debates económicos y de desarrollo en las últimas décadas. Lejos de ser una mera acumulación de conocimientos o habilidades, el capital humano se refiere al conjunto de atributos, destrezas y competencias que poseen los individuos y que contribuyen a su productividad y, por ende, al crecimiento económico de una sociedad. Invertir en capital humano implica destinar recursos a la educación, la formación profesional, la salud y otras áreas que mejoran la capacidad de las personas para generar valor.\n\nLa educación, en particular, es uno de los pilares fundamentales del desarrollo del capital humano. Un sistema educativo sólido no solo imparte conocimientos teóricos, sino que también fomenta el pensamiento crítico, la creatividad y la capacidad de resolución de problemas. Estos atributos son esenciales en un mercado laboral cada vez más dinámico y tecnificado, donde la adaptabilidad y la innovación son claves para el éxito. Los países que priorizan la inversión en educación tienden a experimentar mayores tasas de crecimiento económico, una reducción de la desigualdad y una mejora general en la calidad de vida de sus ciudadanos.\n\nSin embargo, la relación entre educación y valor económico no es lineal ni automática. La calidad de la educación y su pertinencia con las demandas del mercado son factores cruciales. Una formación desfasada o de baja calidad puede generar un desajuste entre las habilidades adquiridas y las necesidades del sector productivo, limitando así el retorno de la inversión. Por ello, es imperativo que las políticas educativas se alineen con las estrategias de desarrollo económico, asegurando que los programas de estudio preparen a los estudiantes para los desafíos y oportunidades del futuro.\n\nAdemás de la educación formal, la formación continua y el aprendizaje a lo largo de la vida son componentes vitales del capital humano en la era actual. La rápida obsolescencia de conocimientos y tecnologías exige que los trabajadores actualicen constantemente sus competencias. Las empresas y los gobiernos que promueven una cultura de aprendizaje continuo no solo impulsan la productividad individual, sino que también fortalecen la competitividad de sus economías a nivel global. En definitiva, el capital humano, nutrido por una educación de calidad y un compromiso con el aprendizaje, representa uno de los activos más valiosos y estratégicos para cualquier nación que aspire al progreso sostenible.",
+      "questions": [
+        {
+          "question": "¿Cuál es la idea central del texto?",
+          "type": "main idea",
+          "options": [
+            "La formación continua es más importante que la educación formal para adaptarse a un mercado laboral en constante cambio.",
+            "La importancia de la educación como principal motor del crecimiento económico.",
+            "El capital humano, entendido como el conjunto de capacidades individuales potenciadas por la educación y el aprendizaje continuo, es un activo fundamental para el desarrollo económico y social.",
+            "La necesidad de alinear las políticas educativas con las demandas del mercado laboral para maximizar el retorno de la inversión."
+          ],
+          "answer": "El capital humano, entendido como el conjunto de capacidades individuales potenciadas por la educación y el aprendizaje continuo, es un activo fundamental para el desarrollo económico y social.",
+          "explanation": "La opción C resume de manera integral la idea principal del texto, que conecta el concepto de capital humano con la educación, el aprendizaje continuo y su impacto en el desarrollo económico y social, tal como se expone a lo largo de los párrafos."
+        },
+        {
+          "question": "¿Qué se puede inferir acerca de la relación entre la inversión en educación y el crecimiento económico según el texto?",
+          "type": "inference",
+          "options": [
+            "La inversión en salud es un factor más determinante para el crecimiento económico que la inversión en educación.",
+            "El crecimiento económico es un resultado exclusivo de la innovación tecnológica, no de la inversión educativa.",
+            "Toda inversión en educación garantiza un crecimiento económico inmediato y proporcional.",
+            "Los países que invierten en educación de calidad suelen obtener beneficios económicos y sociales significativos, aunque la efectividad depende de factores como la pertinencia de la formación."
+          ],
+          "answer": "Los países que invierten en educación de calidad suelen obtener beneficios económicos y sociales significativos, aunque la efectividad depende de factores como la pertinencia de la formación.",
+          "explanation": "El texto menciona que \"Los países que priorizan la inversión en educación tienden a experimentar mayores tasas de crecimiento económico, una reducción de la desigualdad y una mejora general en la calidad de vida\" (párrafo 2), pero también advierte que \"la relación entre educación y valor económico no es lineal ni automática\" y que \"La calidad de la educación y su pertinencia con las demandas del mercado son factores cruciales\" (párrafo 3). Esto permite inferir que la inversión es beneficiosa, pero no garantizada ni lineal, y depende de la calidad y pertinencia."
+        },
+        {
+          "question": "Según el autor, ¿cuál es la función principal de la educación en el desarrollo del capital humano?",
+          "type": "interpretation",
+          "options": [
+            "Preparar a los estudiantes exclusivamente para los trabajos manuales y técnicos.",
+            "Asegurar la memorización de datos para exámenes estandarizados.",
+            "Proporcionar una base de conocimientos teóricos generalistas.",
+            "Fomentar el pensamiento crítico, la creatividad y la capacidad de resolver problemas, además de impartir conocimientos."
+          ],
+          "answer": "Fomentar el pensamiento crítico, la creatividad y la capacidad de resolver problemas, además de impartir conocimientos.",
+          "explanation": "El segundo párrafo establece explícitamente que \"Un sistema educativo sólido no solo imparte conocimientos teóricos, sino que también fomenta el pensamiento crítico, la creatividad y la capacidad de resolución de problemas.\" Esta afirmación describe la función principal de la educación en el contexto del desarrollo del capital humano según el texto."
+        },
+        {
+          "question": "¿Qué sugiere el autor al afirmar que la relación entre educación y valor económico \"no es lineal ni automática\"?",
+          "type": "interpretation",
+          "options": [
+            "Que los sistemas educativos actuales son ineficientes y no generan valor.",
+            "Que existen otros factores además de la simple adquisición de conocimientos que influyen en el impacto económico de la educación.",
+            "Que el mercado laboral no valora la educación superior.",
+            "Que la educación es irrelevante para la economía."
+          ],
+          "answer": "Que existen otros factores además de la simple adquisición de conocimientos que influyen en el impacto económico de la educación.",
+          "explanation": "Esta frase, seguida por la mención de la \"calidad de la educación y su pertinencia con las demandas del mercado\" (párrafo 3), indica que la mera posesión de educación no es suficiente. Se requieren otros elementos, como la calidad y la aplicabilidad de los conocimientos, para que se traduzca en valor económico."
+        },
+        {
+          "question": "¿Cuál es el propósito principal del texto?",
+          "type": "purpose",
+          "options": [
+            "Criticar las políticas educativas actuales en países desarrollados.",
+            "Argumentar a favor de la eliminación de la educación formal en favor de la formación en el trabajo.",
+            "Explicar en detalle los diferentes tipos de capital humano existentes.",
+            "Promover la inversión en sistemas educativos de alta calidad y el aprendizaje continuo como estrategias de desarrollo económico."
+          ],
+          "answer": "Promover la inversión en sistemas educativos de alta calidad y el aprendizaje continuo como estrategias de desarrollo económico.",
+          "explanation": "El texto expone la importancia del capital humano y la educación como motores del crecimiento económico, destacando la necesidad de calidad, pertinencia y aprendizaje continuo. El tono y el contenido sugieren un esfuerzo por concienciar y abogar por estas inversiones como estrategias de desarrollo, lo que se alinea con el propósito de promoción."
+        }
+      ]
+    },
+    {
+      "topic": "the revitalization of indigenous languages in Latin America",
+      "passage": "La revitalización de las lenguas indígenas en América Latina es un proceso complejo y multifacético que ha ganado impulso en las últimas décadas. Históricamente, muchas de estas lenguas han sufrido un declive severo debido a políticas de asimilación forzada, la discriminación social y la influencia dominante de las lenguas europeas, principalmente el español y el portugués. Sin embargo, un creciente reconocimiento de la diversidad cultural y lingüística ha impulsado esfuerzos concertados para preservar y revitalizar estas ricas herencias.\n\nUno de los pilares fundamentales de esta revitalización es la educación. Iniciativas como la educación bilingüe intercultural (EBI) buscan no solo enseñar a los niños en su lengua materna, sino también integrar el conocimiento y la cosmovisión de sus comunidades en el currículo escolar. Esto implica la formación de docentes indígenas, la creación de materiales didácticos en lenguas originarias y el fomento de un orgullo identitario asociado a su idioma. A menudo, estos programas enfrentan desafíos significativos, como la falta de financiación y la resistencia a modelos educativos que se apartan de los sistemas hegemónicos.\n\nParalelamente, las tecnologías de la información y la comunicación (TIC) se han convertido en herramientas valiosas. Plataformas digitales, aplicaciones móviles y redes sociales permiten la creación de diccionarios en línea, la transcripción de narrativas orales, la organización de comunidades virtuales de hablantes y la difusión de contenidos culturales. Estas herramientas democratizan el acceso al conocimiento y facilitan la comunicación entre hablantes dispersos geográficamente, contribuyendo a la vitalidad de lenguas con un número reducido de locutores.\n\nLa participación activa de las comunidades es, sin duda, el motor principal. El liderazgo de ancianos, jóvenes y líderes comunitarios en la transmisión intergeneracional del conocimiento lingüístico y cultural es insustituible. Los rituales, las ceremonias, las canciones y las prácticas cotidianas actúan como espacios naturales para el uso y la preservación de las lenguas. El desafío reside en asegurar que estos esfuerzos sean sostenibles a largo plazo, recibiendo el apoyo institucional y social necesario para contrarrestar las presiones de la globalización y la urbanización.",
+      "questions": [
+        {
+          "question": "¿Cuál es la idea principal del texto?",
+          "type": "main idea",
+          "options": [
+            "El uso de las tecnologías de la información para la difusión de culturas indígenas.",
+            "La importancia de las lenguas indígenas en la educación bilingüe intercultural.",
+            "El papel de las comunidades en la transmisión intergeneracional del conocimiento lingüístico.",
+            "Los desafíos y estrategias actuales para la preservación y revitalización de lenguas indígenas en América Latina."
+          ],
+          "answer": "Los desafíos y estrategias actuales para la preservación y revitalización de lenguas indígenas en América Latina.",
+          "explanation": "La idea principal abarca la totalidad del texto, aludiendo a los obstáculos históricos y actuales (políticas de asimilación, discriminación, falta de financiación) y a las estrategias implementadas (educación bilingüe, TIC, participación comunitaria) que se discuten a lo largo de los párrafos."
+        },
+        {
+          "question": "Según el texto, ¿qué se puede inferir acerca de las políticas de asimilación forzada mencionadas en el primer párrafo?",
+          "type": "inference",
+          "options": [
+            "Contribuyeron significativamente a la disminución del número de hablantes de lenguas indígenas.",
+            "Su objetivo principal era la promoción de la diversidad lingüística y cultural.",
+            "Tuvieron un impacto positivo al integrar a las comunidades indígenas en la sociedad dominante.",
+            "Fueron políticas implementadas únicamente por gobiernos coloniales y nunca por estados independientes."
+          ],
+          "answer": "Contribuyeron significativamente a la disminución del número de hablantes de lenguas indígenas.",
+          "explanation": "El texto afirma que estas políticas 'han sufrido un declive severo', lo que implica que fueron perjudiciales para la supervivencia de las lenguas indígenas. Las otras opciones contradicen la información o no están respaldadas por el texto."
+        },
+        {
+          "question": "¿Cuál es el propósito del autor al mencionar las tecnologías de la información y la comunicación (TIC) en el tercer párrafo?",
+          "type": "purpose",
+          "options": [
+            "Criticar la dependencia excesiva de la tecnología en la preservación de lenguas.",
+            "Resaltar los riesgos de la digitalización para la autenticidad de las lenguas indígenas.",
+            "Demostrar que las TIC son la solución definitiva para la revitalización de lenguas minoritarias.",
+            "Explicar cómo las TIC se han convertido en herramientas útiles para apoyar los esfuerzos de revitalización lingüística."
+          ],
+          "answer": "Explicar cómo las TIC se han convertido en herramientas útiles para apoyar los esfuerzos de revitalización lingüística.",
+          "explanation": "El párrafo describe las TIC como 'herramientas valiosas' que 'permiten la creación de diccionarios en línea, la transcripción de narrativas orales, la organización de comunidades virtuales... y la difusión de contenidos culturales', lo cual apoya la idea de que se presentan como un medio de apoyo a la revitalización."
+        },
+        {
+          "question": "La afirmación \"El desafío reside en asegurar que estos esfuerzos sean sostenibles a largo plazo, recibiendo el apoyo institucional y social necesario para contrarrestar las presiones de la globalización y la urbanización\" sugiere que:",
+          "type": "interpretation",
+          "options": [
+            "La continuidad de la revitalización lingüística depende de la superación de obstáculos externos e internos y de la obtención de respaldo continuado.",
+            "La globalización y la urbanización son factores que, por sí solos, garantizan la revitalización de las lenguas.",
+            "Las comunidades indígenas ya cuentan con todo el apoyo institucional y social necesario para mantener sus lenguas vivas.",
+            "Los esfuerzos actuales de revitalización son suficientes para garantizar la supervivencia de las lenguas sin apoyo adicional."
+          ],
+          "answer": "La continuidad de la revitalización lingüística depende de la superación de obstáculos externos e internos y de la obtención de respaldo continuado.",
+          "explanation": "Esta frase final del texto señala que la sostenibilidad de los esfuerzos de revitalización está amenazada por la globalización y la urbanización, y que se necesita apoyo institucional y social para contrarrestar estas presiones. Esto implica que la continuidad depende de superar estos desafíos y recibir respaldo."
+        },
+        {
+          "question": "¿Qué se puede deducir acerca de la educación bilingüe intercultural (EBI) en el contexto del segundo párrafo?",
+          "type": "inference",
+          "options": [
+            "Su principal objetivo es la eliminación gradual de las lenguas indígenas en favor de las lenguas dominantes.",
+            "Es un modelo educativo que ha logrado un éxito rotundo y universal en toda América Latina.",
+            "Se enfoca exclusivamente en la enseñanza del español o portugués para facilitar la integración.",
+            "Enfrenta obstáculos como la falta de recursos y la resistencia a sus metodologías, a pesar de sus objetivos."
+          ],
+          "answer": "Enfrenta obstáculos como la falta de recursos y la resistencia a sus metodologías, a pesar de sus objetivos.",
+          "explanation": "El párrafo indica que la EBI busca integrar el conocimiento y la cosmovisión de las comunidades y que 'a menudo, estos programas enfrentan desafíos significativos, como la falta de financiación y la resistencia a modelos educativos que se apartan de los sistemas hegemónicos'. Esto demuestra que, a pesar de sus intenciones, enfrenta dificultades."
+        }
+      ]
+    },
+    {
+      "topic": "the Rio Grande ecosystem and its wildlife",
+      "passage": "El Río Grande, arteria vital que serpentea a lo largo de la frontera entre México y Estados Unidos, es mucho más que una simple masa de agua; constituye un ecosistema complejo y diverso, hogar de una notable variedad de flora y fauna adaptada a sus rigurosas condiciones.\n\nLa ecología del río está intrínsecamente ligada a los ciclos hidrológicos, influenciados tanto por las precipitaciones en sus cuencas de origen como por la intervención humana a través de presas y sistemas de irrigación. Estas variaciones en el flujo de agua dictan la disponibilidad de hábitats clave, como las riberas y los humedales asociados, que son esenciales para la reproducción y supervivencia de muchas especies.\n\nEntre la fauna emblemática del ecosistema del Río Grande se encuentran el jaguar (Panthera onca), cuya presencia se ha vuelto cada vez más escasa pero cuya supervivencia depende de la integridad de los corredores ecológicos que el río y sus alrededores proporcionan. Otras especies de mamíferos importantes incluyen el ocelote (Leopardus pardalis) y el pecarí de collar (Pecari tajacu), ambos adaptados a los matorrales y bosques de galería que bordean el río. Las aves migratorias utilizan el río y sus humedales como puntos de parada y anidación cruciales; especies como la garza azul (Ardea herodias) y el correlimos semipalmado (Calidris pusilla) dependen de estos hábitats para completar sus largas travesías.\n\nLa vegetación ribereña, compuesta principalmente por álamos de México (Populus fremontii var. mesae) y sauces (Salix spp.), forma un dosel protector que modera las temperaturas, previene la erosión del suelo y proporciona alimento y refugio. Sin embargo, la proliferación de especies invasoras, como el carrizo (Arundo donax), representa una seria amenaza, desplazando a la vegetación nativa y alterando la estructura del hábitat.\n\nLa salud del ecosistema del Río Grande enfrenta desafíos significativos debido a la sobreexplotación de sus recursos hídricos, la contaminación y la pérdida de hábitat. La conservación de este valioso entorno requiere esfuerzos coordinados para gestionar de manera sostenible el agua, restaurar la vegetación nativa y proteger los corredores biológicos que permiten la conectividad entre las poblaciones de vida silvestre. La preservación del Río Grande es fundamental no solo para la biodiversidad que alberga, sino también para las comunidades humanas que dependen de él.",
+      "questions": [
+        {
+          "question": "¿Cuál es la idea principal del texto?",
+          "type": "main idea",
+          "options": [
+            "El impacto de la sobreexplotación del agua en la fauna del río.",
+            "La descripción del Río Grande como un ecosistema diverso y los desafíos para su conservación.",
+            "La lucha contra las especies invasoras en la vegetación ribereña.",
+            "La importancia de las especies migratorias para el Río Grande."
+          ],
+          "answer": "La descripción del Río Grande como un ecosistema diverso y los desafíos para su conservación.",
+          "explanation": "La idea principal abarca la descripción de la biodiversidad del río y los problemas que enfrenta su conservación, tal como se detalla a lo largo de los párrafos, desde la fauna y flora hasta las amenazas y la necesidad de esfuerzos coordinados."
+        },
+        {
+          "question": "Según el texto, ¿qué se puede inferir acerca de la relación entre el flujo del agua y la vida silvestre?",
+          "type": "inference",
+          "options": [
+            "Las presas y sistemas de irrigación han mejorado la diversidad de hábitats.",
+            "Las variaciones en el caudal del río son determinantes para la existencia de hábitats esenciales.",
+            "La vida silvestre del río no depende directamente de la cantidad de agua disponible.",
+            "El aumento constante del flujo de agua beneficia a todas las especies por igual."
+          ],
+          "answer": "Las variaciones en el caudal del río son determinantes para la existencia de hábitats esenciales.",
+          "explanation": "El segundo párrafo establece que la ecología está 'intrínsecamente ligada a los ciclos hidrológicos' y que las 'variaciones en el flujo de agua dictan la disponibilidad de hábitats clave', lo que implica una fuerte dependencia."
+        },
+        {
+          "question": "En el contexto del último párrafo, ¿qué sugiere el autor al mencionar la 'sobreexplotación de sus recursos hídricos' y la 'contaminación'?",
+          "type": "interpretation",
+          "options": [
+            "Que son factores secundarios en comparación con la pérdida de hábitat.",
+            "Que son las principales causas de la degradación del ecosistema y requieren atención prioritaria.",
+            "Que estos son problemas menores que no afectan significativamente al ecosistema.",
+            "Que la gestión sostenible del agua es la única solución necesaria para el ecosistema."
+          ],
+          "answer": "Que son factores secundarios en comparación con la pérdida de hábitat.",
+          "explanation": "El autor enumera la 'sobreexplotación de sus recursos hídricos, la contaminación y la pérdida de hábitat' como desafíos significativos. Si bien todos son importantes, la frase 'requiere esfuerzos coordinados para gestionar de manera sostenible el agua, restaurar la vegetación nativa y proteger los corredores biológicos' sugiere que estas son las áreas principales de intervención, implicando que los otros factores son igualmente importantes pero abordados a través de estas acciones."
+        },
+        {
+          "question": "¿Qué función cumple el ejemplo del jaguar (Panthera onca) en el tercer párrafo?",
+          "type": "text organization",
+          "options": [
+            "Ilustrar la importancia de los corredores ecológicos para la supervivencia de grandes depredadores.",
+            "Explicar las razones por las cuales el jaguar está desapareciendo del ecosistema.",
+            "Resaltar la abundancia de grandes mamíferos en la región fronteriza.",
+            "Demostrar que el ecosistema del Río Grande solo alberga especies en peligro de extinción."
+          ],
+          "answer": "Ilustrar la importancia de los corredores ecológicos para la supervivencia de grandes depredadores.",
+          "explanation": "El texto menciona al jaguar como 'emblemática' y señala que su supervivencia 'depende de la integridad de los corredores ecológicos', lo que sirve como un ejemplo concreto de la necesidad de mantener la conectividad para especies importantes."
+        },
+        {
+          "question": "Según el texto, ¿cuál de las siguientes afirmaciones sobre la vegetación ribereña es correcta?",
+          "type": "supporting evidence",
+          "options": [
+            "La vegetación nativa como los álamos y sauces es fundamental para la estabilidad del suelo y la temperatura.",
+            "La principal amenaza para la vegetación ribereña es la falta de agua.",
+            "El dosel protector formado por la vegetación nativa no tiene un impacto significativo en la fauna.",
+            "Las especies invasoras como el carrizo son beneficiosas para el ecosistema."
+          ],
+          "answer": "La vegetación nativa como los álamos y sauces es fundamental para la estabilidad del suelo y la temperatura.",
+          "explanation": "El cuarto párrafo describe que la vegetación ribereña 'forma un dosel protector que modera las temperaturas, previene la erosión del suelo y proporciona alimento y refugio', lo que respalda la opción correcta."
+        }
+      ]
+    }
+  ],
+  "oral": [
+    {
+      "type": "conversation",
+      "topic": "an instructional coach giving feedback after observing the student's science lesson",
+      "task": {
+        "instructions": "Vas a participar en una conversación simulada de cuatro turnos basada en un escenario escolar.\nLas cuatro líneas de la otra persona se leerán en voz alta una a la vez y no aparecerán en la pantalla.\nDespués de cada pitido, tendrás veinte segundos para responder en voz alta, como en una conversación real.\nSaluda a la persona y dirígete a ella por su nombre en tu primera respuesta y despídete adecuadamente en la última.",
+        "instructions_english": "You will participate in a simulated four-turn conversation based on a school scenario.\nThe other person's four lines will be read aloud one at a time and will not appear on the screen.\nAfter each beep, you will have twenty seconds to respond aloud, just like in a real conversation.\nGreet the person and address them by name in your first response and say a proper goodbye in the last one.",
+        "heading": "Conversación",
+        "heading_english": "Conversation",
+        "content": "Escenario: Estás hablando con el Dr. Alejandro Morales, tu entrenador instruccional, quien te da retroalimentación después de observar tu clase de ciencias.\n\nTurno 1: Hola, me pareció muy interesante la actividad de indagación que implementaste hoy. ¿Cuál fue el objetivo principal de aprendizaje que querías lograr con los estudiantes?\nTurno 2: Noté que algunos alumnos tuvieron dificultades con el análisis de los datos. ¿Cómo justificas el nivel de complejidad de esta tarea para el nivel B2 de los estudiantes?\nTurno 3: Tienes razón en cuanto al apoyo visual. Si pudieras dar la misma clase otra vez, ¿qué estrategia diferente usarías para mejorar la comprensión conceptual?\nTurno 4: Excelente reflexión. Aprecio mucho tu dedicación a la mejora continua. Que tengas un excelente resto del día.",
+        "content_english": "Scenario: You are talking with Dr. Alejandro Morales, your instructional coach, who is giving you feedback after observing your science class.\n\nTurno 1: Hello, I found the inquiry activity you implemented today very interesting. What was the main learning objective you wanted to achieve with the students?\nTurno 2: I noticed that some students had difficulty with data analysis. How do you justify the level of complexity of this task for the students' B2 level?\nTurno 3: You are right regarding the visual support. If you could teach the same class again, what different strategy would you use to improve conceptual understanding?\nTurno 4: Excellent reflection. I really appreciate your dedication to continuous improvement. Have a great rest of your day.",
+        "spanish": "Vas a participar en una conversación simulada de cuatro turnos basada en un escenario escolar.\nLas cuatro líneas de la otra persona se leerán en voz alta una a la vez y no aparecerán en la pantalla.\nDespués de cada pitido, tendrás veinte segundos para responder en voz alta, como en una conversación real.\nSaluda a la persona y dirígete a ella por su nombre en tu primera respuesta y despídete adecuadamente en la última.\n\nConversación\nEscenario: Estás hablando con el Dr. Alejandro Morales, tu entrenador instruccional, quien te da retroalimentación después de observar tu clase de ciencias.\n\nTurno 1: Hola, me pareció muy interesante la actividad de indagación que implementaste hoy. ¿Cuál fue el objetivo principal de aprendizaje que querías lograr con los estudiantes?\nTurno 2: Noté que algunos alumnos tuvieron dificultades con el análisis de los datos. ¿Cómo justificas el nivel de complejidad de esta tarea para el nivel B2 de los estudiantes?\nTurno 3: Tienes razón en cuanto al apoyo visual. Si pudieras dar la misma clase otra vez, ¿qué estrategia diferente usarías para mejorar la comprensión conceptual?\nTurno 4: Excelente reflexión. Aprecio mucho tu dedicación a la mejora continua. Que tengas un excelente resto del día.",
+        "english": "You will participate in a simulated four-turn conversation based on a school scenario.\nThe other person's four lines will be read aloud one at a time and will not appear on the screen.\nAfter each beep, you will have twenty seconds to respond aloud, just like in a real conversation.\nGreet the person and address them by name in your first response and say a proper goodbye in the last one.\n\nConversation\nScenario: You are talking with Dr. Alejandro Morales, your instructional coach, who is giving you feedback after observing your science class.\n\nTurno 1: Hello, I found the inquiry activity you implemented today very interesting. What was the main learning objective you wanted to achieve with the students?\nTurno 2: I noticed that some students had difficulty with data analysis. How do you justify the level of complexity of this task for the students' B2 level?\nTurno 3: You are right regarding the visual support. If you could teach the same class again, what different strategy would you use to improve conceptual understanding?\nTurno 4: Excellent reflection. I really appreciate your dedication to continuous improvement. Have a great rest of your day."
+      },
+      "turns": [
+        "Hola, me pareció muy interesante la actividad de indagación que implementaste hoy. ¿Cuál fue el objetivo principal de aprendizaje que querías lograr con los estudiantes?",
+        "Noté que algunos alumnos tuvieron dificultades con el análisis de los datos. ¿Cómo justificas el nivel de complejidad de esta tarea para el nivel B2 de los estudiantes?",
+        "Tienes razón en cuanto al apoyo visual. Si pudieras dar la misma clase otra vez, ¿qué estrategia diferente usarías para mejorar la comprensión conceptual?",
+        "Excelente reflexión. Aprecio mucho tu dedicación a la mejora continua. Que tengas un excelente resto del día."
+      ],
+      "turns_english": [],
+      "shown": "Escenario: Estás hablando con el Dr. Alejandro Morales, tu entrenador instruccional, quien te da retroalimentación después de observar tu clase de ciencias.",
+      "shown_english": "Scenario: You are talking with Dr. Alejandro Morales, your instructional coach, who is giving you feedback after observing your science class.\n\nTurno 1: Hello, I found the inquiry activity you implemented today very interesting. What was the main learning objective you wanted to achieve with the students?\nTurno 2: I noticed that some students had difficulty with data analysis. How do you justify the level of complexity of this task for the students' B2 level?\nTurno 3: You are right regarding the visual support. If you could teach the same class again, what different strategy would you use to improve conceptual understanding?\nTurno 4: Excellent reflection. I really appreciate your dedication to continuous improvement. Have a great rest of your day."
+    },
+    {
+      "type": "qa",
+      "topic": "a new positive-behavior reward system for the student's class",
+      "task": {
+        "instructions": "Grabe una sola respuesta que aborde ambas preguntas en voz alta.\nSalude y diríjase a la persona nombrada en el escenario por su nombre y título.",
+        "instructions_english": "Record a single response addressing both questions aloud.\nGreet and address the person named in the scenario by name and title.",
+        "heading": "Preguntas",
+        "heading_english": "Questions",
+        "content": "Escenario: Durante la reunión del comité de convivencia escolar, el orientador escolar, el Dr. Mateo Vargas, te pide que presentes detalles sobre el nuevo sistema de recompensas para fomentar la conducta positiva.\n\nPregunta 1: ¿Cuáles son los elementos específicos de este nuevo sistema y cómo se implementará en el aula?\n\nPregunta 2: Desde una perspectiva pedagógica, ¿de qué manera este enfoque transformará la motivación intrínseca de los alumnos a largo plazo?",
+        "content_english": "Scenario: During the school climate committee meeting, the school counselor, Dr. Mateo Vargas, asks you to present details about the new reward system to encourage positive behavior.\n\nQuestion 1: What are the specific elements of this new system and how will it be implemented in the classroom?\n\nQuestion 2: From a pedagogical perspective, in what way will this approach transform students' intrinsic motivation in the long term?",
+        "spanish": "Grabe una sola respuesta que aborde ambas preguntas en voz alta.\nSalude y diríjase a la persona nombrada en el escenario por su nombre y título.\n\nPreguntas\nEscenario: Durante la reunión del comité de convivencia escolar, el orientador escolar, el Dr. Mateo Vargas, te pide que presentes detalles sobre el nuevo sistema de recompensas para fomentar la conducta positiva.\n\nPregunta 1: ¿Cuáles son los elementos específicos de este nuevo sistema y cómo se implementará en el aula?\n\nPregunta 2: Desde una perspectiva pedagógica, ¿de qué manera este enfoque transformará la motivación intrínseca de los alumnos a largo plazo?",
+        "english": "Record a single response addressing both questions aloud.\nGreet and address the person named in the scenario by name and title.\n\nQuestions\nScenario: During the school climate committee meeting, the school counselor, Dr. Mateo Vargas, asks you to present details about the new reward system to encourage positive behavior.\n\nQuestion 1: What are the specific elements of this new system and how will it be implemented in the classroom?\n\nQuestion 2: From a pedagogical perspective, in what way will this approach transform students' intrinsic motivation in the long term?"
+      },
+      "questions": [
+        "¿Cuáles son los elementos específicos de este nuevo sistema y cómo se implementará en el aula?",
+        "Desde una perspectiva pedagógica, ¿de qué manera este enfoque transformará la motivación intrínseca de los alumnos a largo plazo?"
+      ],
+      "questions_english": [
+        "What are the specific elements of this new system and how will it be implemented in the classroom?",
+        "From a pedagogical perspective, in what way will this approach transform students' intrinsic motivation in the long term?"
+      ],
+      "shown": "Escenario: Durante la reunión del comité de convivencia escolar, el orientador escolar, el Dr. Mateo Vargas, te pide que presentes detalles sobre el nuevo sistema de recompensas para fomentar la conducta positiva.",
+      "shown_english": "Scenario: During the school climate committee meeting, the school counselor, Dr. Mateo Vargas, asks you to present details about the new reward system to encourage positive behavior."
+    },
+    {
+      "type": "presentation",
+      "topic": "3rd grade, mathematics: fractions in everyday life",
+      "task": {
+        "instructions": "Imagine que es maestro de tercer grado y prepare una presentación oral breve para sus alumnos sobre las fracciones en la vida cotidiana.\nSu presentación debe incluir lo siguiente:\n- Introduzca el tema de las fracciones de manera atractiva.\n- Explique dos o tres ideas importantes sobre cómo se usan las fracciones diariamente.\n- Proporcione un ejemplo concreto y claro.\n- Conecte el concepto con las experiencias cotidianas de sus estudiantes.\n- Utilice vocabulario matemático apropiado para el nivel.\n- Termine con una conclusión breve que invite a observar las fracciones fuera del aula.",
+        "instructions_english": "Imagine you are a third-grade teacher and prepare a short oral presentation for your students about fractions in everyday life.\nYour presentation must include the following:\n- Introduce the topic of fractions in an engaging way.\n- Explain two or three important ideas about how fractions are used daily.\n- Provide a concrete and clear example.\n- Connect the concept to your students' everyday experiences.\n- Use appropriate content-area mathematical vocabulary.\n- End with a brief conclusion that encourages observing fractions outside the classroom.",
+        "heading": "Presentación",
+        "heading_english": "Presentation",
+        "content": "Grado: Tercer grado\nTema: Las fracciones en la vida cotidiana\nInformación de apoyo:\n- Una fracción representa una parte de un todo, como al dividir una pizza o un pastel en porciones iguales.\n- El numerador indica cuántas partes tomamos y el denominador muestra el total de partes iguales.\n- Las fracciones nos ayudan a medir ingredientes al cocinar, repartir objetos justamente y entender el tiempo.",
+        "content_english": "Grade: Third grade\nTopic: Fractions in everyday life\nSupportive information:\n- A fraction represents a part of a whole, such as dividing a pizza or a cake into equal portions.\n- The numerator indicates how many parts we take and the denominator shows the total number of equal parts.\n- Fractions help us measure ingredients when cooking, share objects fairly, and understand time.",
+        "spanish": "Imagine que es maestro de tercer grado y prepare una presentación oral breve para sus alumnos sobre las fracciones en la vida cotidiana.\nSu presentación debe incluir lo siguiente:\n- Introduzca el tema de las fracciones de manera atractiva.\n- Explique dos o tres ideas importantes sobre cómo se usan las fracciones diariamente.\n- Proporcione un ejemplo concreto y claro.\n- Conecte el concepto con las experiencias cotidianas de sus estudiantes.\n- Utilice vocabulario matemático apropiado para el nivel.\n- Termine con una conclusión breve que invite a observar las fracciones fuera del aula.\n\nPresentación\nGrado: Tercer grado\nTema: Las fracciones en la vida cotidiana\nInformación de apoyo:\n- Una fracción representa una parte de un todo, como al dividir una pizza o un pastel en porciones iguales.\n- El numerador indica cuántas partes tomamos y el denominador muestra el total de partes iguales.\n- Las fracciones nos ayudan a medir ingredientes al cocinar, repartir objetos justamente y entender el tiempo.",
+        "english": "Imagine you are a third-grade teacher and prepare a short oral presentation for your students about fractions in everyday life.\nYour presentation must include the following:\n- Introduce the topic of fractions in an engaging way.\n- Explain two or three important ideas about how fractions are used daily.\n- Provide a concrete and clear example.\n- Connect the concept to your students' everyday experiences.\n- Use appropriate content-area mathematical vocabulary.\n- End with a brief conclusion that encourages observing fractions outside the classroom.\n\nPresentation\nGrade: Third grade\nTopic: Fractions in everyday life\nSupportive information:\n- A fraction represents a part of a whole, such as dividing a pizza or a cake into equal portions.\n- The numerator indicates how many parts we take and the denominator shows the total number of equal parts.\n- Fractions help us measure ingredients when cooking, share objects fairly, and understand time."
+      }
+    },
+    {
+      "type": "situation",
+      "topic": "starting kindergarten dual language with a 50/50 model or a 90/10 model",
+      "task": {
+        "instructions": "Grabe una respuesta de dos minutos dirigida al Dr. Roberto Garza, director académico del distrito escolar.\nComience saludando al Dr. Garza por su nombre y apellido.\nDeclare claramente su preferencia o recomendación entre el modelo 50/50 y el modelo 90/10 para el nuevo programa de kínder bilingüe.\nProporcione al menos dos razones convincentes para respaldar su decisión.\nExplique cómo esta elección beneficia de manera directa a los estudiantes, a las familias y al éxito del programa escolar.\nAborde las consecuencias prácticas de su recomendación en el funcionamiento diario del aula.",
+        "instructions_english": "Record a two-minute response addressed to Dr. Roberto Garza, the district academic director.\nBegin by greeting Dr. Garza by his first and last name.\nClearly state your preference or recommendation between the 50/50 model and the 90/10 model for the new kindergarten dual language program.\nProvide at least two convincing reasons to support your decision.\nExplain how this choice directly benefits students, families, and the success of the school program.\nAddress the practical consequences of your recommendation on daily classroom operations.",
+        "heading": "Situación",
+        "heading_english": "Situation",
+        "content": "Su distrito escolar está preparando la implementación de un nuevo programa de lenguaje dual para el nivel de kínder para el próximo ciclo escolar y se debate fuertemente entre adoptar el modelo 50/50 o el modelo 90/10.\nEl Dr. Roberto Garza, director académico del distrito escolar, le ha pedido formalmente su recomendación profesional sobre cuál de los dos modelos se debe implementar en las escuelas primarias.\nDebe evaluar las ventajas pedagógicas de dedicar más tiempo al español en los primeros años con el modelo 90/10 frente a la distribución equitativa de los dos idiomas desde el primer día con el modelo 50/50.",
+        "content_english": "Your school district is preparing the implementation of a new dual language program for kindergarten for the next school year and is strongly debating between adopting the 50/50 model or the 90/10 model.\nDr. Roberto Garza, the district academic director, has formally asked for your professional recommendation on which of the two models should be implemented in elementary schools.\nYou must evaluate the pedagogical advantages of dedicating more time to Spanish in the early years with the 90/10 model versus the equitable distribution of both languages from day one with the 50/50 model.",
+        "spanish": "Grabe una respuesta de dos minutos dirigida al Dr. Roberto Garza, director académico del distrito escolar.\nComience saludando al Dr. Garza por su nombre y apellido.\nDeclare claramente su preferencia o recomendación entre el modelo 50/50 y el modelo 90/10 para el nuevo programa de kínder bilingüe.\nProporcione al menos dos razones convincentes para respaldar su decisión.\nExplique cómo esta elección beneficia de manera directa a los estudiantes, a las familias y al éxito del programa escolar.\nAborde las consecuencias prácticas de su recomendación en el funcionamiento diario del aula.\n\nSituación\nSu distrito escolar está preparando la implementación de un nuevo programa de lenguaje dual para el nivel de kínder para el próximo ciclo escolar y se debate fuertemente entre adoptar el modelo 50/50 o el modelo 90/10.\nEl Dr. Roberto Garza, director académico del distrito escolar, le ha pedido formalmente su recomendación profesional sobre cuál de los dos modelos se debe implementar en las escuelas primarias.\nDebe evaluar las ventajas pedagógicas de dedicar más tiempo al español en los primeros años con el modelo 90/10 frente a la distribución equitativa de los dos idiomas desde el primer día con el modelo 50/50.",
+        "english": "Record a two-minute response addressed to Dr. Roberto Garza, the district academic director.\nBegin by greeting Dr. Garza by his first and last name.\nClearly state your preference or recommendation between the 50/50 model and the 90/10 model for the new kindergarten dual language program.\nProvide at least two convincing reasons to support your decision.\nExplain how this choice directly benefits students, families, and the success of the school program.\nAddress the practical consequences of your recommendation on daily classroom operations.\n\nSituation\nYour school district is preparing the implementation of a new dual language program for kindergarten for the next school year and is strongly debating between adopting the 50/50 model or the 90/10 model.\nDr. Roberto Garza, the district academic director, has formally asked for your professional recommendation on which of the two models should be implemented in elementary schools.\nYou must evaluate the pedagogical advantages of dedicating more time to Spanish in the early years with the 90/10 model versus the equitable distribution of both languages from day one with the 50/50 model."
+      }
+    }
+  ],
+  "writing": [
+    {
+      "type": "correspondence",
+      "topic": "a parent asking how to support a child who refuses to speak Spanish at home (to a 2nd-grade teacher)",
+      "task": {
+        "instructions": "Escriba una respuesta formal en español al correo recibido.\nUtilice un saludo formal adecuado que termine con dos puntos, como Estimada Sra. Flores:\nResponda a todas las preguntas y peticiones planteadas sobre la actitud del estudiante hacia el idioma español en el hogar.\nIncluya una despedida profesional y la firma correspondiente.",
+        "instructions_english": "Write a formal reply in Spanish to the received email.\nUse an appropriate formal greeting ending with a colon, such as Estimada Sra. Flores:\nAnswer all the questions and requests raised regarding the student's attitude toward the Spanish language at home.\nInclude a professional closing and the corresponding signature.",
+        "heading": "Correo electrónico de la Sra. Elena Flores (madre de familia)",
+        "heading_english": "Email from Ms. Elena Flores (parent)",
+        "content": "De: elena.flores@yahoo.com\nPara: maestra.segundo@roosevelt.isd.edu\nAsunto: Preocupación sobre el uso del español en casa\n\nEstimada maestra de segundo grado:\n\nLe escribo porque estoy muy preocupada con la actitud de mi hijo Mateo en casa con respecto al idioma español.\n\nÚltimamente se niega rotundamente a hablar en español conmigo y con su padre, a pesar de que en su aula bilingüe de la Escuela Primaria Roosevelt participa con mucho entusiasmo y saca excelentes calificaciones.\n\n¿Qué estrategias pedagógicas me recomienda implementar en el hogar para motivarlo a comunicarse en español sin que sienta que es una imposición?\n\nAdemás, me gustaría saber si en la escuela han notado algún cambio en su autoestima o en su identidad cultural.\n\nAgradezco de antemano su valioso tiempo y sus consejos profesionales para resolver esta situación.\n\nAtentamente,\n\nElena Flores\nMadre de familia",
+        "content_english": "From: elena.flores@yahoo.com\nTo: maestra.segundo@roosevelt.isd.edu\nSubject: Concern about the use of Spanish at home\n\nDear second-grade teacher:\n\nI am writing to you because I am very concerned about my son Mateo's attitude at home regarding the Spanish language.\n\nLately he flatly refuses to speak in Spanish with his father and me, even though in his bilingual classroom at Roosevelt Elementary School he participates with great enthusiasm and gets excellent grades.\n\nWhat pedagogical strategies do you recommend I implement at home to motivate him to communicate in Spanish without him feeling it is an imposition?\n\nIn addition, I would like to know if at school you have noticed any change in his self-esteem or his cultural identity.\n\nI thank you in advance for your valuable time and your professional advice to resolve this situation.\n\nSincerely,\n\nElena Flores\nParent",
+        "spanish": "Escriba una respuesta formal en español al correo recibido.\nUtilice un saludo formal adecuado que termine con dos puntos, como Estimada Sra. Flores:\nResponda a todas las preguntas y peticiones planteadas sobre la actitud del estudiante hacia el idioma español en el hogar.\nIncluya una despedida profesional y la firma correspondiente.\n\nCorreo electrónico de la Sra. Elena Flores (madre de familia)\nDe: elena.flores@yahoo.com\nPara: maestra.segundo@roosevelt.isd.edu\nAsunto: Preocupación sobre el uso del español en casa\n\nEstimada maestra de segundo grado:\n\nLe escribo porque estoy muy preocupada con la actitud de mi hijo Mateo en casa con respecto al idioma español.\n\nÚltimamente se niega rotundamente a hablar en español conmigo y con su padre, a pesar de que en su aula bilingüe de la Escuela Primaria Roosevelt participa con mucho entusiasmo y saca excelentes calificaciones.\n\n¿Qué estrategias pedagógicas me recomienda implementar en el hogar para motivarlo a comunicarse en español sin que sienta que es una imposición?\n\nAdemás, me gustaría saber si en la escuela han notado algún cambio en su autoestima o en su identidad cultural.\n\nAgradezco de antemano su valioso tiempo y sus consejos profesionales para resolver esta situación.\n\nAtentamente,\n\nElena Flores\nMadre de familia",
+        "english": "Write a formal reply in Spanish to the received email.\nUse an appropriate formal greeting ending with a colon, such as Estimada Sra. Flores:\nAnswer all the questions and requests raised regarding the student's attitude toward the Spanish language at home.\nInclude a professional closing and the corresponding signature.\n\nEmail from Ms. Elena Flores (parent)\nFrom: elena.flores@yahoo.com\nTo: maestra.segundo@roosevelt.isd.edu\nSubject: Concern about the use of Spanish at home\n\nDear second-grade teacher:\n\nI am writing to you because I am very concerned about my son Mateo's attitude at home regarding the Spanish language.\n\nLately he flatly refuses to speak in Spanish with his father and me, even though in his bilingual classroom at Roosevelt Elementary School he participates with great enthusiasm and gets excellent grades.\n\nWhat pedagogical strategies do you recommend I implement at home to motivate him to communicate in Spanish without him feeling it is an imposition?\n\nIn addition, I would like to know if at school you have noticed any change in his self-esteem or his cultural identity.\n\nI thank you in advance for your valuable time and your professional advice to resolve this situation.\n\nSincerely,\n\nElena Flores\nParent"
+      }
+    },
+    {
+      "type": "lesson_plan",
+      "topic": "4th grade, science: properties of magnets",
+      "task": {
+        "instructions": "Escriba un plan de clase detallado en español para el cuarto grado de ciencias.\nEl plan de clase debe abordar una política escolar relacionada con la integración efectiva del uso de imanes en el currículo de ciencias para fomentar el pensamiento crítico.\nAsegúrese de cubrir las siguientes cinco categorías obligatorias: Grado escolar, Vocabulario, Materiales, Procedimientos y Evaluación.\nDesarrolle los procedimientos orientados al objetivo específico y asegúrese de que la evaluación mida de manera certera si los estudiantes lograron dicho objetivo.",
+        "instructions_english": "Write a detailed lesson plan in Spanish for fourth-grade science.\nThe lesson plan must address a school policy related to the effective integration of magnet use into the science curriculum to foster critical thinking.\nMake sure to cover the following five mandatory categories: Grade level, Vocabulary, Materials, Procedures, and Evaluation.\nDevelop procedures oriented toward the specific objective and ensure the evaluation accurately measures whether students achieved that objective.",
+        "heading": "Plan de clase",
+        "heading_english": "Lesson plan",
+        "content": "Grado: 4.o grado\nMateria: Ciencias\nTEKS: TEKS 112.15 - Ciencias, 4.o grado\nTema: Las propiedades de los imanes y su aplicación en la política de diseño curricular escolar\nObjetivo: Los estudiantes analizarán y demostrarán cómo los polos magnéticos se atraen y se repelen mediante una investigación guiada.",
+        "content_english": "Grade: 4th grade\nSubject: Science\nTEKS: TEKS 112.15 - Science, 4th grade\nTopic: The properties of magnets and their application in school curriculum design policy\nObjective: Students will analyze and demonstrate how magnetic poles attract and repel through guided investigation.",
+        "spanish": "Escriba un plan de clase detallado en español para el cuarto grado de ciencias.\nEl plan de clase debe abordar una política escolar relacionada con la integración efectiva del uso de imanes en el currículo de ciencias para fomentar el pensamiento crítico.\nAsegúrese de cubrir las siguientes cinco categorías obligatorias: Grado escolar, Vocabulario, Materiales, Procedimientos y Evaluación.\nDesarrolle los procedimientos orientados al objetivo específico y asegúrese de que la evaluación mida de manera certera si los estudiantes lograron dicho objetivo.\n\nPlan de clase\nGrado: 4.o grado\nMateria: Ciencias\nTEKS: TEKS 112.15 - Ciencias, 4.o grado\nTema: Las propiedades de los imanes y su aplicación en la política de diseño curricular escolar\nObjetivo: Los estudiantes analizarán y demostrarán cómo los polos magnéticos se atraen y se repelen mediante una investigación guiada.",
+        "english": "Write a detailed lesson plan in Spanish for fourth-grade science.\nThe lesson plan must address a school policy related to the effective integration of magnet use into the science curriculum to foster critical thinking.\nMake sure to cover the following five mandatory categories: Grade level, Vocabulary, Materials, Procedures, and Evaluation.\nDevelop procedures oriented toward the specific objective and ensure the evaluation accurately measures whether students achieved that objective.\n\nLesson plan\nGrade: 4th grade\nSubject: Science\nTEKS: TEKS 112.15 - Science, 4th grade\nTopic: The properties of magnets and their application in school curriculum design policy\nObjective: Students will analyze and demonstrate how magnetic poles attract and repel through guided investigation."
+      }
+    }
+  ]
+}

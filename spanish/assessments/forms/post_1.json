@@ -1,0 +1,557 @@
+{
+  "id": "post_1",
+  "kind": "post",
+  "level": "B2",
+  "listening": [
+    {
+      "level": "B2",
+      "selection_type": "dialogue",
+      "title": "La puntualidad de Mateo",
+      "speakers": [
+        {
+          "name": "Sofía Martínez",
+          "role": "Maestra de educación bilingüe"
+        },
+        {
+          "name": "Javier Garza",
+          "role": "Director de la escuela primaria"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Javier Garza",
+          "text": "Buenos días, maestra Martínez, le agradezco que se haya tomado unos minutos para hablar sobre la situación de Mateo."
+        },
+        {
+          "speaker": "Sofía Martínez",
+          "text": "Buenos días, director Garza, claro que sí, con mucho gusto. Me preocupa bastante que el alumno llegue tarde casi todos los días a nuestro programa bilingüe."
+        },
+        {
+          "speaker": "Javier Garza",
+          "text": "He notado en el registro de asistencia que frecuentemente ingresa al salón después de que iniciamos la clase de lectoescritura en español."
+        },
+        {
+          "speaker": "Sofía Martínez",
+          "text": "Ese es precisamente el problema principal. Debido a sus constantes retrasos, Mateo se pierde la introducción académica de la mañana y muestra desinterés cuando tratamos de integrarlo a las actividades grupales."
+        },
+        {
+          "speaker": "Javier Garza",
+          "text": "¿Ha tenido la oportunidad de conversar con los padres de familia sobre esta problemática recurrente?"
+        },
+        {
+          "speaker": "Sofía Martínez",
+          "text": "Sí, dialogué con su madre la semana pasada, pero me comentó que el tráfico en la autopista y las dificultades con el horario de su trabajo le impiden llegar antes de las ocho de la mañana."
+        },
+        {
+          "speaker": "Javier Garza",
+          "text": "Comprendo la complejidad de la situación familiar, sin embargo, necesitamos que el estudiante desarrolle mejores hábitos de puntualidad para garantizar su aprovechamiento académico."
+        },
+        {
+          "speaker": "Sofía Martínez",
+          "text": "Estoy totalmente de acuerdo con usted. Le sugiero que citemos a ambos padres a una junta formal para explorar estrategias de apoyo en casa y quizás ajustar las rutas de traslado."
+        },
+        {
+          "speaker": "Javier Garza",
+          "text": "Me parece una excelente iniciativa. Por favor, envíeles una invitación oficial para reunirnos el próximo jueves por la tarde."
+        }
+      ],
+      "questions": [
+        {
+          "question": "¿A qué hora llega frecuentemente Mateo a la escuela?",
+          "options": [
+            "Al finalizar las actividades grupales del programa",
+            "Exactamente a las ocho en punto de la mañana",
+            "Durante el receso de la hora del almuerzo",
+            "Después de que inicia la clase de lectoescritura en español"
+          ],
+          "answer": "Después de que inicia la clase de lectoescritura en español",
+          "explanation": "El director menciona en el diálogo que el alumno frecuentemente ingresa al salón después de que inicia la clase de lectoescritura.",
+          "explanation_english": "The principal mentions in the dialogue that the student frequently enters the classroom after the Spanish literacy class begins."
+        },
+        {
+          "question": "¿Cuál es el propósito principal de esta conversación entre los dos docentes?",
+          "options": [
+            "Evaluar el nuevo currículo del programa bilingüe de la primaria",
+            "Analizar el bajo rendimiento de un estudiante en las matemáticas",
+            "Planificar las actividades culturales para la celebración escolar",
+            "Discutir el problema de tardanzas frecuentes de un alumno y buscar soluciones"
+          ],
+          "answer": "Discutir el problema de tardanzas frecuentes de un alumno y buscar soluciones",
+          "explanation": "La maestra y el director conversan específicamente sobre las tardanzas recurrentes del estudiante Mateo y las posibles medidas para solucionarlo.",
+          "explanation_english": "The teacher and the principal discuss specifically the recurring tardiness of the student Mateo and possible measures to resolve it."
+        },
+        {
+          "question": "¿Qué se puede inferir sobre la actitud de la maestra Sofía Martínez ante la situación?",
+          "options": [
+            "Considera que el estudiante no debe continuar en la escuela primaria",
+            "Demuestra un compromiso genuino con el éxito del alumno en el programa",
+            "Carga con toda la culpa por los problemas de transporte de la familia",
+            "Muestra indiferencia ante el progreso académico del estudiante"
+          ],
+          "answer": "Demuestra un compromiso genuino con el éxito del alumno en el programa",
+          "explanation": "Sofía expresa su preocupación por cómo las tardanzas afectan el aprendizaje de Mateo y propone reunirse con los padres para buscar estrategias.",
+          "explanation_english": "Sofía expresses concern over how the tardiness affects Mateo's learning and proposes meeting with the parents to seek strategies."
+        },
+        {
+          "question": "¿Qué decisión toman los participantes al final de la conversación?",
+          "options": [
+            "Citar formalmente a los padres de familia para una reunión el próximo jueves",
+            "Modificar el horario oficial de entrada para toda la escuela primaria",
+            "Reportar a la familia con las autoridades del distrito escolar",
+            "Cambiar al estudiante a otro grupo del programa bilingüe"
+          ],
+          "answer": "Citar formalmente a los padres de familia para una reunión el próximo jueves",
+          "explanation": "Al final del diálogo, la maestra sugiere y el director acuerda enviar una invitación oficial para reunirse con los padres el próximo jueves por la tarde.",
+          "explanation_english": "At the end of the dialogue, the teacher suggests and the principal agrees to send an official invitation to meet with the parents next Thursday afternoon."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "the principal and a teacher discussing a student's frequent tardiness",
+      "audio": "post_1_L1.mp3"
+    },
+    {
+      "level": "B2",
+      "selection_type": "narrative",
+      "title": "El camino hacia mi primer cuento bilingüe",
+      "speakers": [
+        {
+          "name": "Marisol Fuentes",
+          "role": "Maestra de segundo grado y autora"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Marisol Fuentes",
+          "text": "Buenos días a todos mis colegas del programa de doble inmersión aquí en la escuela primara Guadalupe. Hoy quiero compartir con ustedes cómo nació mi primer libro ilustrado infantil, un proyecto que surgió directamente de nuestra realidad cotidiana en el salón de clases. Durante mis primeros años como maestra de segundo grado, noté con frustración que muchos de mis estudiantes luchaban por encontrar literatura que reflejara con autenticidad sus experiencias como niños mexicoamericanos en Texas. Buscaba textos que no solo alternaran el español y el inglés de forma natural, sino que también capturaran la riqueza cultural de nuestra comunidad fronteriza sin caer en estereotipos simplistas. La chispa inicial se encendió una tarde de primavera, mientras observaba a Mateo, un alumno muy callado, intentar explicarle a un compañero nuevo la diferencia entre los nopales de nuestro jardín escolar y los cactus que había visto en los libros ilustrados tradicionales. Comprendí en ese preciso instante que mis estudiantes necesitaban ser los protagonistas de sus propias historias. A partir de esa noche, comencé a escribir un manuscrito sobre un niño que descubre un secreto mágico en el patio de su escuela gracias a las plantas nativas. Enfrenté numerosos obstáculos, desde encontrar un ilustrador que entendiera la paleta cromática de nuestra región hasta corregir el balance lingüístico para que ambos idiomas tuvieran la misma dignidad y peso narrativo. Dudé muchas veces, temiendo que el resultado final no fuera lo suficientemente académico para las editoriales tradicionales. Sin embargo, la persistencia rindió frutos cuando una pequeña editorial independiente aceptó publicar la obra el otoño pasado. Ver las caritas de mis alumnos al sostener el libro impreso por primera vez superó cualquier expectativa profesional. Espero que esta experiencia los inspire a ustedes también a documentar las voces únicas de nuestros niños."
+        }
+      ],
+      "questions": [
+        {
+          "question": "¿Qué evento específico inspiró a la autora a comenzar a escribir su primer libro?",
+          "options": [
+            "Una sugerencia directa de la directora de la escuela primaria Guadalupe",
+            "Un concurso literario patrocinado por una editorial independiente local",
+            "Una conversación entre dos estudiantes sobre las plantas del jardín escolar",
+            "Una crítica negativa sobre los libros tradicionales que encontró en la biblioteca"
+          ],
+          "answer": "Una conversación entre dos estudiantes sobre las plantas del jardín escolar",
+          "explanation": "La autora menciona que la chispa se encendió mientras observaba a un alumno intentar explicarle a un compañero la diferencia entre los nopales del jardín y los cactus de los libros.",
+          "explanation_english": "The author mentions that the spark was ignited while observing a student trying to explain to a classmate the difference between the garden prickly pears and the cactus in the books."
+        },
+        {
+          "question": "¿Cuál es el tema central de este relato biográfico?",
+          "options": [
+            "La importancia de aprender inglés rápidamente en las escuelas de Texas",
+            "Las dificultades administrativas de trabajar en un programa de doble inmersión",
+            "Los desafíos económicos de las editoriales independientes en la frontera",
+            "El proceso y la motivación detrás de la creación de un libro infantil bilingüe"
+          ],
+          "answer": "El proceso y la motivación detrás de la creación de un libro infantil bilingüe",
+          "explanation": "Todo el texto narra la experiencia personal de la maestra desde la necesidad observada en el aula hasta la publicación de su obra.",
+          "explanation_english": "The entire text narrates the teacher's personal experience from the need observed in the classroom to the publication of her work."
+        },
+        {
+          "question": "¿Qué se puede inferir razonablemente sobre la actitud de Marisol hacia la literatura infantil disponible anteriormente?",
+          "options": [
+            "Consideraba que carecía de representatividad adecuada para sus alumnos bilingües",
+            "Opinaba que las ilustraciones en color impedían el aprendizaje de los idiomas",
+            "Pensaba que el nivel de vocabulario en inglés era demasiado avanzado para segundo grado",
+            "Creía que los textos comerciales eran demasiado costosos para las familias del programa"
+          ],
+          "answer": "Consideraba que carecía de representatividad adecuada para sus alumnos bilingües",
+          "explanation": "Se infiere su insatisfacción al señalar que buscaba textos que reflejaran con autenticidad las experiencias de sus estudiantes sin caer en estereotipos.",
+          "explanation_english": "Her dissatisfaction is inferred when she points out that she was looking for texts that authentically reflected her students' experiences without falling into stereotypes."
+        },
+        {
+          "question": "¿Con qué propósito principal menciona la autora las dudas que tuvo durante el proceso de escritura?",
+          "options": [
+            "Para demostrar que las editoriales independientes siempre rechazan manuscritos nuevos",
+            "Para justificar por qué tardó tantos años en terminar el manuscrito original",
+            "Para disuadir a otros maestros de intentar publicar obras literarias",
+            "Para enfatizar el valor de la perseverancia frente a los obstáculos encontrados"
+          ],
+          "answer": "Para enfatizar el valor de la perseverancia frente a los obstáculos encontrados",
+          "explanation": "La autora menciona sus dudas y los desafíos con los ilustradores para luego contrastarlo con el éxito de ver su obra publicada gracias a su persistencia.",
+          "explanation_english": "The author mentions her doubts and challenges with the illustrators to later contrast it with the success of seeing her work published thanks to her persistence."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "an author telling how she wrote her first picture book for bilingual children",
+      "audio": "post_1_L2.mp3"
+    },
+    {
+      "level": "B2",
+      "selection_type": "informational",
+      "title": "Actualizacion de Procedimientos de Seguridad Escolar",
+      "speakers": [
+        {
+          "name": "Dra. Carmen Mendoza",
+          "role": "Directora de la escuela"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Dra. Carmen Mendoza",
+          "text": "Estimados colegas del programa bilingüe, les habla la directora Carmen Mendoza para recordarles que durante la próxima semana llevaremos a cabo nuestros simulacros obligatorios de evacuación por incendio y de resguardo ante clima severo. Es fundamental que todos los maestros revisemos las rutas de salida asignadas a nuestras aulas y verifiquemos que las señalizaciones de emergencia permanezcan visibles y sin obstrucciones. Durante el simulacro de incendio, debemos salir con rapidez pero sin correr, manteniendo el orden para garantizar la seguridad de nuestros alumnos de prekínder hasta quinto grado, quienes ya han estado practicando estas dinámicas en sus clases con la ayuda de los auxiliares. Por otro lado, en cuanto al protocolo para clima severo, en caso de que se emita una alerta de tornado, los estudiantes y el personal deberán trasladarse inmediatamente hacia los pasillos interiores del edificio central, alejándose por completo de las ventanas y puertas de vidrio. Aunque estas medidas de precaución interrumpen temporalmente el tiempo de instrucción académica, es indispensable que las ejecutemos con total seriedad para que se conviertan en una respuesta automática ante cualquier eventualidad imprevista. Les sugiero que repasen estas directrices con sus grupos antes del lunes por la mañana y que se comuniquen con la administración si tienen alguna duda sobre los puntos de reunión específicos para sus respectivos grados."
+        }
+      ],
+      "questions": [
+        {
+          "question": "¿Cuál es la instrucción específica para el protocolo en caso de clima severo?",
+          "options": [
+            "Los estudiantes y el personal deben trasladarse hacia los pasillos interiores del edificio central.",
+            "El personal administrativo debe comunicarse con los padres de familia.",
+            "Los maestros deben revisar las rutas de salida asignadas a sus aulas.",
+            "Los alumnos de prekínder deben practicar las dinámicas con la ayuda de los auxiliares."
+          ],
+          "answer": "Los estudiantes y el personal deben trasladarse hacia los pasillos interiores del edificio central.",
+          "explanation": "El audio establece explícitamente que, ante una alerta de tornado o clima severo, los estudiantes y el personal deben trasladarse a los pasillos interiores, alejándose de las ventanas.",
+          "explanation_english": "The audio explicitly states that in the event of a tornado or severe weather alert, students and staff must move to the interior hallways, staying away from windows."
+        },
+        {
+          "question": "¿De qué trata principalmente este mensaje dirigido al personal docente?",
+          "options": [
+            "De la distribución del presupuesto escolar para la señalización de emergencia.",
+            "De las nuevas normas de disciplina para los alumnos de prekínder a quinto grado.",
+            "De los preparativos y protocolos necesarios para los próximos simulacros de seguridad escolar.",
+            "De la importancia de mantener la instrucción académica durante las alertas meteorológicas."
+          ],
+          "answer": "De los preparativos y protocolos necesarios para los próximos simulacros de seguridad escolar.",
+          "explanation": "El mensaje central gira en torno a la revisión de rutas, simulacros de incendio y medidas de clima severo que la directora recuerda a los maestros.",
+          "explanation_english": "The core message revolves around the review of routes, fire drills, and severe weather measures that the principal reminds teachers about."
+        },
+        {
+          "question": "¿Qué se puede inferir razonablemente sobre la actitud de la directora hacia estos simulacros?",
+          "options": [
+            "Cree que los estudiantes ya están lo suficientemente preparados sin necesidad de realizar más prácticas.",
+            "Supone que los maestros nuevos no podrán seguir las instrucciones adecuadamente.",
+            "Piensa que interrumpen demasiado la enseñanza y prefiere que se reduzcan al mínimo indispensable.",
+            "Considera que son indispensables para crear una respuesta automática ante imprevistos a pesar de interrumpir la clase."
+          ],
+          "answer": "Considera que son indispensables para crear una respuesta automática ante imprevistos a pesar de interrumpir la clase.",
+          "explanation": "Se infiere su postura al mencionar que, aunque interrumpen la instrucción, es indispensable ejecutarlos con seriedad para lograr una respuesta automática.",
+          "explanation_english": "Her stance is inferred when she mentions that although they interrupt instruction, it is essential to execute them seriously to achieve an automatic response."
+        },
+        {
+          "question": "¿Cómo desarrolla la directora su punto principal a lo largo del mensaje?",
+          "options": [
+            "Comparando las estadísticas de seguridad entre el programa bilingüe y el resto de la escuela.",
+            "Citando las normativas oficiales del distrito escolar de Texas sobre simulacros.",
+            "Presentando un testimonio personal sobre incidentes ocurridos en años anteriores.",
+            "Detallando los pasos específicos y las acciones requeridas para dos situaciones de emergencia distintas."
+          ],
+          "answer": "Detallando los pasos específicos y las acciones requeridas para dos situaciones de emergencia distintas.",
+          "explanation": "La directora organiza su presentación explicando primero los procedimientos para incendios y luego las acciones específicas para casos de clima severo.",
+          "explanation_english": "The principal organizes her presentation by first explaining the procedures for fires and then the specific actions for severe weather cases."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "an announcement about fire drill and severe weather safety procedures",
+      "audio": "post_1_L3.mp3"
+    }
+  ],
+  "reading": [
+    {
+      "topic": "online learning platforms in elementary school",
+      "passage": "La integración de plataformas de aprendizaje en línea en la educación primaria ha experimentado un crecimiento significativo, especialmente en los últimos años. Estas herramientas digitales ofrecen un entorno interactivo que puede complementar las metodologías de enseñanza tradicionales. Sin embargo, su implementación exitosa no está exenta de desafíos, particularmente en lo que respecta a la equidad y la formación docente.\n\nUno de los beneficios más citados es la personalización del aprendizaje. Las plataformas bien diseñadas permiten adaptar el ritmo y el contenido a las necesidades individuales de cada estudiante. Por ejemplo, un alumno que domina un concepto puede avanzar a temas más complejos, mientras que otro que necesita refuerzo puede acceder a recursos adicionales y explicaciones alternativas. Esto fomenta una mayor autonomía y motivación intrínseca en los niños.\n\nNo obstante, la brecha digital representa un obstáculo considerable. No todos los hogares cuentan con acceso a dispositivos electrónicos fiables o a una conexión a internet de alta velocidad, lo que puede generar disparidades en el acceso a los materiales y actividades en línea. Las escuelas deben considerar estrategias para mitigar esta desigualdad, como la provisión de equipos o el acceso a puntos de conexión comunitarios.\n\nAdemás, la eficacia de estas plataformas depende en gran medida de la capacitación del profesorado. Los educadores necesitan no solo familiarizarse con las funcionalidades técnicas, sino también aprender a integrar pedagógicamente estas herramientas en su currículo. Esto implica diseñar actividades significativas que aprovechen las capacidades interactivas y de retroalimentación de la tecnología, en lugar de simplemente digitalizar ejercicios tradicionales.\n\nLa selección de plataformas adecuadas es otro aspecto crucial. No todas las herramientas son creadas iguales; algunas pueden carecer de contenido educativo riguroso o presentar interfaces poco intuitivas para niños pequeños. Un proceso de evaluación cuidadoso, que considere criterios pedagógicos, de seguridad y de facilidad de uso, es esencial para asegurar que la inversión en tecnología se traduzca en un beneficio real para el aprendizaje de los estudiantes de primaria.",
+      "questions": [
+        {
+          "question": "¿Cuál es la idea principal del texto?",
+          "type": "main idea",
+          "options": [
+            "El texto analiza los beneficios y desafíos de implementar plataformas de aprendizaje en línea en la educación primaria, enfatizando la importancia de la equidad y la formación docente.",
+            "El texto describe las ventajas ilimitadas de las plataformas de aprendizaje en línea para la educación primaria.",
+            "El texto argumenta que la capacitación docente es el único factor determinante para el éxito de las plataformas de aprendizaje en línea en primaria.",
+            "El texto se centra exclusivamente en la brecha digital y cómo esta impide el uso de la tecnología en las escuelas primarias."
+          ],
+          "answer": "El texto analiza los beneficios y desafíos de implementar plataformas de aprendizaje en línea en la educación primaria, enfatizando la importancia de la equidad y la formación docente.",
+          "explanation": "La respuesta correcta resume los puntos clave abordados en el pasaje: los beneficios (personalización, autonomía), los desafíos (brecha digital, formación docente) y la necesidad de una selección cuidadosa de las plataformas. Las otras opciones presentan visiones parciales o incorrectas del contenido."
+        },
+        {
+          "question": "¿Qué se puede inferir acerca de la actitud del autor hacia las plataformas de aprendizaje en línea?",
+          "type": "inference",
+          "options": [
+            "El autor es escéptico sobre el valor educativo de las plataformas en línea y prefiere los métodos tradicionales.",
+            "El autor considera que las plataformas en línea son una herramienta prometedora, pero su éxito requiere una planificación cuidadosa y la superación de obstáculos significativos.",
+            "El autor cree que la tecnología es demasiado compleja para ser utilizada eficazmente por profesores de primaria.",
+            "El autor es un ferviente defensor de la tecnología y cree que resolverá todos los problemas educativos."
+          ],
+          "answer": "El autor considera que las plataformas en línea son una herramienta prometedora, pero su éxito requiere una planificación cuidadosa y la superación de obstáculos significativos.",
+          "explanation": "El pasaje presenta tanto beneficios como desafíos, lo que indica una visión equilibrada. El autor reconoce el potencial ('complementar las metodologías', 'personalización del aprendizaje') pero también señala obstáculos ('brecha digital', 'capacitación docente', 'selección de plataformas'), sugiriendo que no es una solución simple sino una herramienta que requiere gestión. Las otras opciones presentan una visión unilateral o excesivamente negativa."
+        },
+        {
+          "question": "Según el texto, ¿cuál es la razón principal por la que la capacitación docente es fundamental para la implementación de plataformas en línea?",
+          "type": "cause and effect",
+          "options": [
+            "Para asegurar que los maestros puedan resolver problemas técnicos de manera independiente.",
+            "Para que los maestros puedan evaluar la calidad del contenido de las plataformas.",
+            "Para enseñar a los niños a usar la tecnología correctamente.",
+            "Para que los maestros puedan integrar pedagógicamente las herramientas y diseñar actividades significativas."
+          ],
+          "answer": "Para que los maestros puedan integrar pedagógicamente las herramientas y diseñar actividades significativas.",
+          "explanation": "El cuarto párrafo establece explícitamente que los educadores necesitan 'aprender a integrar pedagógicamente estas herramientas en su currículo' y 'diseñar actividades significativas que aprovechen las capacidades interactivas y de retroalimentación'. Las otras opciones son aspectos secundarios o no son la razón principal mencionada en el texto."
+        },
+        {
+          "question": "El autor menciona la 'brecha digital' para ilustrar principalmente:",
+          "type": "interpretation",
+          "options": [
+            "Un problema técnico que afecta a todas las escuelas por igual.",
+            "La razón por la cual las plataformas en línea no son adecuadas para la educación primaria.",
+            "Un obstáculo que puede generar desigualdades en el acceso a la educación proporcionada por plataformas en línea.",
+            "La necesidad de que los estudiantes aprendan habilidades digitales avanzadas."
+          ],
+          "answer": "Un obstáculo que puede generar desigualdades en el acceso a la educación proporcionada por plataformas en línea.",
+          "explanation": "El tercer párrafo explica que la brecha digital se refiere a la falta de acceso a dispositivos o internet en algunos hogares, lo que 'puede generar disparidades en el acceso a los materiales y actividades en línea'. Esto conecta directamente la brecha digital con la inequidad en el acceso educativo. Las otras opciones malinterpretan el alcance o la consecuencia de la brecha digital según el texto."
+        },
+        {
+          "question": "En el contexto del último párrafo, ¿qué significa la expresión \"no todas las herramientas son creadas iguales\"?",
+          "type": "vocabulary in context",
+          "options": [
+            "Que algunas plataformas son más difíciles de instalar que otras.",
+            "Que las plataformas en línea son muy diversas en su diseño físico.",
+            "Que el costo de las plataformas varía mucho.",
+            "Que la calidad y adecuación pedagógica de las plataformas de aprendizaje en línea varían considerablemente."
+          ],
+          "answer": "Que la calidad y adecuación pedagógica de las plataformas de aprendizaje en línea varían considerablemente.",
+          "explanation": "El párrafo continúa explicando que 'algunas pueden carecer de contenido educativo riguroso o presentar interfaces poco intuitivas'. Esto indica que la diferencia se refiere a la calidad educativa y la usabilidad, no a aspectos físicos, económicos o de instalación. Por lo tanto, 'no son creadas iguales' se refiere a la variación en su calidad y adecuación."
+        }
+      ]
+    },
+    {
+      "topic": "the muralist Diego Rivera and public art",
+      "passage": "Diego Rivera (1886-1957) es una figura cumbre del muralismo mexicano, un movimiento artístico que buscaba democratizar el arte y utilizarlo como herramienta de educación y crítica social. A diferencia de los lienzos portátiles de la pintura de caballete, los murales de Rivera se concibieron para espacios públicos, a menudo en edificios gubernamentales y educativos, permitiendo que las masas accedieran a obras de gran escala y significado.\n\nSu obra se caracteriza por una profunda conexión con la historia, la cultura y las luchas del pueblo mexicano. Rivera plasmó en sus muros la vida de campesinos, obreros, y pueblos indígenas, así como eventos históricos trascendentales, desde la conquista hasta la Revolución Mexicana. El objetivo era crear una narrativa visual accesible que celebrara la identidad nacional y promoviera la conciencia social y política. Sus composiciones a menudo presentan una complejidad narrativa, con figuras detalladas y simbolismo recurrente que invitan a la reflexión.\n\nLa monumentalidad de sus murales, como los del Palacio de Bellas Artes y la Secretaría de Educación Pública en la Ciudad de México, no solo impresiona por su tamaño, sino por la ambición de su propósito. Rivera creía firmemente que el arte debía estar al servicio de la sociedad. Esta convicción lo llevó a enfrentar controversias, especialmente en Estados Unidos, donde algunos de sus murales fueron criticados por su contenido político y socialmente subversivo, llegando incluso a ser censurados. Sin embargo, estas polémicas a menudo magnificaron el impacto de su obra, atrayendo mayor atención a los mensajes que buscaba transmitir.\n\nLa influencia de Rivera se extiende más allá de México. Su legado en el arte público inspira a artistas y movimientos en todo el mundo que buscan emplear el espacio público como plataforma para el diálogo social. La capacidad de sus murales para transformar entornos urbanos y para actuar como lienzos vivos de la memoria colectiva y la aspiración popular demuestra el poder perdurable del arte público como agente de cambio cultural y social.",
+      "questions": [
+        {
+          "question": "¿Cuál es la idea principal del texto acerca de Diego Rivera?",
+          "type": "main idea",
+          "options": [
+            "Diego Rivera fue un pintor mexicano reconocido principalmente por sus obras en lienzos pequeños.",
+            "La obra de Rivera se limitó a representar la historia de la Revolución Mexicana.",
+            "Las controversias que enfrentó Rivera en Estados Unidos eclipsaron la calidad artística de sus murales.",
+            "El propósito fundamental de Diego Rivera al crear murales era educar y criticar a la sociedad a través del arte público."
+          ],
+          "answer": "El propósito fundamental de Diego Rivera al crear murales era educar y criticar a la sociedad a través del arte público.",
+          "explanation": "El texto enfatiza repetidamente que Rivera buscaba democratizar el arte, usarlo como herramienta de educación y crítica social, y que sus murales estaban destinados a las masas para celebrar la identidad nacional y promover la conciencia social y política, lo que resume la idea principal."
+        },
+        {
+          "question": "Según el texto, ¿qué característica distingue a los murales de Rivera de la pintura de caballete tradicional?",
+          "type": "literal comprehension",
+          "options": [
+            "Su enfoque exclusivo en la representación de la vida cotidiana sin contenido político.",
+            "La preferencia por materiales menos duraderos para facilitar su remoción.",
+            "Su mayor tamaño y su ubicación en espacios públicos para el acceso masivo.",
+            "La ausencia de figuras detalladas y simbolismo recurrente."
+          ],
+          "answer": "Su mayor tamaño y su ubicación en espacios públicos para el acceso masivo.",
+          "explanation": "El primer párrafo establece directamente que 'A diferencia de los lienzos portátiles de la pintura de caballete, los murales de Rivera se concibieron para espacios públicos, a menudo en edificios gubernamentales y educativos, permitiendo que las masas accedieran a obras de gran escala y significado'."
+        },
+        {
+          "question": "¿Qué se puede inferir acerca de la relación entre Diego Rivera y las autoridades o el público en Estados Unidos, basándose en el tercer párrafo?",
+          "type": "inference",
+          "options": [
+            "Las autoridades estadounidenses admiraron su enfoque en la historia y cultura mexicanas.",
+            "Sus obras fueron universalmente aclamadas por su valor artístico y educativo.",
+            "La controversia generada por sus murales, aunque negativa, contribuyó a difundir su mensaje.",
+            "Rivera evitó deliberadamente incluir contenido político en sus obras para no generar conflictos."
+          ],
+          "answer": "La controversia generada por sus murales, aunque negativa, contribuyó a difundir su mensaje.",
+          "explanation": "El tercer párrafo menciona que sus murales fueron criticados y censurados en Estados Unidos, pero añade que 'estas polémicas a menudo magnificaron el impacto de su obra, atrayendo mayor atención a los mensajes que buscaba transmitir', lo que permite inferir que la controversia, paradójicamente, amplificó su alcance."
+        },
+        {
+          "question": "¿Cuál es el propósito del autor al mencionar las controversias en Estados Unidos en el tercer párrafo?",
+          "type": "author's purpose",
+          "options": [
+            "Demostrar que Rivera era un artista que provocaba conflictos innecesariamente.",
+            "Explicar por qué la obra de Rivera fue censurada y olvidada en ese país.",
+            "Criticar la falta de comprensión artística del público estadounidense de la época.",
+            "Ilustrar cómo la naturaleza subversiva de su arte generó debate y amplificó su difusión."
+          ],
+          "answer": "Ilustrar cómo la naturaleza subversiva de su arte generó debate y amplificó su difusión.",
+          "explanation": "El autor utiliza el ejemplo de las controversias en Estados Unidos para ilustrar que, a pesar de la censura, estas polémicas 'a menudo magnificaron el impacto de su obra, atrayendo mayor atención a los mensajes que buscaba transmitir'. Por lo tanto, el propósito es mostrar cómo el debate amplificó su mensaje."
+        },
+        {
+          "question": "En el contexto del último párrafo, ¿qué significa la expresión 'lienzos vivos de la memoria colectiva y la aspiración popular'?",
+          "type": "vocabulary in context",
+          "options": [
+            "Lugares de exhibición temporal para eventos culturales específicos.",
+            "Espacios artísticos efímeros que cambian constantemente.",
+            "Representaciones visuales que conservan y expresan la historia y los deseos de la gente.",
+            "Obras de arte que solo pueden ser apreciadas por un grupo selecto de personas."
+          ],
+          "answer": "Representaciones visuales que conservan y expresan la historia y los deseos de la gente.",
+          "explanation": "El último párrafo habla del 'poder perdurable del arte público como agente de cambio cultural y social' y de cómo los murales 'transforman entornos urbanos'. La metáfora 'lienzos vivos' sugiere que los murales están llenos de vida y narran la historia ('memoria colectiva') y las esperanzas ('aspiración popular') de la comunidad, funcionando como un registro dinámico y expresivo."
+        }
+      ]
+    },
+    {
+      "topic": "the importance of sleep for students' learning and health",
+      "passage": "La privación del sueño en la población estudiantil es una preocupación creciente que impacta significativamente tanto el rendimiento académico como el bienestar general. Lejos de ser un simple inconveniente, la falta de descanso adecuado altera procesos cognitivos esenciales para el aprendizaje, como la consolidación de la memoria, la atención y la capacidad de resolución de problemas.\n\nDiversos estudios han demostrado una correlación directa entre la cantidad de horas de sueño y el desempeño escolar. Los estudiantes que duermen menos de las 7-9 horas recomendadas para adolescentes y adultos jóvenes tienden a presentar mayores dificultades para concentrarse en clase, menor retención de información y un incremento en la propensión a cometer errores. Esta merma en las funciones ejecutivas no solo dificulta la asimilación de nuevos conocimientos, sino que también puede afectar la toma de decisiones y la regulación emocional, lo que se traduce en un aumento del estrés y la frustración.\n\nAdemás de los efectos sobre la cognición, la privación crónica del sueño tiene profundas implicaciones para la salud física y mental. Un descanso insuficiente debilita el sistema inmunológico, haciendo a los estudiantes más susceptibles a enfermedades. A largo plazo, se asocia con un mayor riesgo de desarrollar problemas de salud crónicos como obesidad, diabetes y enfermedades cardiovasculares. En el ámbito de la salud mental, la falta de sueño exacerba los síntomas de ansiedad y depresión, creando un círculo vicioso donde el malestar emocional dificulta aún más el descanso.\n\nAbordar esta problemática requiere un enfoque multifacético. Por un lado, es crucial educar a los estudiantes, padres y educadores sobre la importancia vital del sueño. Por otro, se deben promover hábitos de higiene del sueño, como establecer horarios regulares para acostarse y levantarse, crear un ambiente propicio para el descanso y limitar la exposición a pantallas antes de dormir. Las instituciones educativas también pueden jugar un rol al considerar la carga de tareas y los horarios de clases, buscando un equilibrio que no sacrifique el tiempo de sueño esencial para el desarrollo integral de sus alumnos.",
+      "questions": [
+        {
+          "question": "¿Cuál es la idea principal del texto?",
+          "type": "main idea",
+          "options": [
+            "La necesidad de limitar el uso de pantallas antes de dormir para mejorar el rendimiento académico.",
+            "Los efectos perjudiciales de la falta de sueño en el aprendizaje y la salud de los estudiantes, y la importancia de abordarla.",
+            "La correlación entre las horas de sueño y el desarrollo de enfermedades crónicas en la población estudiantil.",
+            "Las estrategias que las instituciones educativas pueden implementar para reducir la carga de tareas de los estudiantes."
+          ],
+          "answer": "Los efectos perjudiciales de la falta de sueño en el aprendizaje y la salud de los estudiantes, y la importancia de abordarla.",
+          "explanation": "El texto desarrolla la idea central de que la privación del sueño afecta negativamente el rendimiento académico y la salud de los estudiantes, y propone la necesidad de un enfoque multifacético para solucionar este problema."
+        },
+        {
+          "question": "Según el texto, ¿qué se puede inferir acerca de la relación entre el malestar emocional y la falta de sueño en los estudiantes?",
+          "type": "inference",
+          "options": [
+            "Los estudiantes con buen estado de ánimo tienden a dormir mejor, independientemente de otros factores.",
+            "El malestar emocional es la causa principal de la falta de sueño en los estudiantes.",
+            "El estrés y la frustración son consecuencias inevitables de la falta de sueño, pero no afectan el estado emocional.",
+            "La falta de sueño puede empeorar el estado emocional, lo que a su vez dificulta el descanso."
+          ],
+          "answer": "La falta de sueño puede empeorar el estado emocional, lo que a su vez dificulta el descanso.",
+          "explanation": "El tercer párrafo menciona que la falta de sueño 'exacerba los síntomas de ansiedad y depresión, creando un círculo vicioso donde el malestar emocional dificulta aún más el descanso', lo que indica una relación bidireccional y perjudicial."
+        },
+        {
+          "question": "¿Qué función cumple el ejemplo de la consolidación de la memoria y la atención en el primer párrafo?",
+          "type": "interpretation",
+          "options": [
+            "Introducir el tema de las enfermedades crónicas asociadas con el descanso insuficiente.",
+            "Demostrar cómo la falta de sueño afecta directamente los procesos cognitivos necesarios para el aprendizaje.",
+            "Ilustrar las consecuencias a largo plazo de la privación del sueño en la salud física.",
+            "Explicar las razones por las cuales los estudiantes experimentan un aumento de la frustración."
+          ],
+          "answer": "Demostrar cómo la falta de sueño afecta directamente los procesos cognitivos necesarios para el aprendizaje.",
+          "explanation": "El primer párrafo explica que la falta de sueño 'altera procesos cognitivos esenciales para el aprendizaje, como la consolidación de la memoria, la atención y la capacidad de resolución de problemas', especificando cómo la privación del sueño impacta las funciones cerebrales relacionadas con el estudio."
+        },
+        {
+          "question": "El autor menciona la importancia de \"establecer horarios regulares para acostarse y levantarse\" y \"crear un ambiente propicio para el descanso\" como parte de las estrategias para abordar la privación del sueño. ¿Qué se puede deducir acerca de la perspectiva del autor sobre la solución a este problema?",
+          "type": "interpretation",
+          "options": [
+            "El autor cree que las instituciones educativas son las únicas capacitadas para implementar medidas efectivas contra la falta de sueño.",
+            "El autor considera que las soluciones más efectivas provienen de la intervención médica y farmacológica.",
+            "El autor enfatiza la responsabilidad individual y la adopción de hábitos saludables como componentes clave de la solución.",
+            "El autor sugiere que la educación sobre los riesgos del sueño es suficiente para resolver el problema."
+          ],
+          "answer": "El autor enfatiza la responsabilidad individual y la adopción de hábitos saludables como componentes clave de la solución.",
+          "explanation": "Al enumerar estas prácticas como parte de la promoción de 'hábitos de higiene del sueño', el autor sugiere que los estudiantes y sus familias tienen un papel activo y fundamental en la implementación de estas medidas para mejorar su descanso."
+        },
+        {
+          "question": "¿Cuál de las siguientes afirmaciones requiere que el lector conecte información de diferentes partes del texto para ser validada?",
+          "type": "inference",
+          "options": [
+            "El debilitamiento del sistema inmunológico es una consecuencia directa de dormir poco.",
+            "Los estudiantes adolescentes y adultos jóvenes necesitan entre 7 y 9 horas de sueño por noche.",
+            "La falta de sueño puede llevar a un aumento de errores en las tareas escolares.",
+            "La implementación de hábitos de sueño saludables y la educación son cruciales para mitigar los efectos negativos de la privación del sueño en los estudiantes."
+          ],
+          "answer": "La implementación de hábitos de sueño saludables y la educación son cruciales para mitigar los efectos negativos de la privación del sueño en los estudiantes.",
+          "explanation": "Para llegar a esta conclusión, el lector debe conectar la descripción de los efectos negativos del sueño (párrafos 1, 2, 3) con las soluciones propuestas (párrafo 4), entendiendo que los hábitos y la educación son las herramientas mencionadas para contrarrestar dichos efectos."
+        }
+      ]
+    }
+  ],
+  "oral": [
+    {
+      "type": "conversation",
+      "topic": "the PTA president asking the student to help organize the spring cultural festival",
+      "task": {
+        "instructions": "Escucha las cuatro intervenciones de la otra persona, las cuales se leerán en voz alta una a la vez sin aparecer en la pantalla.\nDespués de cada señal sonora, responde en voz alta en español dentro del límite de 20 segundos.\nSaluda a la persona por su nombre y título al comenzar la conversación, y despídete adecuadamente en el cuarto turno.",
+        "instructions_english": "Listen to the other person's four remarks, which will be read aloud one at a time without appearing on the screen.\nAfter each beep, answer aloud in Spanish within the 20-second time limit.\nGreet the person by name and title at the beginning of the conversation, and say a proper goodbye in the fourth turn.",
+        "heading": "Conversación",
+        "heading_english": "Conversation",
+        "content": "Escenario: Hablas con el Sr. Roberto Morales, presidente de la Asociación de Padres y Maestros, sobre la organización del festival cultural de primavera.\n\nTurno 1: Hola, maestro. Estamos planeando el festival cultural de primavera de este año y queríamos saber si su clase podría participar con alguna actividad especial.\nTurno 2: Me parece una excelente idea proponer un taller interactivo sobre tradiciones hispanas, pero ¿cómo planea vincular esta actividad con los objetivos de aprendizaje y la participación equitativa de las familias?\nTurno 3: Comprendo su enfoque pedagógico, pero algunos padres han expresado preocupación por el tiempo extra que esto requeriría fuera del horario escolar. ¿Cómo piensa justificar este esfuerzo adicional ante ellos?\nTurno 4: Su argumento me convence totalmente y creo que enriquecerá mucho a nuestra comunidad escolar. Muchísimas gracias por su dedicación y que tenga un excelente día.",
+        "content_english": "Scenario: You are speaking with Mr. Roberto Morales, president of the Parent Teacher Association, about organizing the spring cultural festival.\n\nTurno 1: Hello, teacher. We are planning this year's spring cultural festival and wanted to know if your class could participate with a special activity.\nTurno 2: I think proposing an interactive workshop on Hispanic traditions is an excellent idea, but how do you plan to connect this activity to learning objectives and equitable family engagement?\nTurno 3: I understand your pedagogical approach, but some parents have expressed concern about the extra time this would require outside of school hours. How do you plan to justify this additional effort to them?\nTurno 4: Your argument completely convinces me and I believe it will greatly enrich our school community. Thank you very much for your dedication and have a great day.",
+        "spanish": "Escucha las cuatro intervenciones de la otra persona, las cuales se leerán en voz alta una a la vez sin aparecer en la pantalla.\nDespués de cada señal sonora, responde en voz alta en español dentro del límite de 20 segundos.\nSaluda a la persona por su nombre y título al comenzar la conversación, y despídete adecuadamente en el cuarto turno.\n\nConversación\nEscenario: Hablas con el Sr. Roberto Morales, presidente de la Asociación de Padres y Maestros, sobre la organización del festival cultural de primavera.\n\nTurno 1: Hola, maestro. Estamos planeando el festival cultural de primavera de este año y queríamos saber si su clase podría participar con alguna actividad especial.\nTurno 2: Me parece una excelente idea proponer un taller interactivo sobre tradiciones hispanas, pero ¿cómo planea vincular esta actividad con los objetivos de aprendizaje y la participación equitativa de las familias?\nTurno 3: Comprendo su enfoque pedagógico, pero algunos padres han expresado preocupación por el tiempo extra que esto requeriría fuera del horario escolar. ¿Cómo piensa justificar este esfuerzo adicional ante ellos?\nTurno 4: Su argumento me convence totalmente y creo que enriquecerá mucho a nuestra comunidad escolar. Muchísimas gracias por su dedicación y que tenga un excelente día.",
+        "english": "Listen to the other person's four remarks, which will be read aloud one at a time without appearing on the screen.\nAfter each beep, answer aloud in Spanish within the 20-second time limit.\nGreet the person by name and title at the beginning of the conversation, and say a proper goodbye in the fourth turn.\n\nConversation\nScenario: You are speaking with Mr. Roberto Morales, president of the Parent Teacher Association, about organizing the spring cultural festival.\n\nTurno 1: Hello, teacher. We are planning this year's spring cultural festival and wanted to know if your class could participate with a special activity.\nTurno 2: I think proposing an interactive workshop on Hispanic traditions is an excellent idea, but how do you plan to connect this activity to learning objectives and equitable family engagement?\nTurno 3: I understand your pedagogical approach, but some parents have expressed concern about the extra time this would require outside of school hours. How do you plan to justify this additional effort to them?\nTurno 4: Your argument completely convinces me and I believe it will greatly enrich our school community. Thank you very much for your dedication and have a great day."
+      },
+      "turns": [
+        "Hola, maestro. Estamos planeando el festival cultural de primavera de este año y queríamos saber si su clase podría participar con alguna actividad especial.",
+        "Me parece una excelente idea proponer un taller interactivo sobre tradiciones hispanas, pero ¿cómo planea vincular esta actividad con los objetivos de aprendizaje y la participación equitativa de las familias?",
+        "Comprendo su enfoque pedagógico, pero algunos padres han expresado preocupación por el tiempo extra que esto requeriría fuera del horario escolar. ¿Cómo piensa justificar este esfuerzo adicional ante ellos?",
+        "Su argumento me convence totalmente y creo que enriquecerá mucho a nuestra comunidad escolar. Muchísimas gracias por su dedicación y que tenga un excelente día."
+      ],
+      "turns_english": [],
+      "shown": "Escenario: Hablas con el Sr. Roberto Morales, presidente de la Asociación de Padres y Maestros, sobre la organización del festival cultural de primavera.",
+      "shown_english": "Scenario: You are speaking with Mr. Roberto Morales, president of the Parent Teacher Association, about organizing the spring cultural festival.\n\nTurno 1: Hello, teacher. We are planning this year's spring cultural festival and wanted to know if your class could participate with a special activity.\nTurno 2: I think proposing an interactive workshop on Hispanic traditions is an excellent idea, but how do you plan to connect this activity to learning objectives and equitable family engagement?\nTurno 3: I understand your pedagogical approach, but some parents have expressed concern about the extra time this would require outside of school hours. How do you plan to justify this additional effort to them?\nTurno 4: Your argument completely convinces me and I believe it will greatly enrich our school community. Thank you very much for your dedication and have a great day."
+    },
+    {
+      "type": "qa",
+      "topic": "a bilingual school newspaper written by students",
+      "task": {
+        "instructions": "Grabe una sola respuesta en voz alta para ambas preguntas.\nSalude y diríjase a la persona nombrada en el escenario por su nombre y título exactos.",
+        "instructions_english": "Record a single spoken response for both questions.\nGreet and address the person named in the scenario by their exact name and title.",
+        "heading": "Preguntas",
+        "heading_english": "Questions",
+        "content": "Escenario: Durante una junta de facultad, el Dr. Mateo Silva, subdirector de la Escuela Secundaria San Lucas, le pide su opinión sobre la implementación de un periódico escolar bilingüe y le hace dos preguntas al respecto.\n\nPregunta 1: ¿Qué secciones incluiría en esta publicación para reflejar la realidad bilingüe de nuestra comunidad escolar y cómo organizaría el proceso de redacción con los estudiantes?\n\nPregunta 2: ¿De qué manera esta iniciativa literaria fortalecería el pensamiento crítico y la cohesión institucional a largo plazo entre los diferentes departamentos académicos?",
+        "content_english": "Scenario: During a faculty meeting, Dr. Mateo Silva, assistant principal of San Lucas Middle School, asks for your opinion on the implementation of a bilingual school newspaper and asks you two questions about it.\n\nPregunta 1: What sections would you include in this publication to reflect the bilingual reality of our school community and how would you organize the writing process with the students?\n\nPregunta 2: In what way would this literary initiative strengthen critical thinking and long-term institutional cohesion among the different academic departments?",
+        "spanish": "Grabe una sola respuesta en voz alta para ambas preguntas.\nSalude y diríjase a la persona nombrada en el escenario por su nombre y título exactos.\n\nPreguntas\nEscenario: Durante una junta de facultad, el Dr. Mateo Silva, subdirector de la Escuela Secundaria San Lucas, le pide su opinión sobre la implementación de un periódico escolar bilingüe y le hace dos preguntas al respecto.\n\nPregunta 1: ¿Qué secciones incluiría en esta publicación para reflejar la realidad bilingüe de nuestra comunidad escolar y cómo organizaría el proceso de redacción con los estudiantes?\n\nPregunta 2: ¿De qué manera esta iniciativa literaria fortalecería el pensamiento crítico y la cohesión institucional a largo plazo entre los diferentes departamentos académicos?",
+        "english": "Record a single spoken response for both questions.\nGreet and address the person named in the scenario by their exact name and title.\n\nQuestions\nScenario: During a faculty meeting, Dr. Mateo Silva, assistant principal of San Lucas Middle School, asks for your opinion on the implementation of a bilingual school newspaper and asks you two questions about it.\n\nPregunta 1: What sections would you include in this publication to reflect the bilingual reality of our school community and how would you organize the writing process with the students?\n\nPregunta 2: In what way would this literary initiative strengthen critical thinking and long-term institutional cohesion among the different academic departments?"
+      },
+      "questions": [
+        "¿Qué secciones incluiría en esta publicación para reflejar la realidad bilingüe de nuestra comunidad escolar y cómo organizaría el proceso de redacción con los estudiantes?",
+        "¿De qué manera esta iniciativa literaria fortalecería el pensamiento crítico y la cohesión institucional a largo plazo entre los diferentes departamentos académicos?"
+      ],
+      "questions_english": [],
+      "shown": "Escenario: Durante una junta de facultad, el Dr. Mateo Silva, subdirector de la Escuela Secundaria San Lucas, le pide su opinión sobre la implementación de un periódico escolar bilingüe y le hace dos preguntas al respecto.",
+      "shown_english": "Scenario: During a faculty meeting, Dr. Mateo Silva, assistant principal of San Lucas Middle School, asks for your opinion on the implementation of a bilingual school newspaper and asks you two questions about it.\n\nPregunta 1: What sections would you include in this publication to reflect the bilingual reality of our school community and how would you organize the writing process with the students?\n\nPregunta 2: In what way would this literary initiative strengthen critical thinking and long-term institutional cohesion among the different academic departments?"
+    },
+    {
+      "type": "presentation",
+      "topic": "5th grade, social studies: the U.S. Constitution and citizens' rights",
+      "task": {
+        "instructions": "Presente a su clase una breve exposición sobre la Constitución de los Estados Unidos y los derechos de los ciudadanos.\nEn su presentación, asegúrese de:\n- Introducir el tema y explicar 2 o 3 ideas importantes relacionadas con la Constitución y los derechos.\n- Proporcionar un ejemplo concreto para ilustrar el concepto.\n- Conectar el tema directamente con la vida diaria de los estudiantes.\n- Utilizar vocabulario académico apropiado para el nivel.\n- Terminar con una breve transición o conclusión.",
+        "instructions_english": "Present a short presentation to your class about the U.S. Constitution and citizens' rights.\nIn your presentation, make sure to:\n- Introduce the topic and explain 2 or 3 important ideas related to the Constitution and rights.\n- Provide a concrete example to illustrate the concept.\n- Connect the topic directly to the students' daily lives.\n- Use appropriate academic vocabulary for the level.\n- End with a brief transition or conclusion.",
+        "heading": "Presentación",
+        "heading_english": "Presentation",
+        "content": "Grado: Quinto grado\nTema: Presente a su clase la Constitución de los Estados Unidos y los derechos fundamentales de los ciudadanos.\n\nInformación de apoyo:\n- La Constitución establece las leyes fundamentales del país y protege las libertades individuales.\n- La Declaración de Derechos garantiza la libertad de expresión y de culto.\n- Los ciudadanos tienen tanto derechos como responsabilidades cívicas en la comunidad.",
+        "content_english": "Grade: Fifth grade\nTopic: Present to your class the U.S. Constitution and the fundamental rights of citizens.\n\nSupporting information:\n- The Constitution establishes the fundamental laws of the country and protects individual liberties.\n- The Bill of Rights guarantees freedom of speech and religion.\n- Citizens have both rights and civic responsibilities in the community.",
+        "spanish": "Presente a su clase una breve exposición sobre la Constitución de los Estados Unidos y los derechos de los ciudadanos.\nEn su presentación, asegúrese de:\n- Introducir el tema y explicar 2 o 3 ideas importantes relacionadas con la Constitución y los derechos.\n- Proporcionar un ejemplo concreto para ilustrar el concepto.\n- Conectar el tema directamente con la vida diaria de los estudiantes.\n- Utilizar vocabulario académico apropiado para el nivel.\n- Terminar con una breve transición o conclusión.\n\nPresentación\nGrado: Quinto grado\nTema: Presente a su clase la Constitución de los Estados Unidos y los derechos fundamentales de los ciudadanos.\n\nInformación de apoyo:\n- La Constitución establece las leyes fundamentales del país y protege las libertades individuales.\n- La Declaración de Derechos garantiza la libertad de expresión y de culto.\n- Los ciudadanos tienen tanto derechos como responsabilidades cívicas en la comunidad.",
+        "english": "Present a short presentation to your class about the U.S. Constitution and citizens' rights.\nIn your presentation, make sure to:\n- Introduce the topic and explain 2 or 3 important ideas related to the Constitution and rights.\n- Provide a concrete example to illustrate the concept.\n- Connect the topic directly to the students' daily lives.\n- Use appropriate academic vocabulary for the level.\n- End with a brief transition or conclusion.\n\nPresentation\nGrade: Fifth grade\nTopic: Present to your class the U.S. Constitution and the fundamental rights of citizens.\n\nSupporting information:\n- The Constitution establishes the fundamental laws of the country and protects individual liberties.\n- The Bill of Rights guarantees freedom of speech and religion.\n- Citizens have both rights and civic responsibilities in the community."
+      }
+    },
+    {
+      "type": "situation",
+      "topic": "sending family communication through a mobile app or as printed notes",
+      "task": {
+        "instructions": "Salude a la Dra. Elena Ríos por su nombre y dígale qué método de comunicación prefiere para las familias.\nProporcione al menos dos razones convincentes para apoyar su recomendación.\nExplique cómo esta opción beneficia a los estudiantes, a las familias o a la comunidad escolar.\nAborde las consecuencias prácticas de su recomendación.\nGrabe su respuesta de dos minutos.",
+        "instructions_english": "Greet Dr. Elena Ríos by name and state which communication method you prefer for families.\nProvide at least two convincing reasons to support your recommendation.\nExplain how this option benefits students, families, or the school community.\nAddress the practical consequences of your recommendation.\nRecord your two-minute response.",
+        "heading": "Situación",
+        "heading_english": "Situation",
+        "content": "La Dra. Elena Ríos, directora de la Escuela Primaria Valle Verde, está evaluando la política escolar para enviar comunicatorios importantes a los padres y apoderados.\nElla le pide su recomendación sobre si debemos implementar una aplicación móvil exclusiva para la escuela o continuar enviando notas impresas en las mochilas.\nLa aplicación móvil ofrece traducción automática instantánea y notificaciones push, pero requiere acceso a internet y teléfonos inteligentes.\nLas notas impresas garantizan que todas las familias reciban la información físicamente, pero implican costos de papel, demoras en la entrega y barreras con los idiomas.\nPor favor, comparta su perspectiva profesional con la Dra. Ríos.",
+        "content_english": "Dr. Elena Ríos, principal of Valle Verde Elementary School, is evaluating the school policy for sending important communications to parents and guardians.\nShe asks for your recommendation on whether we should implement an exclusive school mobile app or continue sending printed notes in backpacks.\nThe mobile app offers instant automatic translation and push notifications, but requires internet access and smartphones.\nPrinted notes ensure that all families receive the information physically, but involve paper costs, delivery delays, and language barriers.\nPlease share your professional perspective with Dr. Ríos.",
+        "spanish": "Salude a la Dra. Elena Ríos por su nombre y dígale qué método de comunicación prefiere para las familias.\nProporcione al menos dos razones convincentes para apoyar su recomendación.\nExplique cómo esta opción beneficia a los estudiantes, a las familias o a la comunidad escolar.\nAborde las consecuencias prácticas de su recomendación.\nGrabe su respuesta de dos minutos.\n\nSituación\nLa Dra. Elena Ríos, directora de la Escuela Primaria Valle Verde, está evaluando la política escolar para enviar comunicatorios importantes a los padres y apoderados.\nElla le pide su recomendación sobre si debemos implementar una aplicación móvil exclusiva para la escuela o continuar enviando notas impresas en las mochilas.\nLa aplicación móvil ofrece traducción automática instantánea y notificaciones push, pero requiere acceso a internet y teléfonos inteligentes.\nLas notas impresas garantizan que todas las familias reciban la información físicamente, pero implican costos de papel, demoras en la entrega y barreras con los idiomas.\nPor favor, comparta su perspectiva profesional con la Dra. Ríos.",
+        "english": "Greet Dr. Elena Ríos by name and state which communication method you prefer for families.\nProvide at least two convincing reasons to support your recommendation.\nExplain how this option benefits students, families, or the school community.\nAddress the practical consequences of your recommendation.\nRecord your two-minute response.\n\nSituation\nDr. Elena Ríos, principal of Valle Verde Elementary School, is evaluating the school policy for sending important communications to parents and guardians.\nShe asks for your recommendation on whether we should implement an exclusive school mobile app or continue sending printed notes in backpacks.\nThe mobile app offers instant automatic translation and push notifications, but requires internet access and smartphones.\nPrinted notes ensure that all families receive the information physically, but involve paper costs, delivery delays, and language barriers.\nPlease share your professional perspective with Dr. Ríos."
+      }
+    }
+  ],
+  "writing": [
+    {
+      "type": "correspondence",
+      "topic": "the public library inviting the class to a bilingual storytelling program",
+      "task": {
+        "instructions": "Escribe una respuesta formal en español de entre 220 y 250 palabras dirigida a la biblioteca pública.\nIncluye un saludo formal que termine con dos puntos y responde a cada una de las tres preguntas planteadas en el mensaje.\nArgumenta detalladamente sobre la importancia de integrar la literatura bilingüe en el currículo escolar y cierra la carta de manera profesional.",
+        "instructions_english": "Write a formal response in Spanish between 220 and 250 words addressed to the public library.\nInclude a formal greeting ending with a colon and answer each of the three questions raised in the message.\nArgue in detail about the importance of integrating bilingual literature into the school curriculum and close the letter professionally.",
+        "heading": "Carta de Roberto Garza (director de la Biblioteca Pública de Oak Creek)",
+        "heading_english": "Letter from Roberto Garza (Director of the Oak Creek Public Library)",
+        "content": "14 de noviembre de 2024\n\nEstimada maestra de cuarto grado:\n\nLe escribo desde la Biblioteca Pública de Oak Creek en relación con nuestro próximo programa de cuentacuentos bilingües, el cual busca enriquecer la experiencia de alfabetización de los estudiantes en nuestra comunidad.\n\nNos encantaría contar con la participación activa de su clase de cuarto grado en esta iniciativa comunitaria que promueve el bilingüismo y la preservación cultural.\n\nAntes de formalizar la invitación, nos gustaría saber cuáles son los principales desafíos pedagógicos que enfrenta al fomentar la lectura bilingüe entre sus alumnos y qué criterios metodológicos utiliza para seleccionar textos que reflejen la realidad sociolingüística de Texas.\n\nAsimismo, quisiéramos conocer su opinión sobre cómo podemos estructurar las sesiones para que complementen de manera efectiva los objetivos de aprendizaje de su plan de estudios actual.\n\nAgradezco de antemano su tiempo y su valiosa labor educativa.\n\nAtentamente,\n\nRoberto Garza\nDirector de la Biblioteca Pública de Oak Creek",
+        "content_english": "November 14, 2024\n\nDear fourth-grade teacher:\n\nI am writing to you from the Oak Creek Public Library regarding our upcoming bilingual storytelling program, which seeks to enrich the literacy experience of students in our community.\n\nWe would love to count on the active participation of your fourth-grade class in this community initiative that promotes bilingualism and cultural preservation.\n\nBefore formalizing the invitation, we would like to know what the main pedagogical challenges are that you face when encouraging bilingual reading among your students and what methodological criteria you use to select texts that reflect the sociolinguistic reality of Texas.\n\nLikewise, we would like to know your opinion on how we can structure the sessions so that they effectively complement the learning objectives of your current curriculum.\n\nI thank you in advance for your time and your valuable educational work.\n\nSincerely,\n\nRoberto Garza\nDirector of the Oak Creek Public Library",
+        "spanish": "Escribe una respuesta formal en español de entre 220 y 250 palabras dirigida a la biblioteca pública.\nIncluye un saludo formal que termine con dos puntos y responde a cada una de las tres preguntas planteadas en el mensaje.\nArgumenta detalladamente sobre la importancia de integrar la literatura bilingüe en el currículo escolar y cierra la carta de manera profesional.\n\nCarta de Roberto Garza (director de la Biblioteca Pública de Oak Creek)\n14 de noviembre de 2024\n\nEstimada maestra de cuarto grado:\n\nLe escribo desde la Biblioteca Pública de Oak Creek en relación con nuestro próximo programa de cuentacuentos bilingües, el cual busca enriquecer la experiencia de alfabetización de los estudiantes en nuestra comunidad.\n\nNos encantaría contar con la participación activa de su clase de cuarto grado en esta iniciativa comunitaria que promueve el bilingüismo y la preservación cultural.\n\nAntes de formalizar la invitación, nos gustaría saber cuáles son los principales desafíos pedagógicos que enfrenta al fomentar la lectura bilingüe entre sus alumnos y qué criterios metodológicos utiliza para seleccionar textos que reflejen la realidad sociolingüística de Texas.\n\nAsimismo, quisiéramos conocer su opinión sobre cómo podemos estructurar las sesiones para que complementen de manera efectiva los objetivos de aprendizaje de su plan de estudios actual.\n\nAgradezco de antemano su tiempo y su valiosa labor educativa.\n\nAtentamente,\n\nRoberto Garza\nDirector de la Biblioteca Pública de Oak Creek",
+        "english": "Write a formal response in Spanish between 220 and 250 words addressed to the public library.\nInclude a formal greeting ending with a colon and answer each of the three questions raised in the message.\nArgue in detail about the importance of integrating bilingual literature into the school curriculum and close the letter professionally.\n\nLetter from Roberto Garza (Director of the Oak Creek Public Library)\nNovember 14, 2024\n\nDear fourth-grade teacher:\n\nI am writing to you from the Oak Creek Public Library regarding our upcoming bilingual storytelling program, which seeks to enrich the literacy experience of students in our community.\n\nWe would love to count on the active participation of your fourth-grade class in this community initiative that promotes bilingualism and cultural preservation.\n\nBefore formalizing the invitation, we would like to know what the main pedagogical challenges are that you face when encouraging bilingual reading among your students and what methodological criteria you use to select texts that reflect the sociolinguistic reality of Texas.\n\nLikewise, we would like to know your opinion on how we can structure the sessions so that they effectively complement the learning objectives of your current curriculum.\n\nI thank you in advance for your time and your valuable educational work.\n\nSincerely,\n\nRoberto Garza\nDirector of the Oak Creek Public Library"
+      }
+    },
+    {
+      "type": "opinion",
+      "topic": "whether elementary schools should replace letter grades with standards-based report cards",
+      "task": {
+        "instructions": "Escribe un ensayo de opinión sobre si las escuelas primarias deben reemplazar las calificaciones con letras por boletas de calificaciones basadas en estándares. Sustenta tus ideas indicando un mínimo de dos ventajas y dos desventajas.",
+        "instructions_english": "Write an opinion essay on whether elementary schools should replace letter grades with standards-based report cards. Support your ideas by indicating a minimum of two advantages and two disadvantages.",
+        "heading": "",
+        "heading_english": "",
+        "content": "",
+        "content_english": "",
+        "spanish": "Escribe un ensayo de opinión sobre si las escuelas primarias deben reemplazar las calificaciones con letras por boletas de calificaciones basadas en estándares. Sustenta tus ideas indicando un mínimo de dos ventajas y dos desventajas.",
+        "english": "Write an opinion essay on whether elementary schools should replace letter grades with standards-based report cards. Support your ideas by indicating a minimum of two advantages and two disadvantages."
+      }
+    }
+  ]
+}

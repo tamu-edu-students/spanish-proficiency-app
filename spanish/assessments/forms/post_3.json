@@ -1,0 +1,577 @@
+{
+  "id": "post_3",
+  "kind": "post",
+  "level": "B2",
+  "listening": [
+    {
+      "level": "B2",
+      "selection_type": "dialogue",
+      "title": "La Noche de Alfabetización Familiar",
+      "speakers": [
+        {
+          "name": "Maestra Carmen Salgado",
+          "role": "Maestra de primer grado bilingüe"
+        },
+        {
+          "name": "Maestro Javier Morales",
+          "role": "Maestro de cuarto grado de doble inmersión"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Maestra Carmen Salgado",
+          "text": "Javier, no sé tú, pero a mí la planeación de la Noche de Alfabetización Bilingüe me tiene sumamente preocupada este año."
+        },
+        {
+          "speaker": "Maestro Javier Morales",
+          "text": "Comprendo tu inquietud, Carmen, especialmente considerando que la asistencia de los padres de familia disminuyó notablemente en el evento del semestre pasado."
+        },
+        {
+          "speaker": "Maestra Carmen Salgado",
+          "text": "Exactamente, por eso mismo propongo que reorganicemos la estructura de los talleres para que no sean tan teóricos y aburridos."
+        },
+        {
+          "speaker": "Maestro Javier Morales",
+          "text": "Ojalá que los directivos acepten nuestra propuesta de incluir actividades prácticas donde los padres experimenten estrategias de lectura en el hogar."
+        },
+        {
+          "speaker": "Maestra Carmen Salgado",
+          "text": "Ese es el punto clave. Si logramos que las familias comprendan la importancia de mantener el desarrollo del español mientras sus hijos adquieren el inglés, el impacto será perdurable."
+        },
+        {
+          "speaker": "Maestro Javier Morales",
+          "text": "Tienes toda la razón. Además, debemos insistir en que los materiales que entreguemos no sean meras fotocopias, sino recursos interactivos que ellos puedan reutilizar."
+        },
+        {
+          "speaker": "Maestra Carmen Salgado",
+          "text": "Podríamos solicitar fondos adicionales al comité de padres y maestros para comprar libros bilingües de literatura infantil contemporánea."
+        },
+        {
+          "speaker": "Maestro Javier Morales",
+          "text": "Me parece una excelente iniciativa, aunque dudo que el presupuesto actual alcance para tanto sin una recaudación previa."
+        },
+        {
+          "speaker": "Maestra Carmen Salgado",
+          "text": "Bueno, pues entonces organicemos una venta de libros usados la próxima semana para subsidiar la compra de los nuevos ejemplares antes del evento."
+        },
+        {
+          "speaker": "Maestro Javier Morales",
+          "text": "Manos a la obra entonces; redactaré la solicitud formal para presentársela a la dirección escolar a primera hora de mañana."
+        }
+      ],
+      "questions": [
+        {
+          "question": "¿Qué problema principal señala la maestra Carmen Salgado al inicio de la conversación?",
+          "options": [
+            "La disminución de la asistencia de los padres al evento anterior",
+            "La negativa de los directivos a aceptar nuevas propuestas",
+            "La mala calidad de las fotocopias que se entregan en los talleres",
+            "La falta de presupuesto en la escuela para comprar libros"
+          ],
+          "answer": "La disminución de la asistencia de los padres al evento anterior",
+          "explanation": "Javier menciona explícitamente que la asistencia de los padres disminuyó notablemente en el evento del semestre pasado como respuesta a la preocupación inicial de Carmen.",
+          "explanation_english": "Javier explicitly mentions that parental attendance decreased noticeably in the event of the last semester in response to Carmen's initial concern."
+        },
+        {
+          "question": "¿Cuál es el contexto principal de este diálogo?",
+          "options": [
+            "Una discusión sobre la contratación de nuevos profesores bilingües",
+            "Una reunión administrativa para evaluar el rendimiento de los estudiantes",
+            "Un taller de capacitación sobre metodologías de enseñanza en inglés",
+            "Dos maestros planeando una actividad comunitaria de alfabetización escolar"
+          ],
+          "answer": "Dos maestros planeando una actividad comunitaria de alfabetización escolar",
+          "explanation": "La conversación transcurre entre dos docentes que organizan la Noche de Alfabetización Bilingüe y buscan mejorar la participación familiar.",
+          "explanation_english": "The conversation takes place between two teachers organizing the Bilingual Literacy Night and seeking to improve family participation."
+        },
+        {
+          "question": "¿Qué se puede inferir sobre la actitud de los maestros hacia el evento?",
+          "options": [
+            "Prefieren cancelar el programa debido a las restricciones presupuestarias",
+            "Consideran que los padres ya dominan las estrategias de lectura en el hogar",
+            "Buscan activamente transformar la dinámica para hacerla más útil y atractiva",
+            "Están resignados a que el evento sea un fracaso por falta de interés"
+          ],
+          "answer": "Buscan activamente transformar la dinámica para hacerla más útil y atractiva",
+          "explanation": "A pesar de los desafíos, ambos proponen estrategias concretas como talleres prácticos y la búsqueda de fondos, mostrando un compromiso genuino con el éxito del evento.",
+          "explanation_english": "Despite the challenges, both propose concrete strategies such as practical workshops and fundraising, showing a genuine commitment to the success of the event."
+        },
+        {
+          "question": "¿Qué decisión toman los maestros al final de la conversación para resolver el problema financiero?",
+          "options": [
+            "Reducir la cantidad de materiales que se entregarán durante la noche de alfabetización",
+            "Solicitar un préstamo personal al comité directivo de la escuela",
+            "Organizar una venta de libros usados para subsidiar la compra de ejemplares nuevos",
+            "Pedirle a los padres de familia que traigan sus propias herramientas de lectura"
+          ],
+          "answer": "Organizar una venta de libros usados para subsidiar la compra de ejemplares nuevos",
+          "explanation": "Carmen propone explícitamente organizar una venta de libros usados para financiar los nuevos ejemplares, y Javier acepta la idea redactando la solicitud para la dirección.",
+          "explanation_english": "Carmen explicitly proposes organizing a used book sale to fund the new copies, and Javier accepts the idea by drafting the request for management."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "two teachers organizing the school's family literacy night",
+      "audio": "post_3_L1.mp3"
+    },
+    {
+      "level": "B2",
+      "selection_type": "narrative",
+      "title": "El huerto escolar y comunitario",
+      "speakers": [
+        {
+          "name": "Elena Morales",
+          "role": "Voluntaria y madre de familia"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Elena Morales",
+          "text": "Buenos días a toda la comunidad escolar de la primaria Robles. Como coordinadora del comité de padres y voluntaria en este programa bilingüe, quiero compartir cómo transformamos el espacio baldío detrás de la biblioteca en nuestro próspero huerto comunitario. Al principio, cuando propuse la iniciativa el otoño pasado, muchos dudaban de que pudiéramos superar la escasez de fondos y la resistencia inicial de la administración. Sin embargo, gracias a que insistí en que integráramos el huerto directamente con el currículo de ciencias para los grados de tercero a quinto, la directora finalmente aprobó el proyecto, exigiendo que fuera sostenible sin presupuesto adicional."
+        },
+        {
+          "speaker": "Elena Morales",
+          "text": "Para lograrlo, organizamos jornadas sabatinas donde familias enteras de diversas procedencias colaboraron hombro con hombro. Los estudiantes de cuarto grado midieron parcelas y calcularon el crecimiento de las hortalizas en sus clases de matemáticas, mientras que los más pequeños pintaron carteles bilingües para identificar cada planta. No fue fácil coordinar los horarios de riego durante las vacaciones de primavera, ni evitar que las plagas destruyeran los tomates, pero la motivación nunca decayó. Cada obstáculo se convirtió en una valiosa lección de perseverancia para los niños, quienes veían el reflejo de sus propias culturas en las plantas nativas que cultivaban con tanto esmero."
+        },
+        {
+          "speaker": "Elena Morales",
+          "text": "Hoy en día, este espacio no es solamente un terreno lleno de verduras y flores polinizadoras, sino un auténtico puente cultural que une a los padres hispanohablantes y anglohablantes de nuestra escuela. Los frutos de nuestra cosecha se donan semanalmente a la despensa de alimentos local, y los maestros ya están planeando incorporar talleres de cocina saludable para el próximo ciclo escolar. Me llena de profunda satisfacción ver cómo lo que empezó como un sueño solitario ha florecido hasta convertirse en el corazón palpitante de nuestra comunidad educativa, demostrando que cuando las familias nos involucramos activamente, no hay meta inalcanzable para el éxito de nuestros hijos."
+        }
+      ],
+      "questions": [
+        {
+          "question": "¿Qué requisito impuso la dirección para aprobar el proyecto del huerto?",
+          "options": [
+            "Que se terminara de construir antes de las vacaciones de primavera.",
+            "Que fuera sostenible sin un presupuesto adicional.",
+            "Que se financiara exclusivamente con donaciones de la despensa local.",
+            "Que fuera atendido únicamente por los maestros de ciencias."
+          ],
+          "answer": "Que fuera sostenible sin un presupuesto adicional.",
+          "explanation": "En el primer párrafo se menciona explícitamente que la directora aprobó el proyecto exigiendo que fuera sostenible sin presupuesto adicional.",
+          "explanation_english": "The first paragraph explicitly mentions that the principal approved the project by demanding that it be sustainable with no additional budget."
+        },
+        {
+          "question": "¿Cuál es el tema principal de la narración de Elena?",
+          "options": [
+            "El proceso de colaboración comunitaria y escolar para construir un huerto educativo.",
+            "La falta de fondos en las escuelas públicas de Texas para programas bilingües.",
+            "Los problemas causados por las plagas en las hortalizas durante la primavera.",
+            "La importancia de las clases de matemáticas y ciencias en la primaria Robles."
+          ],
+          "answer": "El proceso de colaboración comunitaria y escolar para construir un huerto educativo.",
+          "explanation": "La narración describe cronológicamente cómo la comunidad escolar superó los obstáculos para crear y mantener el huerto.",
+          "explanation_english": "The narration chronologically describes how the school community overcame obstacles to create and maintain the garden."
+        },
+        {
+          "question": "¿Qué se puede inferir sobre el impacto del huerto en la escuela?",
+          "options": [
+            "Ha causado conflictos frecuentes entre los padres anglohablantes y los maestros.",
+            "Ha provocado que la administración reduzca el espacio dedicado a la biblioteca.",
+            "Ha fortalecido la relación entre las familias y ha enriquecido la experiencia de aprendizaje bilingüe.",
+            "Ha obligado a la escuela a suspender las clases regulares de ciencias y matemáticas."
+          ],
+          "answer": "Ha fortalecido la relación entre las familias y ha enriquecido la experiencia de aprendizaje bilingüe.",
+          "explanation": "El texto infiere y afirma que el huerto funciona como un puente cultural entre familias y se integra con las clases.",
+          "explanation_english": "The text infers and states that the garden acts as a cultural bridge between families and integrates with classes."
+        },
+        {
+          "question": "¿Con qué propósito principal menciona la oradora los desafíos superados, como las plagas y la coordinación?",
+          "options": [
+            "Para criticar la falta de apoyo por parte de los maestros de la primaria.",
+            "Para explicar por qué la cosecha de tomates no pudo ser donada a tiempo.",
+            "Para destacar la perseverancia de los estudiantes y la efectividad de la colaboración comunitaria.",
+            "Para demostrar que el proyecto del huerto fue un error desde el principio."
+          ],
+          "answer": "Para destacar la perseverancia de los estudiantes y la efectividad de la colaboración comunitaria.",
+          "explanation": "Elena explica que cada obstáculo se convirtió en una lección de perseverancia que fortaleció el proyecto.",
+          "explanation_english": "Elena explains that each obstacle became a lesson in perseverance that strengthened the project."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "a volunteer describing the community garden that students and families built",
+      "audio": "post_3_L2.mp3"
+    },
+    {
+      "level": "B2",
+      "selection_type": "informational",
+      "title": "Programa de Verano de Nutrición y Lectura Bilingüe",
+      "speakers": [
+        {
+          "name": "Dra. Elena Vargas",
+          "role": "Directora de la Escuela Primaria Riverbend"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Dra. Elena Vargas",
+          "text": "Estimadas familias de nuestra comunidad escolar bilingüe en Riverbend, les habla la doctora Elena Vargas, directora. Al acercarse el receso estival, me dirijo a ustedes para informarles sobre los recursos indispensables que nuestra escuela ofrecerá durante los meses de junio y julio para garantizar que el desarrollo integral de sus hijos no se detenga. Para mitigar la inseguridad alimentaria que frecuentemente afecta a nuestros estudiantes durante las vacaciones, implementaremos nuevamente el programa de comidas nutritivas de verano, ofreciendo desayunos y almuerzos gratuitos de lunes a viernes en la cafetería principal para cualquier menor de dieciocho años, sin necesidad de inscripción previa ni requisitos de ingresos."
+        },
+        {
+          "speaker": "Dra. Elena Vargas",
+          "text": "Asimismo, con el fin de contrarrestar el conocido retroceso académico estival que tanto perjudica la retención del bilingüismo, abriremos nuestra biblioteca comunitaria bilingüe todos los martes y jueves por la mañana. Este espacio contará con una colección ampliada de literatura infantil tanto en español como en inglés, acompañada de talleres interactivos de lectura guiada dirigidos por nuestros propios maestros de educación bilingüe. Es fundamental que continuemos fomentando el hábito lector en ambos idiomas para que los alumnos mantengan el nivel de competencia lingüística alcanzado durante el ciclo escolar y regresen en otoño preparados para el siguiente grado."
+        },
+        {
+          "speaker": "Dra. Elena Vargas",
+          "text": "Exhorto encarecidamente a los padres y tutores a que aprovechen estas iniciativas diseñadas específicamente para apoyar el bienestar socioemocional y cognitivo de nuestra comunidad. Si bien el verano representa un tiempo de descanso, también constituye una oportunidad invaluable para fortalecer el vínculo familiar a través de la educación y la salud nutricional. Les deseamos un descanso seguro y enriquecedor, y esperamos verlos pronto en nuestras instalaciones participando activamente en estas actividades que benefician directamente el futuro de nuestros queridos estudiantes."
+        }
+      ],
+      "questions": [
+        {
+          "question": "¿Qué requisito deben cumplir los menores para recibir las comidas gratuitas durante el verano?",
+          "options": [
+            "Demostrar residencia permanente en el distrito escolar",
+            "Presentar una tarjeta de identificación escolar de la primaria Riverbend",
+            "Ninguno, ya que no se requiere inscripción ni comprobante de ingresos",
+            "Estar inscritos previamente en el programa de doble inmersión"
+          ],
+          "answer": "Ninguno, ya que no se requiere inscripción ni comprobante de ingresos",
+          "explanation": "El mensaje indica explícitamente que las comidas se ofrecen sin necesidad de inscripción previa ni requisitos de ingresos.",
+          "explanation_english": "The message explicitly states that meals are offered without the need for prior registration or income requirements."
+        },
+        {
+          "question": "¿Cuál es el propósito principal de este mensaje transmitido por la directora?",
+          "options": [
+            "Solicitar voluntarios comunitarios para supervisar la biblioteca escolar durante las vacaciones",
+            "Informar a las familias sobre los servicios de nutrición y lectura disponibles en la escuela durante el verano",
+            "Anunciar cambios importantes en el calendario oficial del próximo ciclo escolar bilingüe",
+            "Invitar a los padres a una junta urgente sobre el presupuesto de educación primaria"
+          ],
+          "answer": "Informar a las familias sobre los servicios de nutrición y lectura disponibles en la escuela durante el verano",
+          "explanation": "La directora explica detalladamente los programas de comidas gratuitas y la apertura de la biblioteca bilingüe para apoyar a los estudiantes en el verano.",
+          "explanation_english": "The principal explains in detail the free meal programs and the opening of the bilingual library to support students during the summer."
+        },
+        {
+          "question": "¿Qué se puede inferir razonablemente sobre el impacto del programa de lectura bilingüe?",
+          "options": [
+            "Ayudará a prevenir la pérdida de habilidades lingüísticas en los dos idiomas durante las vacaciones",
+            "Garantizará que todos los estudiantes reciban una calificación perfecta en otoño",
+            "Obligará a las familias a comprar libros nuevos cada semana para el hogar",
+            "Reemplazará por completo la enseñanza escolar formal durante los meses de junio y julio"
+          ],
+          "answer": "Ayudará a prevenir la pérdida de habilidades lingüísticas en los dos idiomas durante las vacaciones",
+          "explanation": "Se menciona que la biblioteca busca contrarrestar el retroceso académico estival y mantener la competencia lingüística alcanzada.",
+          "explanation_english": "It is mentioned that the library seeks to counteract summer academic regression and maintain the linguistic competence achieved."
+        },
+        {
+          "question": "¿Cómo justifica la directora la necesidad de abrir la biblioteca escolar durante el verano?",
+          "options": [
+            "Mediante la conexión directa entre la lectura constante y la retención del bilingüismo en los alumnos",
+            "Argumentando que los maestros voluntarios necesitan horas adicionales de práctica",
+            "Señalando que el rendimiento en matemáticas ha disminuido notablemente este año",
+            "Citando estadísticas oficiales sobre el aumento de la población estudiantil en el distrito"
+          ],
+          "answer": "Mediante la conexión directa entre la lectura constante y la retención del bilingüismo en los alumnos",
+          "explanation": "La directora vincula la apertura de la biblioteca con la necesidad de contrarrestar el retroceso académico y mantener el bilingüismo.",
+          "explanation_english": "The principal links the opening of the library with the need to counteract academic regression and maintain bilingualism."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "a district message to families about free summer meals and reading programs",
+      "audio": "post_3_L3.mp3"
+    }
+  ],
+  "reading": [
+    {
+      "topic": "building a culture of reading at home and at school",
+      "passage": "Fomentar una cultura de lectura sólida desde los primeros años es un pilar fundamental para el desarrollo académico y personal de los niños. Más allá de la adquisición de habilidades lectoescritoras, la lectura regular en el hogar y en el entorno escolar sienta las bases para la curiosidad intelectual, la empatía y la capacidad de pensamiento crítico.\n\nEn el ámbito familiar, la implicación de los padres y cuidadores es insustituible. La lectura compartida, donde un adulto lee en voz alta a un niño, no solo expone a este último a un vocabulario más rico y estructuras gramaticales complejas de lo que podría encontrar por sí solo, sino que también fortalece el vínculo afectivo. La creación de rutinas de lectura, como un momento antes de dormir, convierte la lectura en una actividad placentera y esperada, asociándola con seguridad y afecto. Asimismo, el acceso a una variedad de materiales de lectura en casa, desde libros ilustrados hasta revistas apropiadas para la edad, permite al niño explorar sus intereses y desarrollar autonomía en su elección.\n\nParalelamente, las instituciones educativas tienen un rol crucial en la consolidación de esta cultura. Las bibliotecas escolares bien surtidas y accesibles, los programas de fomento a la lectura dirigidos por personal capacitado y la integración de la lectura en todas las áreas del currículo son estrategias efectivas. Cuando los docentes modelan su propio disfrute por la lectura y crean espacios en el aula que invitan a la exploración literaria, inspiran a sus estudiantes. La colaboración entre la escuela y la familia, a través de talleres para padres sobre cómo apoyar la lectura en casa o eventos de lectura comunitarios, amplifica el impacto de estas iniciativas.\n\nNo se trata únicamente de la cantidad de libros, sino de la calidad de la interacción que rodea la lectura. Conversar sobre lo que se lee, hacer preguntas abiertas, conectar las historias con las experiencias de vida de los niños y permitirles expresar sus propias interpretaciones son aspectos que profundizan la comprensión y el aprecio por la literatura. Una cultura de lectura robusta es, en última instancia, una inversión en el futuro, equipando a las nuevas generaciones con las herramientas necesarias para navegar un mundo cada vez más complejo y para imaginar posibilidades infinitas.",
+      "questions": [
+        {
+          "question": "¿Cuál es la idea principal del texto?",
+          "type": "main idea",
+          "options": [
+            "La importancia de las bibliotecas escolares bien surtidas para el éxito académico.",
+            "La influencia del vocabulario rico y las estructuras gramaticales complejas en el desarrollo infantil.",
+            "La lectura compartida como la única estrategia efectiva para fomentar el amor por los libros.",
+            "La necesidad de una colaboración integral entre el hogar y la escuela para cultivar una cultura de lectura duradera en los niños."
+          ],
+          "answer": "La necesidad de una colaboración integral entre el hogar y la escuela para cultivar una cultura de lectura duradera en los niños.",
+          "explanation": "El texto enfatiza que tanto el ámbito familiar como el escolar son 'pilares fundamentales' y que la 'colaboración entre la escuela y la familia' amplifica el impacto de las iniciativas. Las otras opciones son aspectos mencionados, pero no la idea central que abarca ambos entornos."
+        },
+        {
+          "question": "¿Qué se puede inferir acerca de la relación entre la lectura y el desarrollo personal de los niños, según el texto?",
+          "type": "inference",
+          "options": [
+            "La lectura en voz alta por parte de un adulto es perjudicial si el niño ya sabe leer de forma independiente.",
+            "El disfrute de la lectura está intrínsecamente ligado al desarrollo de la curiosidad y la empatía.",
+            "La lectura solo contribuye al desarrollo académico y no a aspectos personales como la empatía.",
+            "La capacidad de imaginar posibilidades infinitas es una habilidad que se desarrolla exclusivamente a través de la lectura de ciencia ficción."
+          ],
+          "answer": "El disfrute de la lectura está intrínsecamente ligado al desarrollo de la curiosidad y la empatía.",
+          "explanation": "El texto afirma que la lectura 'sienta las bases para la curiosidad intelectual, la empatía y la capacidad de pensamiento crítico'. Esto sugiere que el disfrute y la práctica de la lectura están conectados con el desarrollo de estas cualidades personales."
+        },
+        {
+          "question": "Según el texto, ¿cuál es el rol de las 'rutinas de lectura' en el hogar?",
+          "type": "interpretation",
+          "options": [
+            "Asegurar que los niños lean una cantidad mínima de páginas al día.",
+            "Enseñar a los niños a leer de forma independiente y autónoma lo más rápido posible.",
+            "Convertir la lectura en una actividad agradable y esperada, asociándola con emociones positivas.",
+            "Proporcionar un tiempo estructurado para la corrección de errores de lectura."
+          ],
+          "answer": "Convertir la lectura en una actividad agradable y esperada, asociándola con emociones positivas.",
+          "explanation": "El pasaje menciona que 'La creación de rutinas de lectura... convierte la lectura en una actividad placentera y esperada, asociándola con seguridad y afecto'. Esto explica el propósito de estas rutinas más allá de la mera práctica."
+        },
+        {
+          "question": "El autor menciona la importancia de 'conversar sobre lo que se lee, hacer preguntas abiertas, conectar las historias con las experiencias de vida de los niños y permitirles expresar sus propias interpretaciones'. ¿Qué función cumple esta afirmación dentro del pasaje?",
+          "type": "text organization",
+          "options": [
+            "Enumera las estrategias que solo los docentes deben implementar en el aula.",
+            "Explica cómo los niños pueden aprender a leer más rápido.",
+            "Ilustra la diferencia entre la lectura recreativa y la académica.",
+            "Demuestra que la cantidad de libros es menos importante que la calidad de la interacción."
+          ],
+          "answer": "Demuestra que la cantidad de libros es menos importante que la calidad de la interacción.",
+          "explanation": "Esta frase aparece inmediatamente después de mencionar que 'No se trata únicamente de la cantidad de libros', y procede a detallar aspectos de la interacción que profundizan la comprensión. Por lo tanto, sirve para ilustrar y reforzar la idea de que la calidad de la experiencia lectora es clave, no solo el número de materiales."
+        },
+        {
+          "question": "Considerando la información proporcionada, ¿qué se puede deducir acerca de la visión del autor sobre el futuro de las nuevas generaciones?",
+          "type": "application/conclusion",
+          "options": [
+            "El autor es pesimista sobre la capacidad de las futuras generaciones para enfrentar desafíos.",
+            "El autor cree que una cultura de lectura sólida es esencial para equipar a los jóvenes con las herramientas necesarias para el futuro.",
+            "El autor considera que la educación formal es suficiente para garantizar el éxito futuro de los niños.",
+            "El autor sugiere que la tecnología es la única herramienta que las nuevas generaciones necesitarán."
+          ],
+          "answer": "El autor cree que una cultura de lectura sólida es esencial para equipar a los jóvenes con las herramientas necesarias para el futuro.",
+          "explanation": "El último párrafo concluye afirmando que 'Una cultura de lectura robusta es, en última instancia, una inversión en el futuro, equipando a las nuevas generaciones con las herramientas necesarias para navegar un mundo cada vez más complejo y para imaginar posibilidades infinitas'. Esto refleja una visión optimista y proactiva sobre el rol de la lectura en la preparación para el futuro."
+        }
+      ]
+    },
+    {
+      "topic": "artificial intelligence tools in the classroom: benefits and risks",
+      "passage": "La inteligencia artificial (IA) ha irrumpido en el ámbito educativo con una fuerza sin precedentes, prometiendo revolucionar las metodologías de enseñanza y aprendizaje. Herramientas basadas en IA, como los tutores virtuales, los sistemas de recomendación de contenido y los asistentes de escritura, ofrecen un potencial considerable para personalizar la experiencia educativa. Estos sistemas pueden adaptarse al ritmo y estilo de cada estudiante, identificar áreas de dificultad y proporcionar retroalimentación inmediata, liberando así al docente para que se concentre en aspectos más complejos de la pedagogía, como la motivación o el desarrollo de habilidades socioemocionales.\n\nSin embargo, la integración de la IA en las aulas no está exenta de desafíos y riesgos significativos. Uno de los aspectos más preocupantes es la brecha digital y la equidad. Si el acceso a estas tecnologías avanzadas se limita a instituciones o estudiantes con mayores recursos, se podría exacerbar la desigualdad educativa existente. Además, la dependencia excesiva de la IA podría mermar el desarrollo del pensamiento crítico y la capacidad de resolución de problemas de los alumnos, al delegar estas funciones a las máquinas. La falta de interacción humana directa, fundamental para el desarrollo social y emocional, es otro punto de fricción.\n\nOtro dilema ético reside en la privacidad y la seguridad de los datos de los estudiantes. Los sistemas de IA a menudo requieren grandes cantidades de información para funcionar eficazmente, lo que plantea interrogantes sobre cómo se recopilan, almacenan y utilizan estos datos. La posibilidad de sesgos algorítmicos, que podrían perpetuar o incluso amplificar estereotipos existentes en la sociedad, es también una preocupación latente. Es crucial que el desarrollo e implementación de la IA en educación se guíen por principios éticos sólidos y una supervisión constante.\n\nEn última instancia, la IA debe ser vista como una herramienta complementaria, no sustituta, del rol docente. Su verdadero valor radica en su capacidad para potenciar las capacidades humanas, optimizar procesos y ofrecer nuevas vías de acceso al conocimiento. Para que su implementación sea exitosa, es indispensable una formación adecuada para los educadores, una discusión abierta sobre sus implicaciones y un enfoque centrado en el bienestar integral del estudiante, asegurando que la tecnología sirva a la pedagogía y no al revés.",
+      "questions": [
+        {
+          "question": "¿Cuál es la idea principal del texto?",
+          "type": "main idea",
+          "options": [
+            "El texto analiza los beneficios y riesgos de la inteligencia artificial en el ámbito educativo, abogando por una implementación cuidadosa.",
+            "Los tutores virtuales y los asistentes de escritura son las únicas herramientas de IA relevantes para la educación.",
+            "La inteligencia artificial es una herramienta indispensable para la educación moderna.",
+            "La brecha digital es el principal obstáculo para la adopción de la IA en las escuelas."
+          ],
+          "answer": "El texto analiza los beneficios y riesgos de la inteligencia artificial en el ámbito educativo, abogando por una implementación cuidadosa.",
+          "explanation": "El pasaje presenta tanto las ventajas (personalización, retroalimentación) como las desventajas (brecha digital, ética, privacidad, sesgos) de la IA en la educación, y concluye con la necesidad de una implementación equilibrada y centrada en el estudiante. La opción B resume de manera integral este enfoque dual y la recomendación final."
+        },
+        {
+          "question": "¿Qué se puede inferir acerca de la postura del autor respecto al rol del docente en un aula con IA?",
+          "type": "inference",
+          "options": [
+            "El autor considera que los docentes deben dedicarse exclusivamente a la enseñanza de habilidades socioemocionales, dejando la instrucción académica a la IA.",
+            "El autor piensa que los docentes no necesitan formación adicional para integrar la IA en sus clases.",
+            "El autor cree que los docentes serán reemplazados por la IA en el futuro cercano.",
+            "El autor sugiere que la IA liberará a los docentes para que se enfoquen en tareas de mayor valor pedagógico y humano."
+          ],
+          "answer": "El autor sugiere que la IA liberará a los docentes para que se enfoquen en tareas de mayor valor pedagógico y humano.",
+          "explanation": "El primer párrafo menciona que la IA puede liberar al docente para que se concentre en aspectos \"más complejos de la pedagogía, como la motivación o el desarrollo de habilidades socioemocionales\". El último párrafo refuerza esta idea al afirmar que la IA debe ser una \"herramienta complementaria, no sustituta\". Por lo tanto, se infiere que el autor ve a la IA como un medio para potenciar el rol del docente en áreas donde la interacción humana es crucial."
+        },
+        {
+          "question": "Según el texto, ¿cuál de las siguientes afirmaciones describe un riesgo ético asociado al uso de la IA en educación?",
+          "type": "literal comprehension",
+          "options": [
+            "La IA permite una retroalimentación inmediata a los estudiantes.",
+            "La IA puede mejorar la motivación de los estudiantes.",
+            "Los sistemas de IA pueden contener sesgos que perpetúen estereotipos sociales.",
+            "La personalización del aprendizaje puede ser una ventaja significativa."
+          ],
+          "answer": "Los sistemas de IA pueden contener sesgos que perpetúen estereotipos sociales.",
+          "explanation": "El tercer párrafo aborda directamente los dilemas éticos, mencionando explícitamente: \"La posibilidad de sesgos algorítmicos, que podrían perpetuar o incluso amplificar estereotipos existentes en la sociedad, es también una preocupación latente.\""
+        },
+        {
+          "question": "¿Qué función cumple el segundo párrafo dentro de la estructura del texto?",
+          "type": "text organization",
+          "options": [
+            "Expone las principales preocupaciones y desafíos asociados a la implementación de la IA, contrastando con los beneficios mencionados previamente.",
+            "Presenta ejemplos específicos de herramientas de IA que se pueden utilizar en el aula.",
+            "Detalla las implicaciones de la IA para la privacidad y seguridad de los datos.",
+            "Introduce los beneficios generales de la inteligencia artificial en el ámbito educativo."
+          ],
+          "answer": "Expone las principales preocupaciones y desafíos asociados a la implementación de la IA, contrastando con los beneficios mencionados previamente.",
+          "explanation": "El primer párrafo se centra en los beneficios de la IA. El segundo párrafo comienza con \"Sin embargo, la integración de la IA en las aulas no está exenta de desafíos y riesgos significativos\", introduciendo así una contraparte a los beneficios, y detallando varios de estos riesgos como la brecha digital y la posible merma del pensamiento crítico."
+        },
+        {
+          "question": "El autor utiliza la frase \"la tecnología sirva a la pedagogía y no al revés\" para enfatizar:",
+          "type": "interpretation",
+          "options": [
+            "Que la pedagogía es un campo más avanzado que la tecnología.",
+            "La urgencia de invertir en el desarrollo de nuevas herramientas tecnológicas para la educación.",
+            "La importancia de que la IA se adapte a los objetivos educativos y no que los objetivos se dicten por la tecnología.",
+            "La necesidad de que los docentes aprendan a usar la tecnología de manera efectiva."
+          ],
+          "answer": "La importancia de que la IA se adapte a los objetivos educativos y no que los objetivos se dicten por la tecnología.",
+          "explanation": "Esta frase final del texto resume la idea de que la tecnología, incluida la IA, debe ser una herramienta al servicio de los principios y metas educativas (la pedagogía), en lugar de que la educación se vea forzada a ajustarse a las capacidades o limitaciones de la tecnología. Es un llamado a mantener el control pedagógico sobre la implementación tecnológica."
+        }
+      ]
+    },
+    {
+      "topic": "the history and music of the mariachi tradition",
+      "passage": "El mariachi, esa icónica agrupación musical mexicana reconocida mundialmente, no es un fenómeno estático; su evolución a lo largo de los siglos refleja cambios sociales, culturales y tecnológicos. Si bien hoy en día asociamos el mariachi con el traje de charro, la trompeta y melodías vibrantes, sus orígenes son más humildes y regionalizados. Las primeras manifestaciones de lo que eventualmente se convertiría en el mariachi moderno se remontan a las zonas rurales de Jalisco y Nayarit en el siglo XIX. En sus inicios, la instrumentación era mayormente de cuerdas: violines, vihuela y guitarrón, acompañados por la voz. La música servía como entretenimiento en fiestas, bodas y celebraciones comunitarias, uniendo a las personas a través de melodías folclóricas y sones tradicionales.\n\nLa consolidación del mariachi como un símbolo nacional comenzó a gestarse a principios del siglo XX, especialmente con la expansión de la radio y el cine. La migración interna hacia las ciudades, particularmente a la Ciudad de México, facilitó la profesionalización de los músicos y la estandarización de los repertorios. Fue en este periodo cuando se incorporaron instrumentos de viento, como la trompeta, que aportó una sonoridad más potente y dramática, adaptándose a los nuevos formatos de interpretación y a las exigencias de los medios masivos. La imagen del charro, antes asociada a los hacendados y la vida campirana, se adoptó también como parte de la identidad visual del mariachi, reforzando su conexión con las raíces mexicanas.\n\nEl impacto cultural del mariachi trascendió las fronteras de México. La difusión internacional, propiciada por películas y giras de grupos emblemáticos, lo convirtió en un embajador de la cultura mexicana. Sin embargo, esta proyección global también ha generado debates. Algunos puristas critican la comercialización excesiva y la posible pérdida de autenticidad en aras de la popularidad, argumentando que las adaptaciones a gustos foráneos diluyen su esencia. A pesar de estas tensiones, el mariachi sigue siendo una fuerza viva, capaz de adaptarse a nuevos géneros e interpretaciones, demostrando su resiliencia y su profunda conexión con la identidad mexicana, tanto dentro como fuera de sus fronteras.\n\nLa preservación de esta tradición no solo recae en la ejecución musical, sino también en la transmisión de su historia y su significado. Escuelas y talleres dedicados a la enseñanza del mariachi juegan un papel crucial en asegurar que las nuevas generaciones comprendan la riqueza de su legado. La UNESCO, al reconocer al mariachi como Patrimonio Cultural Inmaterial de la Humanidad, subraya la importancia de salvaguardar esta expresión artística que encapsula la alegría, la tristeza, el amor y la identidad de un pueblo.",
+      "questions": [
+        {
+          "question": "¿Cuál es la idea principal del texto?",
+          "type": "main_idea",
+          "options": [
+            "La UNESCO ha declarado al mariachi Patrimonio Cultural Inmaterial de la Humanidad, destacando su valor artístico y folclórico.",
+            "El texto describe la evolución histórica y la importancia cultural del mariachi, desde sus orígenes rurales hasta su reconocimiento global.",
+            "La comercialización del mariachi ha llevado a la pérdida de su autenticidad y a la dilución de su esencia tradicional.",
+            "El mariachi es un símbolo nacional mexicano cuyo traje de charro y trompeta son sus características más distintivas."
+          ],
+          "answer": "El texto describe la evolución histórica y la importancia cultural del mariachi, desde sus orígenes rurales hasta su reconocimiento global.",
+          "explanation": "La respuesta correcta resume el contenido general del pasaje, que abarca desde los orígenes humildes del mariachi hasta su proyección internacional y su reconocimiento como patrimonio cultural, tocando los puntos clave de su desarrollo histórico y su significado."
+        },
+        {
+          "question": "¿Qué se puede inferir sobre la instrumentación original del mariachi a partir del texto?",
+          "type": "inference",
+          "options": [
+            "Estaba dominada por instrumentos de viento, como la trompeta, que aportaban gran sonoridad.",
+            "Se basaba principalmente en instrumentos de cuerda, complementados por la voz humana.",
+            "Incluía una variedad de instrumentos de percusión para marcar el ritmo de las celebraciones.",
+            "Era similar a la actual, pero con menos instrumentos y un repertorio más reducido."
+          ],
+          "answer": "Se basaba principalmente en instrumentos de cuerda, complementados por la voz humana.",
+          "explanation": "El primer párrafo indica explícitamente que 'las primeras manifestaciones... eran mayormente de cuerdas: violines, vihuela y guitarrón, acompañados por la voz'. Esto permite inferir que la instrumentación original estaba centrada en estos elementos."
+        },
+        {
+          "question": "¿Cuál fue uno de los factores clave en la consolidación del mariachi como símbolo nacional a principios del siglo XX?",
+          "type": "supporting_evidence",
+          "options": [
+            "La adopción del traje de charro como vestimenta oficial en todas las regiones de México.",
+            "La incorporación de instrumentos de viento, como la trompeta, para aumentar su volumen.",
+            "La aparición de nuevas escuelas y talleres dedicados a su enseñanza.",
+            "La expansión de la radio y el cine, que facilitaron su difusión y profesionalización."
+          ],
+          "answer": "La expansión de la radio y el cine, que facilitaron su difusión y profesionalización.",
+          "explanation": "El segundo párrafo señala que 'La consolidación del mariachi como un símbolo nacional comenzó a gestarse a principios del siglo XX, especialmente con la expansión de la radio y el cine', lo cual facilitó su alcance y profesionalización."
+        },
+        {
+          "question": "El autor menciona el debate sobre la comercialización y la posible pérdida de autenticidad del mariachi para...",
+          "type": "author_purpose",
+          "options": [
+            "Sugerir que la UNESCO debería reconsiderar su reconocimiento al mariachi.",
+            "Presentar una perspectiva crítica sobre la proyección global del mariachi y sus implicaciones.",
+            "Demostrar que el mariachi moderno ha perdido su valor cultural original.",
+            "Criticar la influencia de la música extranjera en las tradiciones mexicanas."
+          ],
+          "answer": "Presentar una perspectiva crítica sobre la proyección global del mariachi y sus implicaciones.",
+          "explanation": "Al mencionar el debate, el autor introduce una perspectiva más matizada, mostrando que, si bien el mariachi es un embajador cultural, su expansión global no está exenta de controversias relacionadas con la autenticidad, lo que añade profundidad al análisis del tema."
+        },
+        {
+          "question": "Según el texto, ¿qué se puede deducir sobre la relación entre el mariachi y la identidad mexicana?",
+          "type": "inference",
+          "options": [
+            "La identidad mexicana se ha visto amenazada por la evolución del mariachi hacia géneros más comerciales.",
+            "La identidad mexicana se define exclusivamente por la música de mariachi.",
+            "El mariachi es un reflejo de diversas emociones y la esencia colectiva de los mexicanos.",
+            "La conexión del mariachi con la identidad mexicana es un fenómeno reciente, posterior a su internacionalización."
+          ],
+          "answer": "El mariachi es un reflejo de diversas emociones y la esencia colectiva de los mexicanos.",
+          "explanation": "El último párrafo afirma que el mariachi 'encapsula la alegría, la tristeza, el amor y la identidad de un pueblo'. Esto permite deducir que el mariachi es una expresión que refleja el sentir y la esencia colectiva de los mexicanos, abarcando un espectro emocional amplio."
+        }
+      ]
+    }
+  ],
+  "oral": [
+    {
+      "type": "conversation",
+      "topic": "a parent asking how to help their child with English reading at home",
+      "task": {
+        "instructions": "Vas a participar en una conversación simulada de cuatro turnos con un padre de familia sobre cómo apoyar la lectura en inglés en el hogar.\nLa persona con la que hablas es el Sr. Roberto Morales, padre de uno de tus estudiantes.\nLas líneas de la otra persona se leerán en voz alta una a la vez y no aparecerán en la pantalla.\nSaluda y dirígete a la persona por su nombre en tu primera respuesta.\nDespués de cada tono de llamada o pitido, tendrás veinte segundos para responder en voz alta.\nAsegúrate de proporcionar información, justificar tu perspectiva pedagógica, responder al seguimiento y cerrar la conversación con una despedida adecuada.",
+        "instructions_english": "You will participate in a simulated four-turn conversation with a parent about how to support English reading at home.\nThe person you are speaking with is Mr. Roberto Morales, father of one of your students.\nThe other person's lines will be read aloud one at a time and will not appear on the screen.\nGreet the person and address them by name in your first response.\nAfter each beep or tone, you will have twenty seconds to answer aloud.\nMake sure to provide information, justify your pedagogical perspective, respond to the follow-up, and close the conversation with an appropriate farewell.",
+        "heading": "Conversación",
+        "heading_english": "Conversation",
+        "content": "Escenario: Estás en una conferencia de padres y maestros en la escuela y hablas con el Sr. Roberto Morales, padre de tu estudiante Mateo. Salúdala y dirígete a ella por su nombre.\n\nTurno 1: Buenas tardes maestra. Estoy preocupado porque noto que Mateo se frustra mucho cuando intenta leer libros en inglés en casa y no sé cómo ayudarlo sin confundirlo más.\nTurno 2: Entiendo su punto sobre usar estrategias bilingües, pero en casa me da miedo que si le hablo en español o le explico las palabras así, él se atrase más en su lectura en inglés. ¿Por qué cree que mezclar los idiomas es bueno?\nTurno 3: Me parece interesante lo de conectar los dos idiomas. ¿Podría darme un ejemplo práctico de cómo aplicar esa estrategia con los cuentos que trae de la biblioteca escolar?\nTurno 4: Muchas gracias por sus valiosos consejos y su tiempo, maestra. Voy a poner en práctica estas ideas esta misma semana. Que tenga muy buena tarde.",
+        "content_english": "Scenario: You are at a parent-teacher conference at the school and you are speaking with Mr. Roberto Morales, father of your student Mateo. Greet him and address him by name.\n\nTurno 1: Good afternoon, teacher. I am worried because I notice that Mateo gets very frustrated when he tries to read English books at home and I do not know how to help him without confusing him more.\nTurno 2: I understand your point about using bilingual strategies, but at home I am afraid that if I speak to him in Spanish or explain the words that way, he will fall further behind in his English reading. Why do you think mixing languages is good?\nTurno 3: I find what you said about connecting the two languages interesting. Could you give me a practical example of how to apply that strategy with the books he brings from the school library?\nTurno 4: Thank you very much for your valuable advice and your time, teacher. I am going to put these ideas into practice this very week. Have a very good afternoon.",
+        "spanish": "Vas a participar en una conversación simulada de cuatro turnos con un padre de familia sobre cómo apoyar la lectura en inglés en el hogar.\nLa persona con la que hablas es el Sr. Roberto Morales, padre de uno de tus estudiantes.\nLas líneas de la otra persona se leerán en voz alta una a la vez y no aparecerán en la pantalla.\nSaluda y dirígete a la persona por su nombre en tu primera respuesta.\nDespués de cada tono de llamada o pitido, tendrás veinte segundos para responder en voz alta.\nAsegúrate de proporcionar información, justificar tu perspectiva pedagógica, responder al seguimiento y cerrar la conversación con una despedida adecuada.\n\nConversación\nEscenario: Estás en una conferencia de padres y maestros en la escuela y hablas con el Sr. Roberto Morales, padre de tu estudiante Mateo. Salúdala y dirígete a ella por su nombre.\n\nTurno 1: Buenas tardes maestra. Estoy preocupado porque noto que Mateo se frustra mucho cuando intenta leer libros en inglés en casa y no sé cómo ayudarlo sin confundirlo más.\nTurno 2: Entiendo su punto sobre usar estrategias bilingües, pero en casa me da miedo que si le hablo en español o le explico las palabras así, él se atrase más en su lectura en inglés. ¿Por qué cree que mezclar los idiomas es bueno?\nTurno 3: Me parece interesante lo de conectar los dos idiomas. ¿Podría darme un ejemplo práctico de cómo aplicar esa estrategia con los cuentos que trae de la biblioteca escolar?\nTurno 4: Muchas gracias por sus valiosos consejos y su tiempo, maestra. Voy a poner en práctica estas ideas esta misma semana. Que tenga muy buena tarde.",
+        "english": "You will participate in a simulated four-turn conversation with a parent about how to support English reading at home.\nThe person you are speaking with is Mr. Roberto Morales, father of one of your students.\nThe other person's lines will be read aloud one at a time and will not appear on the screen.\nGreet the person and address them by name in your first response.\nAfter each beep or tone, you will have twenty seconds to answer aloud.\nMake sure to provide information, justify your pedagogical perspective, respond to the follow-up, and close the conversation with an appropriate farewell.\n\nConversation\nScenario: You are at a parent-teacher conference at the school and you are speaking with Mr. Roberto Morales, father of your student Mateo. Greet him and address him by name.\n\nTurno 1: Good afternoon, teacher. I am worried because I notice that Mateo gets very frustrated when he tries to read English books at home and I do not know how to help him without confusing him more.\nTurno 2: I understand your point about using bilingual strategies, but at home I am afraid that if I speak to him in Spanish or explain the words that way, he will fall further behind in his English reading. Why do you think mixing languages is good?\nTurno 3: I find what you said about connecting the two languages interesting. Could you give me a practical example of how to apply that strategy with the books he brings from the school library?\nTurno 4: Thank you very much for your valuable advice and your time, teacher. I am going to put these ideas into practice this very week. Have a very good afternoon."
+      },
+      "turns": [
+        "Buenas tardes maestra. Estoy preocupado porque noto que Mateo se frustra mucho cuando intenta leer libros en inglés en casa y no sé cómo ayudarlo sin confundirlo más.",
+        "Entiendo su punto sobre usar estrategias bilingües, pero en casa me da miedo que si le hablo en español o le explico las palabras así, él se atrase más en su lectura en inglés. ¿Por qué cree que mezclar los idiomas es bueno?",
+        "Me parece interesante lo de conectar los dos idiomas. ¿Podría darme un ejemplo práctico de cómo aplicar esa estrategia con los cuentos que trae de la biblioteca escolar?",
+        "Muchas gracias por sus valiosos consejos y su tiempo, maestra. Voy a poner en práctica estas ideas esta misma semana. Que tenga muy buena tarde."
+      ],
+      "turns_english": [],
+      "shown": "Escenario: Estás en una conferencia de padres y maestros en la escuela y hablas con el Sr. Roberto Morales, padre de tu estudiante Mateo. Salúdala y dirígete a ella por su nombre.",
+      "shown_english": "Scenario: You are at a parent-teacher conference at the school and you are speaking with Mr. Roberto Morales, father of your student Mateo. Greet him and address him by name.\n\nTurno 1: Good afternoon, teacher. I am worried because I notice that Mateo gets very frustrated when he tries to read English books at home and I do not know how to help him without confusing him more.\nTurno 2: I understand your point about using bilingual strategies, but at home I am afraid that if I speak to him in Spanish or explain the words that way, he will fall further behind in his English reading. Why do you think mixing languages is good?\nTurno 3: I find what you said about connecting the two languages interesting. Could you give me a practical example of how to apply that strategy with the books he brings from the school library?\nTurno 4: Thank you very much for your valuable advice and your time, teacher. I am going to put these ideas into practice this very week. Have a very good afternoon."
+    },
+    {
+      "type": "qa",
+      "topic": "a career day with parents as presenters",
+      "task": {
+        "instructions": "Grabe una sola respuesta en voz alta para ambas preguntas.\nSalude y diríjase a la Sra. Elena Morales por su nombre al comenzar.",
+        "instructions_english": "Record a single spoken answer for both questions.\nGreet and address Ms. Elena Morales by name at the beginning.",
+        "heading": "Preguntas",
+        "heading_english": "Questions",
+        "content": "Escenario: Durante la planificación del próximo día de carreras profesionales con participación de padres, la Sra. Elena Morales, orientadora de la escuela, le hace dos preguntas sobre la integración de la comunidad escolar.\n\nPregunta 1: ¿Qué estrategias metodológicas implementaría usted para conectar las presentaciones de los padres con el currículo académico vigente en el aula?\n\nPregunta 2: ¿De qué manera justifica que esta colaboración activa con las familias optimiza la retención de conocimientos y la motivación intrínseca de los estudiantes a largo plazo?",
+        "content_english": "Scenario: During the planning of the upcoming career day with parent participation, Ms. Elena Morales, the school counselor, asks you two questions regarding the integration of the school community.\n\nPregunta 1: What methodological strategies would you implement to connect the parents' presentations with the current academic curriculum in the classroom?\n\nPregunta 2: In what way do you justify that this active collaboration with families optimizes knowledge retention and the intrinsic motivation of students in the long term?",
+        "spanish": "Grabe una sola respuesta en voz alta para ambas preguntas.\nSalude y diríjase a la Sra. Elena Morales por su nombre al comenzar.\n\nPreguntas\nEscenario: Durante la planificación del próximo día de carreras profesionales con participación de padres, la Sra. Elena Morales, orientadora de la escuela, le hace dos preguntas sobre la integración de la comunidad escolar.\n\nPregunta 1: ¿Qué estrategias metodológicas implementaría usted para conectar las presentaciones de los padres con el currículo académico vigente en el aula?\n\nPregunta 2: ¿De qué manera justifica que esta colaboración activa con las familias optimiza la retención de conocimientos y la motivación intrínseca de los estudiantes a largo plazo?",
+        "english": "Record a single spoken answer for both questions.\nGreet and address Ms. Elena Morales by name at the beginning.\n\nQuestions\nScenario: During the planning of the upcoming career day with parent participation, Ms. Elena Morales, the school counselor, asks you two questions regarding the integration of the school community.\n\nPregunta 1: What methodological strategies would you implement to connect the parents' presentations with the current academic curriculum in the classroom?\n\nPregunta 2: In what way do you justify that this active collaboration with families optimizes knowledge retention and the intrinsic motivation of students in the long term?"
+      },
+      "questions": [
+        "¿Qué estrategias metodológicas implementaría usted para conectar las presentaciones de los padres con el currículo académico vigente en el aula?",
+        "¿De qué manera justifica que esta colaboración activa con las familias optimiza la retención de conocimientos y la motivación intrínseca de los estudiantes a largo plazo?"
+      ],
+      "questions_english": [],
+      "shown": "Escenario: Durante la planificación del próximo día de carreras profesionales con participación de padres, la Sra. Elena Morales, orientadora de la escuela, le hace dos preguntas sobre la integración de la comunidad escolar.",
+      "shown_english": "Scenario: During the planning of the upcoming career day with parent participation, Ms. Elena Morales, the school counselor, asks you two questions regarding the integration of the school community.\n\nPregunta 1: What methodological strategies would you implement to connect the parents' presentations with the current academic curriculum in the classroom?\n\nPregunta 2: In what way do you justify that this active collaboration with families optimizes knowledge retention and the intrinsic motivation of students in the long term?"
+    },
+    {
+      "type": "presentation",
+      "topic": "Kindergarten, science: the five senses",
+      "task": {
+        "instructions": "Presente a su clase una breve exposición sobre los cinco sentidos y su función en el aprendizaje diario.\nIncluya en su presentación:\n- Una introducción clara del tema de la ciencia.\n- La explicación de dos o tres ideas importantes sobre cómo exploramos el mundo.\n- Un ejemplo concreto para los niños.\n- Una conexión directa del tema con las actividades de los estudiantes en el aula.\n- El uso de vocabulario académico apropiado.\n- Una conclusión breve que conecte con la siguiente lección.",
+        "instructions_english": "Present a short presentation to your class about the five senses and their function in daily learning.\nInclude in your presentation:\n- A clear introduction to the science topic.\n- The explanation of two or three important ideas about how we explore the world.\n- A concrete example for the children.\n- A direct connection of the topic to the students' activities in the classroom.\n- The use of appropriate academic vocabulary.\n- A brief conclusion connecting to the next lesson.",
+        "heading": "Presentación",
+        "heading_english": "Presentation",
+        "content": "Grado: Kindergarten\nTema: Presente a sus alumnos los cinco sentidos y cómo los utilizamos para investigar el entorno escolar.\n\nInformación de apoyo:\n- La vista, el oído, el olfato, el gusto y el tacto nos permiten percibir la información del medio ambiente.\n- Las observaciones científicas comienzan utilizando nuestros sentidos de manera consciente.\n- Podemos clasificar los objetos del aula según sus características físicas observadas.",
+        "content_english": "Grade: Kindergarten\nTopic: Present the five senses to your students and how we use them to investigate the school environment.\n\nSupporting information:\n- Sight, hearing, smell, taste, and touch allow us to perceive information from the environment.\n- Scientific observations begin by using our senses consciously.\n- We can classify classroom objects according to their observed physical characteristics.",
+        "spanish": "Presente a su clase una breve exposición sobre los cinco sentidos y su función en el aprendizaje diario.\nIncluya en su presentación:\n- Una introducción clara del tema de la ciencia.\n- La explicación de dos o tres ideas importantes sobre cómo exploramos el mundo.\n- Un ejemplo concreto para los niños.\n- Una conexión directa del tema con las actividades de los estudiantes en el aula.\n- El uso de vocabulario académico apropiado.\n- Una conclusión breve que conecte con la siguiente lección.\n\nPresentación\nGrado: Kindergarten\nTema: Presente a sus alumnos los cinco sentidos y cómo los utilizamos para investigar el entorno escolar.\n\nInformación de apoyo:\n- La vista, el oído, el olfato, el gusto y el tacto nos permiten percibir la información del medio ambiente.\n- Las observaciones científicas comienzan utilizando nuestros sentidos de manera consciente.\n- Podemos clasificar los objetos del aula según sus características físicas observadas.",
+        "english": "Present a short presentation to your class about the five senses and their function in daily learning.\nInclude in your presentation:\n- A clear introduction to the science topic.\n- The explanation of two or three important ideas about how we explore the world.\n- A concrete example for the children.\n- A direct connection of the topic to the students' activities in the classroom.\n- The use of appropriate academic vocabulary.\n- A brief conclusion connecting to the next lesson.\n\nPresentation\nGrade: Kindergarten\nTopic: Present the five senses to your students and how we use them to investigate the school environment.\n\nSupporting information:\n- Sight, hearing, smell, taste, and touch allow us to perceive information from the environment.\n- Scientific observations begin by using our senses consciously.\n- We can classify classroom objects according to their observed physical characteristics."
+      }
+    },
+    {
+      "type": "situation",
+      "topic": "offering tutoring before school or after school",
+      "task": {
+        "instructions": "Grabe una respuesta de 2 minutos dirigida a la Dra. Elena Ríos, directora de la escuela, en la que ofrezca su recomendación sobre el horario de las sesiones de tutoría.\nSalude a la Dra. Elena Ríos por su nombre al comenzar.\nIndique claramente si prefiere ofrecer las tutorías antes de las clases por la mañana o después del horario escolar por la tarde.\nProporcione al menos dos razones convincentes que respalden su elección, considerando el impacto académico y el bienestar de los estudiantes.\nExplique cómo esta opción beneficia específicamente a los estudiantes, a las familias y a su propia labor docente.\nAborde las posibles consecuencias prácticas de su recomendación, como la asistencia, el transporte o la energía de los alumnos.",
+        "instructions_english": "Record a 2-minute response addressed to Dr. Elena Ríos, the school principal, in which you offer your recommendation regarding the schedule for tutoring sessions.\nGreet Dr. Elena Ríos by name at the beginning.\nClearly state whether you prefer to offer tutoring before classes in the morning or after school hours in the afternoon.\nProvide at least two convincing reasons supporting your choice, considering academic impact and student well-being.\nExplain how this option specifically benefits students, families, and your own teaching work.\nAddress the potential practical consequences of your recommendation, such as attendance, transportation, or student energy.",
+        "heading": "Situación",
+        "heading_english": "Situation",
+        "content": "La Dra. Elena Ríos, directora de la escuela, está evaluando la implementación de un programa de tutoría académica para apoyar a los estudiantes que necesitan refuerzo en lectura y matemáticas.\nSe debate entre dos alternativas para el horario: organizar las sesiones temprano por la mañana antes de que empiece la jornada escolar, o bien realizarlas por la tarde justo al terminar las clases.\nLa Dra. Ríos le pide su perspectiva profesional como maestro bilingüe para decidir qué opción es más viable y efectiva para la comunidad escolar.",
+        "content_english": "Dr. Elena Ríos, the school principal, is evaluating the implementation of an academic tutoring program to support students who need reinforcement in reading and mathematics.\nShe is debating between two scheduling alternatives: organizing the sessions early in the morning before the school day begins, or holding them in the afternoon right when classes end.\nDr. Ríos asks for your professional perspective as a bilingual teacher to decide which option is most viable and effective for the school community.",
+        "spanish": "Grabe una respuesta de 2 minutos dirigida a la Dra. Elena Ríos, directora de la escuela, en la que ofrezca su recomendación sobre el horario de las sesiones de tutoría.\nSalude a la Dra. Elena Ríos por su nombre al comenzar.\nIndique claramente si prefiere ofrecer las tutorías antes de las clases por la mañana o después del horario escolar por la tarde.\nProporcione al menos dos razones convincentes que respalden su elección, considerando el impacto académico y el bienestar de los estudiantes.\nExplique cómo esta opción beneficia específicamente a los estudiantes, a las familias y a su propia labor docente.\nAborde las posibles consecuencias prácticas de su recomendación, como la asistencia, el transporte o la energía de los alumnos.\n\nSituación\nLa Dra. Elena Ríos, directora de la escuela, está evaluando la implementación de un programa de tutoría académica para apoyar a los estudiantes que necesitan refuerzo en lectura y matemáticas.\nSe debate entre dos alternativas para el horario: organizar las sesiones temprano por la mañana antes de que empiece la jornada escolar, o bien realizarlas por la tarde justo al terminar las clases.\nLa Dra. Ríos le pide su perspectiva profesional como maestro bilingüe para decidir qué opción es más viable y efectiva para la comunidad escolar.",
+        "english": "Record a 2-minute response addressed to Dr. Elena Ríos, the school principal, in which you offer your recommendation regarding the schedule for tutoring sessions.\nGreet Dr. Elena Ríos by name at the beginning.\nClearly state whether you prefer to offer tutoring before classes in the morning or after school hours in the afternoon.\nProvide at least two convincing reasons supporting your choice, considering academic impact and student well-being.\nExplain how this option specifically benefits students, families, and your own teaching work.\nAddress the potential practical consequences of your recommendation, such as attendance, transportation, or student energy.\n\nSituation\nDr. Elena Ríos, the school principal, is evaluating the implementation of an academic tutoring program to support students who need reinforcement in reading and mathematics.\nShe is debating between two scheduling alternatives: organizing the sessions early in the morning before the school day begins, or holding them in the afternoon right when classes end.\nDr. Ríos asks for your professional perspective as a bilingual teacher to decide which option is most viable and effective for the school community."
+      }
+    }
+  ],
+  "writing": [
+    {
+      "type": "correspondence",
+      "topic": "the PTA asking teachers to volunteer at a fundraising fair",
+      "task": {
+        "instructions": "Escriba una respuesta formal en español.\nUtilice un saludo formal que termine con dos puntos.\nResponda a cada uno de los puntos planteados en el memorándum.\nIncluya una despedida formal.",
+        "instructions_english": "Write a formal reply in Spanish.\nUse a formal greeting ending in a colon.\nAnswer every point raised in the memorandum.\nInclude a formal closing.",
+        "heading": "Memorándum de la Sra. Elena Garza (presidenta de la PTA)",
+        "heading_english": "Memorandum from Mrs. Elena Garza (PTA President)",
+        "content": "A: Maestra de cuarto grado\nDe: Sra. Elena Garza\nFecha: 12 de abril de 2024\nAsunto: Solicitud de participación en la feria benéfica anual\n\nEstimada maestra de cuarto grado:\n\nEspero que se encuentre muy bien. Nos estamos preparando para nuestra feria benéfica anual en la Escuela Primaria Oak Creek y necesitamos evaluar el impacto y la viabilidad de la participación docente. Como parte de la directiva de la PTA, me gustaría conocer su perspectiva profesional sobre si la participación obligatoria del personal docente en eventos de recaudación de fondos afecta el clima laboral y la relación pedagógica con las familias. Asimismo, le ruego que me indique si estaría dispuesta a coordinar una de las actividades lúdicas durante el evento y de qué manera podríamos estructurar este tipo de iniciativas para que no interfieran con la planificación académica. Quedo a la espera de sus valiosos comentarios.\n\nAtentamente,\n\nSra. Elena Garza\nPresidenta de la PTA",
+        "content_english": "To: Fourth grade teacher\nFrom: Mrs. Elena Garza\nDate: April 12, 2024\nSubject: Request for participation in the annual fundraising fair\n\nDear fourth grade teacher:\n\nI hope you are doing very well. We are preparing for our annual fundraising fair at Oak Creek Elementary School and we need to evaluate the impact and feasibility of teacher participation. As part of the PTA board, I would like to know your professional perspective on whether mandatory participation of teaching staff in fundraising events affects the work climate and the pedagogical relationship with families. Likewise, I kindly ask you to let me know if you would be willing to coordinate one of the recreational activities during the event and how we could structure these types of initiatives so they do not interfere with academic planning. I look forward to your valuable comments.\n\nSincerely,\n\nMrs. Elena Garza\nPTA President",
+        "spanish": "Escriba una respuesta formal en español.\nUtilice un saludo formal que termine con dos puntos.\nResponda a cada uno de los puntos planteados en el memorándum.\nIncluya una despedida formal.\n\nMemorándum de la Sra. Elena Garza (presidenta de la PTA)\nA: Maestra de cuarto grado\nDe: Sra. Elena Garza\nFecha: 12 de abril de 2024\nAsunto: Solicitud de participación en la feria benéfica anual\n\nEstimada maestra de cuarto grado:\n\nEspero que se encuentre muy bien. Nos estamos preparando para nuestra feria benéfica anual en la Escuela Primaria Oak Creek y necesitamos evaluar el impacto y la viabilidad de la participación docente. Como parte de la directiva de la PTA, me gustaría conocer su perspectiva profesional sobre si la participación obligatoria del personal docente en eventos de recaudación de fondos afecta el clima laboral y la relación pedagógica con las familias. Asimismo, le ruego que me indique si estaría dispuesta a coordinar una de las actividades lúdicas durante el evento y de qué manera podríamos estructurar este tipo de iniciativas para que no interfieran con la planificación académica. Quedo a la espera de sus valiosos comentarios.\n\nAtentamente,\n\nSra. Elena Garza\nPresidenta de la PTA",
+        "english": "Write a formal reply in Spanish.\nUse a formal greeting ending in a colon.\nAnswer every point raised in the memorandum.\nInclude a formal closing.\n\nMemorandum from Mrs. Elena Garza (PTA President)\nTo: Fourth grade teacher\nFrom: Mrs. Elena Garza\nDate: April 12, 2024\nSubject: Request for participation in the annual fundraising fair\n\nDear fourth grade teacher:\n\nI hope you are doing very well. We are preparing for our annual fundraising fair at Oak Creek Elementary School and we need to evaluate the impact and feasibility of teacher participation. As part of the PTA board, I would like to know your professional perspective on whether mandatory participation of teaching staff in fundraising events affects the work climate and the pedagogical relationship with families. Likewise, I kindly ask you to let me know if you would be willing to coordinate one of the recreational activities during the event and how we could structure these types of initiatives so they do not interfere with academic planning. I look forward to your valuable comments.\n\nSincerely,\n\nMrs. Elena Garza\nPTA President"
+      }
+    },
+    {
+      "type": "opinion",
+      "topic": "whether schools should reduce physical education time to add more academic instruction",
+      "task": {
+        "instructions": "Escribe un ensayo de opinión dirigido a la comunidad escolar sobre si las escuelas secundarias públicas deben reducir el tiempo dedicado a la educación física para destinar más horas a la instrucción académica.\nSustenta tus ideas indicando un mínimo de dos ventajas y dos desventajas.",
+        "instructions_english": "Write an opinion essay addressed to the school community on whether public high schools should reduce the time dedicated to physical education to allocate more hours to academic instruction.\nSupport your ideas by indicating a minimum of two advantages and two disadvantages.",
+        "heading": "",
+        "heading_english": "",
+        "content": "",
+        "content_english": "",
+        "spanish": "Escribe un ensayo de opinión dirigido a la comunidad escolar sobre si las escuelas secundarias públicas deben reducir el tiempo dedicado a la educación física para destinar más horas a la instrucción académica.\nSustenta tus ideas indicando un mínimo de dos ventajas y dos desventajas.",
+        "english": "Write an opinion essay addressed to the school community on whether public high schools should reduce the time dedicated to physical education to allocate more hours to academic instruction.\nSupport your ideas by indicating a minimum of two advantages and two disadvantages."
+      }
+    }
+  ]
+}

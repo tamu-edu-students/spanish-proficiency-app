@@ -16,6 +16,9 @@ class UserProgress(models.Model):
     # Tracks last visit date for streak calculation across all browsers/devices
     last_visit    = models.DateField(null=True, blank=True)
 
+    # Extended-time accommodation (e.g. 1.5) for assessments; set by staff in Django admin.
+    time_multiplier = models.FloatField(default=1.0)
+
     class Meta:
         ordering = ['-last_practice']
 
@@ -91,3 +94,48 @@ class PromptPool(models.Model):
 
     def __str__(self):
         return f"{self.kind}/{self.task_type}/{self.level}"
+
+
+# ── Assessments (Pre / Practice / Post) ───────────────────────────────────────
+# The forms themselves are fixed JSON files in spanish/assessments/forms/ (see assessments.py).
+class AssessmentAttempt(models.Model):
+
+    KINDS = [('pre', 'Pre-assessment'), ('practice', 'Practice'), ('post', 'Post-assessment')]
+
+    session_id         = models.CharField(max_length=100, db_index=True)
+    netid              = models.CharField(max_length=50, blank=True, default='')
+    kind               = models.CharField(max_length=10, choices=KINDS)
+    form_id            = models.CharField(max_length=20)          # e.g. pre_2
+    section            = models.CharField(max_length=20)          # current section; '' once finished
+    section_started_at = models.DateTimeField()
+    time_multiplier    = models.FloatField(default=1.0)           # copied from UserProgress at start
+    answers            = models.JSONField(default=dict)           # item id → choice / essay text
+    started_at         = models.DateTimeField(auto_now_add=True)
+    finished_at        = models.DateTimeField(null=True, blank=True)
+
+    class Meta:
+        ordering = ['-started_at']
+
+    def __str__(self):
+        return f"{self.netid or self.session_id} - {self.form_id}"
+
+
+# One constructed response (essay or recording) of an attempt, graded in the background.
+# Audio is kept (base64) only until it's graded, so a grader lost to an instance restart
+# can be re-run instead of losing the student's answer.
+class AssessmentResponse(models.Model):
+
+    attempt    = models.ForeignKey(AssessmentAttempt, on_delete=models.CASCADE, related_name='responses')
+    item       = models.CharField(max_length=30)                  # e.g. W1, O_qa
+    text       = models.TextField(blank=True)                     # essay text
+    audio      = models.JSONField(default=list)                   # [{ext, data}] until graded
+    result     = models.JSONField(null=True, blank=True)          # grading payload
+    error      = models.TextField(blank=True)
+    claimed_at = models.DateTimeField(null=True, blank=True)      # a grader is working on it
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    class Meta:
+        unique_together = [('attempt', 'item')]
+
+    def __str__(self):
+        return f"{self.attempt} - {self.item}"

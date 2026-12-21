@@ -347,7 +347,7 @@ def speak_texts(texts, voice=None, context=None):
     return voice, clips
 
 
-def generate_selection(level="B1", selection_type=None):
+def generate_selection(level="B1", selection_type=None, situation=None):
     """A complete selection, ready to serve: script, questions (answers included — it's
     practice, checked client-side like the reading quiz) and base64 audio."""
     selection_type = selection_type or random.choices(
@@ -358,7 +358,7 @@ def generate_selection(level="B1", selection_type=None):
         try:
             response = client.models.generate_content(
                 model=SCRIPT_MODEL,
-                contents=_script_prompt(level, selection_type),
+                contents=_script_prompt(level, selection_type, situation),
                 config=types.GenerateContentConfig(
                     temperature=0.9,
                     max_output_tokens=8192,

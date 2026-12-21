@@ -1,0 +1,572 @@
+{
+  "id": "pre_3",
+  "kind": "pre",
+  "level": "B2",
+  "listening": [
+    {
+      "level": "B2",
+      "selection_type": "dialogue",
+      "title": "Protocolo de fiebre y alergia escolar",
+      "speakers": [
+        {
+          "name": "Doctora Elena Morales",
+          "role": "Enfermera escolar"
+        },
+        {
+          "name": "Javier Mendoza",
+          "role": "Padre de familia"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Doctora Elena Morales",
+          "text": "Muy buenos días, señor Mendoza, le llamo de la clínica escolar de la primaria para informarle que su hijo Mateo, del grupo bilingüe de cuarto grado, ha presentado fiebre repentina y letargo desde hace una hora."
+        },
+        {
+          "speaker": "Javier Mendoza",
+          "text": "Ay, Dios mío, doctora Morales, muchas gracias por avisarme tan rápido porque apenas iba a salir hacia una junta importante fuera del distrito escolar y me preocupa muchísimo que se haya puesto mal de la nada."
+        },
+        {
+          "speaker": "Doctora Elena Morales",
+          "text": "Comprendo perfectamente su situación laboral, pero es imperativo que alguien acuda a las instalaciones lo antes posible para recogerlo, ya que el protocolo exige que permanezca en casa mientras persista la temperatura elevada."
+        },
+        {
+          "speaker": "Javier Mendoza",
+          "text": "¿Sería posible administrarle un poco del jarabe para la alergia que le mandé a la enfermería la semana pasada, por si acaso su malestar proviene de los cambios estacionales tan bruscos que hemos tenido?"
+        },
+        {
+          "speaker": "Doctora Elena Morales",
+          "text": "Ese es justamente el inconveniente principal, pues aunque me indicó que era para la congestión, la receta médica que firmó su pediatra especifica que solo debemos proporcionárselo en caso de síntomas respiratorios y no para cuadros febriles."
+        },
+        {
+          "speaker": "Javier Mendoza",
+          "text": "Tiene toda la razón, había olvidado por completo esa restricción y reconozco que no puedo exigirles que actúen al margen de las indicaciones que constan formalmente en su expediente clínico."
+        },
+        {
+          "speaker": "Doctora Elena Morales",
+          "text": "Además, para complicar un poco las cosas, Mateo ha manifestado una ligera molestia en la garganta y, aunque no ha mostrado dificultad para respirar, es conveniente que su médico de cabecera lo valore para descartar cualquier complicación por streptococcus."
+        },
+        {
+          "speaker": "Javier Mendoza",
+          "text": "Le agradezco enormemente su profesionalismo y su prudencia en este asunto, así que voy a pedirle de inmediato a mi hermana que salga hacia la escuela en mi lugar mientras yo cancelo mis compromisos pendientes para recibirlo en casa."
+        },
+        {
+          "speaker": "Doctora Elena Morales",
+          "text": "Me parece una excelente alternativa para garantizar el bienestar del alumno, y le sugiero que, al llegar a su domicilio, monitoree su temperatura cada cuatro horas y mantenga una hidratación constante."
+        },
+        {
+          "speaker": "Javier Mendoza",
+          "text": "Perfecto, en veinte minutos mi hermana estará tocando la puerta de la clínica para llevárselo y le prometo que llamaré en cuanto lo vea el pediatra esta misma tarde."
+        }
+      ],
+      "questions": [
+        {
+          "question": "¿Qué síntoma específico presenta Mateo además de la fiebre?",
+          "options": [
+            "Una fuerte dificultad para respirar",
+            "Una congestión nasal severa",
+            "Una ligera molestia en la garganta",
+            "Una tos persistente por la mañana"
+          ],
+          "answer": "Una ligera molestia en la garganta",
+          "explanation": "La enfermera menciona directamente que Mateo ha manifestado una ligera molestia en la garganta además de la fiebre.",
+          "explanation_english": "The nurse directly mentions that Mateo has manifested a slight throat discomfort in addition to the fever."
+        },
+        {
+          "question": "¿Cuál es el propósito principal de la llamada telefónica?",
+          "options": [
+            "Coordinar una cita urgente con el pediatra del distrito escolar",
+            "Informar sobre los cambios en el programa bilingüe de cuarto grado",
+            "Notificar al padre sobre el estado de salud de su hijo y solicitar que lo recojan",
+            "Solicitar una nueva receta médica para el jarabe de la alergia"
+          ],
+          "answer": "Notificar al padre sobre el estado de salud de su hijo y solicitar que lo recojan",
+          "explanation": "La llamada tiene como objetivo principal avisar al padre de familia sobre la fiebre de Mateo y pedirle que alguien acuda a recogerlo a la escuela.",
+          "explanation_english": "The main purpose of the call is to notify the parent about Mateo's fever and ask that someone come pick him up from school."
+        },
+        {
+          "question": "¿Qué se puede inferir sobre la actitud del padre al inicio de la conversación?",
+          "options": [
+            "Estaba preocupado por una junta importante pero comprendió la urgencia",
+            "Estaba enojado porque no querían darle el medicamento a su hijo",
+            "Pensaba que la enfermera estaba exagerando los síntomas del niño",
+            "Se mostró indiferente ante la llamada de la enfermera escolar"
+          ],
+          "answer": "Estaba preocupado por una junta importante pero comprendió la urgencia",
+          "explanation": "El padre menciona que iba a salir a una junta importante y expresa preocupación, pero luego acepta las indicaciones sin cuestionar la autoridad de la enfermera.",
+          "explanation_english": "The father mentions he was heading to an important meeting and expresses concern, but later accepts the instructions without questioning the nurse's authority."
+        },
+        {
+          "question": "¿Por qué la enfermera se niega a administrarle el jarabe para la alergia a Mateo?",
+          "options": [
+            "Porque la enfermera no encuentra el frasco dentro del gabinete de medicinas",
+            "Porque la receta médica estipula que solo debe usarse para síntomas respiratorios, no para la fiebre",
+            "Porque el padre olvidó firmar la autorización requerida por el distrito escolar",
+            "Porque el medicamento venció la semana pasada según el registro de la clínica"
+          ],
+          "answer": "Porque la receta médica estipula que solo debe usarse para síntomas respiratorios, no para la fiebre",
+          "explanation": "La enfermera explica que el protocolo y la receta firmada por el pediatra indican que el medicamento es exclusivamente para síntomas respiratorios y no para cuadros febriles.",
+          "explanation_english": "The nurse explains that the protocol and the prescription signed by the pediatrician indicate that the medication is exclusively for respiratory symptoms and not for fevers."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "the school nurse calling a parent about a student's fever and allergy medicine",
+      "audio": "pre_3_L1.mp3"
+    },
+    {
+      "level": "B2",
+      "selection_type": "narrative",
+      "title": "Memorias de la primera aula bilingüe en los años ochenta",
+      "speakers": [
+        {
+          "name": "Doña Carmen",
+          "role": "Maestra jubilada"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Doña Carmen",
+          "text": "Cuando comencé a enseñar en la escuela primaria Oak Creek en San Antonio a principios de los años ochenta, el panorama para los estudiantes hispanohablantes era radicalmente distinto al actual. En aquella época, la implementación de los programas bilingües enfrentaba una resistencia institucional considerable y una escasez alarmante de materiales didácticos adecuados en español. Recuerdo claramente mi primer día frente a un grupo de treinta niños de segundo grado, todos provenientes de familias inmigrantes que apenas se estaban estableciendo en Texas. La directiva escolar exigía una transición casi inmediata al inglés, lo cual contradecía profundamente mis convicciones pedagógicas sobre la importancia de afianzar primero la lengua materna."
+        },
+        {
+          "speaker": "Doña Carmen",
+          "text": "Para superar estos obstáculos, decidí crear mis propios recursos pedagógicos. Pasaba las tardes recortando láminas de revistas, escribiendo cuentos basados en las tradiciones locales y colaborando estrechamente con los padres de familia para integrar su sabiduría cultural en el currículo diario. A pesar de que la administración escolar me amonestó en varias ocasiones por no seguir estrictamente el manual monolingüe, los resultados académicos y emocionales de los alumnos hablaban por sí mismos. Los niños, que al principio mostraban timidez y una profunda desconexión con el entorno escolar, comenzaron a desarrollar una autoestima sólida y un rendimiento académico sobresaliente en ambas lenguas."
+        },
+        {
+          "speaker": "Doña Carmen",
+          "text": "Mirando hacia atrás, aquella experiencia fundacional no solo moldeó mi trayectoria profesional durante las siguientes tres décadas, sino que también sentó las bases para el reconocimiento del bilingüismo como un activo intelectual invaluable. Me entristece ver que algunos aún dudan de estos métodos, pero me consuela saber que sembramos una semilla que transformó permanentemente la educación pública en nuestro estado."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Según la narradora, ¿qué situación caracterizaba a la escuela primaria Oak Creek a principios de los años ochenta?",
+          "options": [
+            "Los padres de familia se negaban a colaborar en la creación de recursos.",
+            "Había una escasez alarmante de materiales didácticos adecuados en español.",
+            "La administración apoyaba firmemente la integración de la cultura familiar.",
+            "Los estudiantes de segundo grado dominaban perfectamente el inglés técnico."
+          ],
+          "answer": "Había una escasez alarmante de materiales didácticos adecuados en español.",
+          "explanation": "El texto establece explícitamente que la implementación de los programas bilingües enfrentaba una escasez alarmante de materiales didácticos adecuados en español.",
+          "explanation_english": "The text explicitly states that the implementation of bilingual programs faced an alarming scarcity of adequate instructional materials in Spanish."
+        },
+        {
+          "question": "¿Cuál es el tema principal de esta selección?",
+          "options": [
+            "La transformación de la educación bilingüe en Texas a través de las décadas.",
+            "Los métodos administrativos para evaluar a los estudiantes inmigrantes.",
+            "Los desafíos pedagógicos y la superación personal en la primera experiencia docente.",
+            "La historia de la integración cultural en las escuelas primarias de San Antonio."
+          ],
+          "answer": "Los desafíos pedagógicos y la superación personal en la primera experiencia docente.",
+          "explanation": "La narración se centra en relatar los retos que enfrentó la maestra al iniciar su carrera en los años ochenta y cómo logró superarlos creando sus propios recursos y colaborando con las familias.",
+          "explanation_english": "The narration focuses on recounting the challenges the teacher faced when starting her career in the eighties and how she managed to overcome them by creating her own resources and collaborating with families."
+        },
+        {
+          "question": "Se infiere que, a largo plazo, la actitud de la administración escolar hacia la maestra...",
+          "options": [
+            "mejoró drásticamente cuando los padres dejaron de intervenir en el currículo.",
+            "se convirtió en un modelo a seguir para otros distritos escolares en el estado.",
+            "provocó que ella abandonara la docencia después de su primer año.",
+            "no logró impedir que el impacto positivo de su enseñanza transformara la escuela."
+          ],
+          "answer": "no logró impedir que el impacto positivo de su enseñanza transformara la escuela.",
+          "explanation": "A pesar de las amonestaciones administrativas, los resultados académicos y emocionales de los alumnos demostraron el éxito del método, moldeando su trayectoria y transformando la educación pública.",
+          "explanation_english": "Despite administrative reprimands, the students' academic and emotional results proved the success of the method, shaping her career and transforming public education."
+        },
+        {
+          "question": "¿Con qué propósito principal menciona la narradora que creaba sus propios recursos por las tardes?",
+          "options": [
+            "Para entretener a los estudiantes que mostraban timidez durante las clases de inglés.",
+            "Para demostrar que los libros comerciales eran innecesarios en la educación pública.",
+            "Para cumplir estrictamente con las exigencias del manual monolingüe de la directiva.",
+            "Para superar la falta de materiales y conectar las tradiciones locales con el aprendizaje."
+          ],
+          "answer": "Para superar la falta de materiales y conectar las tradiciones locales con el aprendizaje.",
+          "explanation": "La narradora explica que ante la escasez de materiales y la necesidad de integrar la sabiduría cultural de los padres, decidió elaborar sus propios recursos didácticos.",
+          "explanation_english": "The narrator explains that faced with a shortage of materials and the need to integrate the parents' cultural wisdom, she decided to develop her own instructional resources."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "a retired teacher remembering the first bilingual classroom she taught in the 1980s",
+      "audio": "pre_3_L2.mp3"
+    },
+    {
+      "level": "B2",
+      "selection_type": "informational",
+      "title": "El proceso vital de la fotosíntesis",
+      "speakers": [
+        {
+          "name": "Maestra Elena",
+          "role": "Maestra de ciencias de escuela primaria bilingüe"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Maestra Elena",
+          "text": "Buenos días, queridos estudiantes. Hoy vamos a explorar un fenómeno fascinante que hace posible la vida en nuestro planeta: la fotosíntesis. Aunque a simple vista parezca que las plantas simplemente crecen y ya, en su interior ocurre un proceso químico extraordinario que es fundamental no solo para ellas, sino para todos nosotros. Para empezar, debemos comprender que las plantas verdes actúan como pequeñas fábricas productoras de su propio alimento. A diferencia de los animales, que necesitamos buscar comida, los vegetales fabrican sus nutrientes absorbiendo elementos del entorno. ¿Cómo lo logran? Todo comienza en las raíces, las cuales captan el agua y los minerales esenciales del suelo. Esa agua asciende por el tallo hasta llegar a las hojas, que son el verdadero laboratorio de la planta. Es allí donde ocurre la magia, aunque en realidad no es magia, sino ciencia pura. Las hojas contienen un pigmento verde llamado clorofila, que es el responsable de capturar la luz del sol. Es imprescindible que haya luz solar para que el ciclo continúe. Una vez que la energía lumínica es absorbida, la planta toma dióxido de carbono del aire a través de unos diminutos poros situados en la superficie de las hojas, conocidos como estomas. Con el agua, la luz solar y el dióxido de carbono reunidos, la planta realiza una transformación química compleja y produce glucosa, que es el azúcar que le sirve de alimento para crecer fuerte y desarrollarse. Pero eso no es todo, lo maravilloso de este proceso es que, como subproducto de esta reacción, la planta libera oxígeno puro a la atmósfera. Si las plantas no realizaran este trabajo constante, el aire que respiramos se agotaría rápidamente. Por consiguiente, resulta vital que cuidemos cada área verde de nuestra comunidad escolar y de nuestro estado, pues son ellas las que garantizan la pureza del aire que inhalamos cada día."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Según la explicación de la maestra, ¿qué elemento absorben las raíces de la planta desde el suelo?",
+          "options": [
+            "Oxígeno puro y glucosa",
+            "Dióxido de carbono y clorofila",
+            "Luz solar y azúcares",
+            "Agua y minerales esenciales"
+          ],
+          "answer": "Agua y minerales esenciales",
+          "explanation": "La maestra explica claramente que las raíces captan el agua y los minerales esenciales del suelo.",
+          "explanation_english": "The teacher clearly explains that the roots capture water and essential minerals from the soil."
+        },
+        {
+          "question": "¿Cuál es el tema principal de esta presentación educativa?",
+          "options": [
+            "Cómo las plantas fabrican su propio alimento mediante la fotosíntesis",
+            "Los diferentes tipos de pigmentos verdes que existen en las hojas",
+            "El impacto del dióxido de carbono en el clima mundial",
+            "La importancia de proteger los bosques contra la contaminación"
+          ],
+          "answer": "Cómo las plantas fabrican su propio alimento mediante la fotosíntesis",
+          "explanation": "Toda la presentación gira en torno al proceso químico mediante el cual las plantas producen su alimento.",
+          "explanation_english": "The entire presentation revolves around the chemical process through which plants produce their food."
+        },
+        {
+          "question": "¿Qué se puede inferir razonablemente sobre las consecuencias de la desaparición masiva de las plantas?",
+          "options": [
+            "El dióxido de carbono aumentaría únicamente en los laboratorios",
+            "Las raíces dejarían de absorber agua de lluvia de manera permanente",
+            "El suministro de oxígeno en la atmósfera se reduciría drásticamente",
+            "La clorofila dejaría de capturar los rayos ultravioleta del sol"
+          ],
+          "answer": "El suministro de oxígeno en la atmósfera se reduciría drásticamente",
+          "explanation": "Se infiere que al faltar plantas no se liberaría oxígeno, ya que este gas es el subproducto de su fotosíntesis.",
+          "explanation_english": "It is inferred that a lack of plants would prevent oxygen from being released, since this gas is the byproduct of their photosynthesis."
+        },
+        {
+          "question": "¿Con qué propósito principal la maestra menciona que las hojas funcionan como un laboratorio?",
+          "options": [
+            "Para criticar la falta de equipo científico en las escuelas primarias",
+            "Para ilustrar el lugar y la complejidad donde se lleva a cabo la transformación química",
+            "Para demostrar que los estudiantes deben realizar experimentos peligrosos",
+            "Para enfatizar que las plantas necesitan la intervención humana para crecer"
+          ],
+          "answer": "Para ilustrar el lugar y la complejidad donde se lleva a cabo la transformación química",
+          "explanation": "La maestra utiliza la analogía del laboratorio para explicar que en las hojas ocurren reacciones complejas de transformación.",
+          "explanation_english": "The teacher uses the laboratory analogy to explain that complex transformation reactions take place in the leaves."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "a science lesson explaining how plants make their food through photosynthesis",
+      "audio": "pre_3_L3.mp3"
+    }
+  ],
+  "reading": [
+    {
+      "topic": "nutrition and school lunch programs",
+      "passage": "La nutrición infantil es un pilar fundamental para el desarrollo cognitivo y físico de los estudiantes, y los programas de almuerzos escolares desempeñan un rol crucial en este aspecto, especialmente en comunidades con recursos limitados. Estos programas no solo buscan proveer una comida diaria balanceada, sino también educar a los niños sobre hábitos alimenticios saludables que puedan mantener a lo largo de su vida. Sin embargo, la efectividad de estos programas a menudo se ve comprometida por desafíos logísticos y financieros.\n\nUno de los principales retos es la obtención de ingredientes frescos y nutritivos a precios accesibles. Las restricciones presupuestarias pueden obligar a las escuelas a depender de alimentos procesados, que suelen ser más económicos pero menos beneficiosos para la salud. Esto genera una paradoja: el programa diseñado para mejorar la nutrición puede terminar ofreciendo comidas de baja calidad nutricional si no se gestiona adecuadamente.\n\nAdemás, la participación de los padres y la comunidad es vital para el éxito a largo plazo. Cuando las familias comprenden la importancia de una dieta equilibrada y participan activamente en iniciativas escolares relacionadas con la alimentación, se crea un entorno de apoyo que refuerza los mensajes impartidos en la escuela. La colaboración entre educadores, padres y administradores puede impulsar mejoras significativas, desde la selección de menús hasta la implementación de huertos escolares que no solo proveen productos frescos, sino que también sirven como herramientas educativas.\n\nLa tendencia actual en muchos distritos escolares es hacia la integración de alimentos de origen local y orgánico, buscando no solo mejorar la calidad nutricional sino también apoyar a los agricultores de la región. Esta estrategia, aunque potencialmente más costosa inicialmente, puede generar beneficios a largo plazo en términos de salud estudiantil y desarrollo económico comunitario. La clave reside en encontrar un equilibrio sostenible entre la calidad nutricional, la viabilidad financiera y el impacto educativo, asegurando que cada comida escolar sea una oportunidad para nutrir el cuerpo y la mente.",
+      "questions": [
+        {
+          "question": "¿Cuál es la idea principal del texto?",
+          "type": "main_idea",
+          "options": [
+            "El papel de los padres en la educación nutricional de los niños y su participación en iniciativas escolares.",
+            "Las restricciones presupuestarias que obligan a las escuelas a utilizar alimentos procesados en lugar de ingredientes frescos.",
+            "La necesidad de integrar alimentos orgánicos y de origen local en los programas de almuerzos escolares.",
+            "La importancia de los programas de almuerzos escolares para la nutrición infantil y los desafíos que enfrentan para su efectividad."
+          ],
+          "answer": "La importancia de los programas de almuerzos escolares para la nutrición infantil y los desafíos que enfrentan para su efectividad.",
+          "explanation": "El texto aborda la relevancia de los programas de almuerzos escolares para la nutrición de los estudiantes, pero también detalla los obstáculos como la financiación, la calidad de los alimentos y la participación comunitaria, que afectan su éxito. Las otras opciones representan aspectos secundarios o detalles del argumento principal."
+        },
+        {
+          "question": "¿Qué se puede inferir acerca de la efectividad de los programas de almuerzos escolares en comunidades con recursos limitados?",
+          "type": "inference",
+          "options": [
+            "A menudo enfrentan dificultades para cumplir sus objetivos nutricionales debido a la falta de acceso a alimentos frescos.",
+            "Tienen un potencial aún mayor para impactar positivamente la salud y el rendimiento estudiantil.",
+            "Son inherentemente más exitosos debido a una mayor supervisión comunitaria.",
+            "Dependen en gran medida de la intervención externa para superar sus limitaciones financieras."
+          ],
+          "answer": "A menudo enfrentan dificultades para cumplir sus objetivos nutricionales debido a la falta de acceso a alimentos frescos.",
+          "explanation": "El texto menciona que estos programas son cruciales 'especialmente en comunidades con recursos limitados' y luego discute cómo 'las restricciones presupuestarias pueden obligar a las escuelas a depender de alimentos procesados, que suelen ser más económicos pero menos beneficiosos para la salud'. Esto implica que la falta de recursos dificulta el acceso a alimentos frescos y nutritivos, afectando la efectividad del programa."
+        },
+        {
+          "question": "Según el texto, ¿cuál es la paradoja que enfrentan algunos programas de almuerzos escolares?",
+          "type": "interpretation",
+          "options": [
+            "Que los alimentos más económicos son también los más nutritivos.",
+            "Que la participación de los padres a menudo no se traduce en mejoras nutricionales.",
+            "Que los huertos escolares son una solución costosa pero poco práctica.",
+            "Que el objetivo de mejorar la nutrición se ve comprometido por la necesidad de reducir costos."
+          ],
+          "answer": "Que el objetivo de mejorar la nutrición se ve comprometido por la necesidad de reducir costos.",
+          "explanation": "El segundo párrafo describe explícitamente esta paradoja: 'la efectividad de estos programas a menudo se ve comprometida por desafíos logísticos y financieros... Esto genera una paradoja: el programa diseñado para mejorar la nutrición puede terminar ofreciendo comidas de baja calidad nutricional si no se gestiona adecuadamente.' La opción correcta refleja esta tensión entre el objetivo y las limitaciones."
+        },
+        {
+          "question": "¿Qué función cumple la mención de los huertos escolares en el tercer párrafo?",
+          "type": "text_organization",
+          "options": [
+            "Resaltar el alto costo de implementar programas de alimentación innovadores.",
+            "Ilustrar cómo la colaboración entre educadores y padres puede generar soluciones educativas y nutricionales prácticas.",
+            "Demostrar que los huertos escolares son la solución definitiva a los problemas de nutrición.",
+            "Criticar la ineficacia de las estrategias tradicionales de alimentación escolar."
+          ],
+          "answer": "Ilustrar cómo la colaboración entre educadores y padres puede generar soluciones educativas y nutricionales prácticas.",
+          "explanation": "El tercer párrafo vincula la participación de los padres y la comunidad con la 'colaboración entre educadores, padres y administradores', y menciona los huertos escolares como un ejemplo de cómo esta colaboración puede 'impulsar mejoras significativas', sirviendo tanto para proveer productos frescos como para ser 'herramientas educativas'. Esto demuestra su función como ejemplo de soluciones prácticas derivadas de la colaboración."
+        },
+        {
+          "question": "¿Qué se puede deducir acerca de la estrategia de integrar alimentos de origen local y orgánico en los almuerzos escolares?",
+          "type": "inference",
+          "options": [
+            "Es una solución que solo beneficia a las escuelas con presupuestos elevados.",
+            "Aunque puede implicar un costo inicial mayor, se espera que genere beneficios a largo plazo.",
+            "Es una tendencia que ha sido ampliamente adoptada por todos los distritos escolares.",
+            "Su éxito depende principalmente de la disponibilidad de agricultores locales certificados."
+          ],
+          "answer": "Aunque puede implicar un costo inicial mayor, se espera que genere beneficios a largo plazo.",
+          "explanation": "El cuarto párrafo afirma: 'Esta estrategia, aunque potencialmente más costosa inicialmente, puede generar beneficios a largo plazo en términos de salud estudiantil y desarrollo económico comunitario.' La opción correcta parafrasea esta idea, sugiriendo que hay una inversión inicial más alta pero con expectativas de beneficios futuros."
+        }
+      ]
+    },
+    {
+      "topic": "the Day of the Dead tradition and how schools teach it respectfully",
+      "passage": "El Día de Muertos, una celebración profundamente arraigada en la cultura mexicana, ha trascendido fronteras y se ha convertido en un tema de interés educativo en diversas partes del mundo, incluyendo las escuelas de Texas. Lejos de ser una mera conmemoración de la muerte, esta festividad es una compleja expresión de recuerdo, amor y conexión con los antepasados. Su enseñanza en entornos escolares requiere un enfoque sensible y matizado que respete su significado cultural y espiritual, evitando la simplificación o la comercialización que podrían desvirtuar su esencia.\n\nTradicionalmente, el Día de Muertos se celebra los días 1 y 2 de noviembre. Durante estas fechas, las familias mexicanas crean altares (ofrendas) adornados con flores de cempasúchil, velas, comida preferida del difunto, pan de muerto y objetos personales. Se cree que los espíritus de los seres queridos regresan para visitar a sus familias. La atmósfera, aunque melancólica por la ausencia física, está impregnada de celebración y recuerdo afectuoso, no de miedo. El objetivo es honrar la vida de quienes ya no están, manteniendo viva su memoria y fortaleciendo los lazos familiares a través de generaciones.\n\nEn el contexto educativo, la introducción del Día de Muertos debe partir de su valor cultural y antropológico. Es crucial que los educadores presenten la festividad como un ritual que fomenta la reflexión sobre la vida, la muerte y la continuidad de la memoria. Las actividades pueden incluir la creación de altares escolares, la investigación sobre las tradiciones familiares de los estudiantes, la lectura de literatura relacionada o la discusión sobre cómo diferentes culturas abordan el duelo y el recuerdo. Es fundamental enfatizar que no se trata de una versión mexicana de Halloween, sino de una tradición con una cosmovisión y propósito distintos.\n\nLa clave para una enseñanza exitosa reside en la contextualización y el respeto. Los docentes deben evitar la exotización de la cultura, presentando el Día de Muertos como una práctica viva y significativa para muchas comunidades. Al invitar a padres y miembros de la comunidad a compartir sus experiencias y conocimientos, las escuelas pueden enriquecer la comprensión de los estudiantes y promover un ambiente de aprendizaje inclusivo. Este enfoque no solo educa sobre una tradición específica, sino que también cultiva la apreciación por la diversidad cultural y la empatía hacia las diferentes formas de honrar a los seres queridos.",
+      "questions": [
+        {
+          "question": "¿Cuál es la idea principal del texto?",
+          "type": "main_idea",
+          "options": [
+            "La importancia de las ofrendas y flores de cempasúchil en el Día de Muertos.",
+            "La necesidad de enseñar el Día de Muertos de manera respetuosa y culturalmente sensible en las escuelas.",
+            "Cómo el Día de Muertos se ha globalizado y su enseñanza en escuelas de Texas.",
+            "Las diferencias entre el Día de Muertos y Halloween, y por qué no deben confundirse."
+          ],
+          "answer": "La necesidad de enseñar el Día de Muertos de manera respetuosa y culturalmente sensible en las escuelas.",
+          "explanation": "El texto se centra en la forma en que el Día de Muertos debe ser abordado en el ámbito educativo, destacando la importancia del respeto, la contextualización y la evitación de simplificaciones, lo cual se resume mejor en esta opción."
+        },
+        {
+          "question": "¿Qué se puede inferir acerca de la perspectiva del autor sobre la enseñanza del Día de Muertos en las escuelas?",
+          "type": "inference",
+          "options": [
+            "Que la comercialización es un aspecto inevitable y beneficioso de su difusión cultural.",
+            "Que su enseñanza debe priorizar las similitudes con otras festividades para facilitar la comprensión.",
+            "Que el énfasis debe estar en la celebración de la vida y el recuerdo, más que en la muerte misma.",
+            "Que es una tradición que debería ser enseñada solo a estudiantes de origen mexicano."
+          ],
+          "answer": "Que el énfasis debe estar en la celebración de la vida y el recuerdo, más que en la muerte misma.",
+          "explanation": "El texto menciona que la festividad es una 'compleja expresión de recuerdo, amor y conexión con los antepasados' y que el objetivo es 'honrar la vida de quienes ya no están'. Esto sugiere que el enfoque educativo debe ser en la celebración de la vida y el recuerdo afectuoso, en contraposición a un enfoque en la muerte como algo temible."
+        },
+        {
+          "question": "Según el texto, ¿cuál es el propósito principal de la creación de altares durante el Día de Muertos?",
+          "type": "literal_comprehension",
+          "options": [
+            "Decorar los hogares y espacios públicos con elementos festivos.",
+            "Honrar la memoria de los antepasados y darles la bienvenida en su visita anual.",
+            "Servir como una herramienta educativa para enseñar sobre la cultura mexicana a los niños.",
+            "Demostrar la habilidad artística de las familias en la elaboración de ofrendas."
+          ],
+          "answer": "Honrar la memoria de los antepasados y darles la bienvenida en su visita anual.",
+          "explanation": "El segundo párrafo explica que las familias crean altares y que 'Se cree que los espíritus de los seres queridos regresan para visitar a sus familias', y el objetivo es 'honrar la vida de quienes ya no están'."
+        },
+        {
+          "question": "¿Qué función cumple la mención de las escuelas de Texas en el primer párrafo?",
+          "type": "text_organization",
+          "options": [
+            "Introducir la idea de que el Día de Muertos es una festividad de alcance internacional.",
+            "Establecer el contexto geográfico y cultural donde se desarrolla el tema del artículo.",
+            "Presentar un caso específico para argumentar la necesidad de una enseñanza más profunda.",
+            "Criticar la forma en que las escuelas de Texas enseñan tradicionalmente el Día de Muertos."
+          ],
+          "answer": "Establecer el contexto geográfico y cultural donde se desarrolla el tema del artículo.",
+          "explanation": "La mención de las escuelas de Texas sitúa el tema del artículo en un contexto relevante para un público específico (posiblemente educadores en Texas), mostrando que la festividad es un tema de interés y enseñanza en esa región, lo que sirve como punto de partida para la discusión sobre cómo debe ser enseñada."
+        },
+        {
+          "question": "¿Qué se puede deducir acerca de la actitud del autor hacia la festividad del Día de Muertos?",
+          "type": "tone_attitude",
+          "options": [
+            "Escéptica, al cuestionar la veracidad de las creencias asociadas a la visita de los espíritus.",
+            "Crítica, al señalar las posibles simplificaciones y confusiones que rodean la festividad.",
+            "Respetuosa y apreciativa, al enfatizar su significado cultural y espiritual profundo.",
+            "Indiferente, ya que solo describe los hechos sin emitir juicios."
+          ],
+          "answer": "Respetuosa y apreciativa, al enfatizar su significado cultural y espiritual profundo.",
+          "explanation": "El autor describe la festividad como 'profundamente arraigada', una 'compleja expresión de recuerdo, amor y conexión', y enfatiza la necesidad de un 'enfoque sensible y matizado' y de 'respetar su significado cultural y espiritual'. Estas expresiones indican una actitud de respeto y apreciación por la tradición."
+        }
+      ]
+    },
+    {
+      "topic": "formative assessment strategies that teachers use in the classroom",
+      "passage": "La evaluación formativa es una metodología pedagógica esencial para el desarrollo continuo del aprendizaje estudiantil. A diferencia de la evaluación sumativa, que se centra en calificar el producto final de un proceso de aprendizaje, la evaluación formativa se enfoca en el proceso mismo, proporcionando retroalimentación oportuna y constructiva tanto a estudiantes como a docentes. Su objetivo principal es ajustar la enseñanza y el aprendizaje en tiempo real, identificando fortalezas y áreas de mejora antes de que se consoliden dificultades mayores.\n\nDiversas estrategias permiten implementar la evaluación formativa de manera efectiva en el aula. Las preguntas de sondeo, por ejemplo, son herramientas rápidas que los docentes pueden utilizar para evaluar la comprensión general de un tema en un momento dado. Estas preguntas no buscan asignar una calificación, sino obtener una instantánea del entendimiento colectivo e individual. Otra técnica común es el uso de \"tickets de salida\" (exit tickets), donde los estudiantes responden una o dos preguntas breves al final de la clase sobre lo aprendido o lo que aún no comprenden. Esta información es invaluable para planificar la siguiente sesión.\n\nLos mapas conceptuales y los organizadores gráficos son también recursos valiosos. Permiten a los estudiantes visualizar y estructurar la información, demostrando su comprensión de las relaciones entre diferentes conceptos. Al revisar estos organizadores, los docentes pueden detectar lagunas conceptuales o malentendidos que de otro modo pasarían desapercibidos. La observación del trabajo en grupo y las discusiones en clase también ofrecen una rica fuente de información formativa. Al observar cómo los estudiantes colaboran, debaten y resuelven problemas, los educadores pueden inferir niveles de compromiso, pensamiento crítico y dominio de contenidos.\n\nLa clave del éxito de la evaluación formativa reside en su naturaleza cíclica y en la colaboración entre docente y alumno. La retroalimentación debe ser específica, clara y orientada a la acción, permitiendo al estudiante saber exactamente qué pasos seguir para mejorar. Asimismo, los docentes deben estar dispuestos a adaptar sus métodos de enseñanza basándose en la información recopilada. Cuando se implementa de forma consistente y reflexiva, la evaluación formativa se convierte en un motor poderoso para fomentar un aprendizaje más profundo y significativo, preparando a los estudiantes no solo para superar exámenes, sino para convertirse en aprendices autónomos a lo largo de la vida.",
+      "questions": [
+        {
+          "question": "¿Cuál es la idea principal del texto?",
+          "type": "main idea",
+          "options": [
+            "La diferencia fundamental entre evaluación sumativa y formativa, y la utilidad de esta última para mejorar el proceso de enseñanza-aprendizaje.",
+            "La importancia de los tickets de salida como herramienta principal de evaluación formativa.",
+            "Cómo los mapas conceptuales ayudan a los estudiantes a organizar información de manera visual y efectiva.",
+            "La necesidad de que los docentes adapten sus métodos de enseñanza basándose únicamente en las observaciones del trabajo en grupo."
+          ],
+          "answer": "La diferencia fundamental entre evaluación sumativa y formativa, y la utilidad de esta última para mejorar el proceso de enseñanza-aprendizaje.",
+          "explanation": "El texto compara la evaluación formativa con la sumativa y dedica la mayor parte de su contenido a explicar el propósito, las estrategias y el impacto de la evaluación formativa en la mejora del aprendizaje y la enseñanza, lo que constituye su idea central."
+        },
+        {
+          "question": "¿Qué se puede inferir acerca de la retroalimentación en el contexto de la evaluación formativa?",
+          "type": "inference",
+          "options": [
+            "Su propósito principal es asignar una calificación al final del proceso.",
+            "Debe ser general para no desmotivar al estudiante.",
+            "Debe ser proporcionada únicamente por los compañeros del estudiante.",
+            "Su efectividad depende de su especificidad y de guiar al estudiante hacia la mejora."
+          ],
+          "answer": "Su efectividad depende de su especificidad y de guiar al estudiante hacia la mejora.",
+          "explanation": "El texto afirma que \"La retroalimentación debe ser específica, clara y orientada a la acción, permitiendo al estudiante saber exactamente qué pasos seguir para mejorar\", lo que se infiere como la clave de su efectividad."
+        },
+        {
+          "question": "Según el texto, ¿cuál es una de las razones por las que los docentes utilizan preguntas de sondeo?",
+          "type": "literal comprehension",
+          "options": [
+            "Para medir el progreso de los estudiantes hacia una calificación final.",
+            "Para evaluar el conocimiento previo de los estudiantes antes de iniciar un tema nuevo.",
+            "Para asignar tareas de recuperación a los estudiantes con dificultades.",
+            "Para obtener una visión general de la comprensión del grupo en un momento específico."
+          ],
+          "answer": "Para obtener una visión general de la comprensión del grupo en un momento específico.",
+          "explanation": "El pasaje indica que las preguntas de sondeo \"son herramientas rápidas que los docentes pueden utilizar para evaluar la comprensión general de un tema en un momento dado. Estas preguntas no buscan asignar una calificación, sino obtener una instantánea del entendimiento colectivo e individual.\""
+        },
+        {
+          "question": "¿Qué función cumple la mención de los mapas conceptuales y organizadores gráficos en el texto?",
+          "type": "text organization",
+          "options": [
+            "Presentar ejemplos concretos de estrategias que facilitan la evaluación formativa.",
+            "Demostrar la dificultad intrínseca de la evaluación formativa.",
+            "Criticar el uso de herramientas visuales en la enseñanza moderna.",
+            "Ilustrar cómo los estudiantes pueden aprender de forma autónoma."
+          ],
+          "answer": "Presentar ejemplos concretos de estrategias que facilitan la evaluación formativa.",
+          "explanation": "El texto introduce los mapas conceptuales y organizadores gráficos como \"recursos valiosos\" que permiten a los estudiantes \"visualizar y estructurar la información\", lo cual sirve como ejemplo específico de cómo se puede llevar a cabo la evaluación formativa."
+        },
+        {
+          "question": "¿Qué se puede deducir acerca de la relación entre la evaluación formativa y el rol del docente?",
+          "type": "inference",
+          "options": [
+            "El docente debe ser flexible y capaz de modificar su enseñanza basándose en la información formativa.",
+            "El docente utiliza la evaluación formativa principalmente para identificar a los estudiantes más talentosos.",
+            "El docente debe enfocarse exclusivamente en la corrección de errores para la evaluación sumativa.",
+            "El docente es un mero facilitador que no interviene en el proceso de aprendizaje."
+          ],
+          "answer": "El docente debe ser flexible y capaz de modificar su enseñanza basándose en la información formativa.",
+          "explanation": "El texto señala que \"los docentes deben estar dispuestos a adaptar sus métodos de enseñanza basándose en la información recopilada\", lo que implica una actitud de flexibilidad y una intervención activa del docente para ajustar la enseñanza según las necesidades detectadas por la evaluación formativa."
+        }
+      ]
+    }
+  ],
+  "oral": [
+    {
+      "type": "conversation",
+      "topic": "a colleague asking for help planning bilingual math centers",
+      "task": {
+        "instructions": "Vas a participar en una conversación simulada de 4 turnos con una persona en tu escuela.\nSaluda a la otra persona y dirígete a ella por su nombre usando su título correcto.\nLas 4 líneas de la otra persona se leerán en voz alta una a la vez y no aparecerán en la pantalla.\nDespués de cada pitido, tendrás 20 segundos para responder en voz alta como en una conversación real.",
+        "instructions_english": "You will participate in a simulated 4-turn conversation with a person at your school.\nGreet the other person and address them by name using their correct title.\nThe other person's 4 lines will be read aloud one at a time and will not appear on the screen.\nAfter each beep, you will have 20 seconds to answer aloud as in a real conversation.",
+        "heading": "Conversación",
+        "heading_english": "Conversation",
+        "content": "Escenario: Estás en la sala de maestros y hablas con el Sr. Javier Morales, maestro de matemáticas de cuarto grado, sobre la planificación de la instrucción.\n\nTurno 1: Hola, colega. Estoy buscando estrategias para integrar el desarrollo lingüístico en las matemáticas y quisiera saber cómo organizas tus centros de aprendizaje bilingüe.\nTurno 2: Me parece una excelente idea usar centros rotativos, pero me preocupa que algunos estudiantes se pierdan en el aspecto conceptual cuando trabajan de manera independiente en español. ¿Cómo abordas ese desafío pedagógico?\nTurno 3: Es una perspectiva muy interesante sobre la andadura cognitiva. ¿Podrías recomendarme algún recurso o protocolo de evaluación formativa para medir el progreso sin interrumpir la fluidez matemática de los alumnos?\nTurno 4: Muchas gracias por compartir tus valiosas ideas sobre la equidad educativa y el bilingüismo aditivo. Ha sido un placer conversar contigo. ¡Que tengas un excelente día de clases!",
+        "content_english": "Scenario: You are in the teachers' lounge talking with Mr. Javier Morales, a fourth-grade math teacher, about instructional planning.\n\nTurno 1: Hello, colleague. I am looking for strategies to integrate language development into mathematics and I would like to know how you organize your bilingual learning centers.\nTurno 2: I think using rotating centers is an excellent idea, but I am worried that some students might get lost in the conceptual aspect when working independently in Spanish. How do you address that pedagogical challenge?\nTurno 3: That is a very interesting perspective on cognitive scaffolding. Could you recommend a resource or formative assessment protocol to measure progress without interrupting the students' mathematical fluency?\nTurno 4: Thank you very much for sharing your valuable insights on educational equity and additive bilingualism. It has been a pleasure talking with you. Have a great day of classes!",
+        "spanish": "Vas a participar en una conversación simulada de 4 turnos con una persona en tu escuela.\nSaluda a la otra persona y dirígete a ella por su nombre usando su título correcto.\nLas 4 líneas de la otra persona se leerán en voz alta una a la vez y no aparecerán en la pantalla.\nDespués de cada pitido, tendrás 20 segundos para responder en voz alta como en una conversación real.\n\nConversación\nEscenario: Estás en la sala de maestros y hablas con el Sr. Javier Morales, maestro de matemáticas de cuarto grado, sobre la planificación de la instrucción.\n\nTurno 1: Hola, colega. Estoy buscando estrategias para integrar el desarrollo lingüístico en las matemáticas y quisiera saber cómo organizas tus centros de aprendizaje bilingüe.\nTurno 2: Me parece una excelente idea usar centros rotativos, pero me preocupa que algunos estudiantes se pierdan en el aspecto conceptual cuando trabajan de manera independiente en español. ¿Cómo abordas ese desafío pedagógico?\nTurno 3: Es una perspectiva muy interesante sobre la andadura cognitiva. ¿Podrías recomendarme algún recurso o protocolo de evaluación formativa para medir el progreso sin interrumpir la fluidez matemática de los alumnos?\nTurno 4: Muchas gracias por compartir tus valiosas ideas sobre la equidad educativa y el bilingüismo aditivo. Ha sido un placer conversar contigo. ¡Que tengas un excelente día de clases!",
+        "english": "You will participate in a simulated 4-turn conversation with a person at your school.\nGreet the other person and address them by name using their correct title.\nThe other person's 4 lines will be read aloud one at a time and will not appear on the screen.\nAfter each beep, you will have 20 seconds to answer aloud as in a real conversation.\n\nConversation\nScenario: You are in the teachers' lounge talking with Mr. Javier Morales, a fourth-grade math teacher, about instructional planning.\n\nTurno 1: Hello, colleague. I am looking for strategies to integrate language development into mathematics and I would like to know how you organize your bilingual learning centers.\nTurno 2: I think using rotating centers is an excellent idea, but I am worried that some students might get lost in the conceptual aspect when working independently in Spanish. How do you address that pedagogical challenge?\nTurno 3: That is a very interesting perspective on cognitive scaffolding. Could you recommend a resource or formative assessment protocol to measure progress without interrupting the students' mathematical fluency?\nTurno 4: Thank you very much for sharing your valuable insights on educational equity and additive bilingualism. It has been a pleasure talking with you. Have a great day of classes!"
+      },
+      "turns": [
+        "Hola, colega. Estoy buscando estrategias para integrar el desarrollo lingüístico en las matemáticas y quisiera saber cómo organizas tus centros de aprendizaje bilingüe.",
+        "Me parece una excelente idea usar centros rotativos, pero me preocupa que algunos estudiantes se pierdan en el aspecto conceptual cuando trabajan de manera independiente en español. ¿Cómo abordas ese desafío pedagógico?",
+        "Es una perspectiva muy interesante sobre la andadura cognitiva. ¿Podrías recomendarme algún recurso o protocolo de evaluación formativa para medir el progreso sin interrumpir la fluidez matemática de los alumnos?",
+        "Muchas gracias por compartir tus valiosas ideas sobre la equidad educativa y el bilingüismo aditivo. Ha sido un placer conversar contigo. ¡Que tengas un excelente día de clases!"
+      ],
+      "turns_english": [],
+      "shown": "Escenario: Estás en la sala de maestros y hablas con el Sr. Javier Morales, maestro de matemáticas de cuarto grado, sobre la planificación de la instrucción.",
+      "shown_english": "Scenario: You are in the teachers' lounge talking with Mr. Javier Morales, a fourth-grade math teacher, about instructional planning.\n\nTurno 1: Hello, colleague. I am looking for strategies to integrate language development into mathematics and I would like to know how you organize your bilingual learning centers.\nTurno 2: I think using rotating centers is an excellent idea, but I am worried that some students might get lost in the conceptual aspect when working independently in Spanish. How do you address that pedagogical challenge?\nTurno 3: That is a very interesting perspective on cognitive scaffolding. Could you recommend a resource or formative assessment protocol to measure progress without interrupting the students' mathematical fluency?\nTurno 4: Thank you very much for sharing your valuable insights on educational equity and additive bilingualism. It has been a pleasure talking with you. Have a great day of classes!"
+    },
+    {
+      "type": "qa",
+      "topic": "a field trip the student is organizing to the Texas State Capitol",
+      "task": {
+        "instructions": "Escucha las preguntas del supervisor y responde a ambas en una sola grabación.\nSaluda y dirígete a la persona por su nombre, la Dra. Carmen Morales.\nProporciona detalles concretos sobre la excursión al Capitolio de Texas y justifica su valor pedagógico en una respuesta detallada de sesenta segundos.",
+        "instructions_english": "Listen to the supervisor's questions and answer both in a single recording.\nGreet and address the person by name, Dr. Carmen Morales.\nProvide concrete details about the field trip to the Texas State Capitol and justify its pedagogical value in a detailed sixty-second response.",
+        "heading": "Preguntas",
+        "heading_english": "Questions",
+        "content": "Escenario: Estás organizando una excursión educativa al Capitolio de Texas para integrar la enseñanza del gobierno estatal con el currículo bilingüe. La Dra. Carmen Morales, coordinadora de programas bilingües del distrito, te pide más detalles sobre la planificación.\n\nPregunta 1: ¿Qué actividades específicas realizarán los estudiantes durante la visita al Capitolio para conectar el recorrido con las unidades de estudios sociales y cívica, y cómo se coordinará el aspecto logístico?\n\nPregunta 2: ¿De qué manera esta experiencia cívica en el Capitolio fomenta el pensamiento crítico y el desarrollo lingüístico en el programa bilingüe a largo plazo, superando las limitaciones de una simple visita recreativa?",
+        "content_english": "Scenario: You are organizing an educational field trip to the Texas State Capitol to integrate state government instruction with the bilingual curriculum. Dr. Carmen Morales, the district bilingual programs coordinator, asks you for more details about the planning.\n\nQuestion 1: What specific activities will the students perform during the visit to the Capitol to connect the tour with social studies and civics units, and how will the logistical aspect be coordinated?\n\nQuestion 2: In what way does this civic experience at the Capitol foster critical thinking and linguistic development in the bilingual program over the long term, overcoming the limitations of a simple recreational visit?",
+        "spanish": "Escucha las preguntas del supervisor y responde a ambas en una sola grabación.\nSaluda y dirígete a la persona por su nombre, la Dra. Carmen Morales.\nProporciona detalles concretos sobre la excursión al Capitolio de Texas y justifica su valor pedagógico en una respuesta detallada de sesenta segundos.\n\nPreguntas\nEscenario: Estás organizando una excursión educativa al Capitolio de Texas para integrar la enseñanza del gobierno estatal con el currículo bilingüe. La Dra. Carmen Morales, coordinadora de programas bilingües del distrito, te pide más detalles sobre la planificación.\n\nPregunta 1: ¿Qué actividades específicas realizarán los estudiantes durante la visita al Capitolio para conectar el recorrido con las unidades de estudios sociales y cívica, y cómo se coordinará el aspecto logístico?\n\nPregunta 2: ¿De qué manera esta experiencia cívica en el Capitolio fomenta el pensamiento crítico y el desarrollo lingüístico en el programa bilingüe a largo plazo, superando las limitaciones de una simple visita recreativa?",
+        "english": "Listen to the supervisor's questions and answer both in a single recording.\nGreet and address the person by name, Dr. Carmen Morales.\nProvide concrete details about the field trip to the Texas State Capitol and justify its pedagogical value in a detailed sixty-second response.\n\nQuestions\nScenario: You are organizing an educational field trip to the Texas State Capitol to integrate state government instruction with the bilingual curriculum. Dr. Carmen Morales, the district bilingual programs coordinator, asks you for more details about the planning.\n\nQuestion 1: What specific activities will the students perform during the visit to the Capitol to connect the tour with social studies and civics units, and how will the logistical aspect be coordinated?\n\nQuestion 2: In what way does this civic experience at the Capitol foster critical thinking and linguistic development in the bilingual program over the long term, overcoming the limitations of a simple recreational visit?"
+      },
+      "questions": [
+        "¿Qué actividades específicas realizarán los estudiantes durante la visita al Capitolio para conectar el recorrido con las unidades de estudios sociales y cívica, y cómo se coordinará el aspecto logístico?",
+        "¿De qué manera esta experiencia cívica en el Capitolio fomenta el pensamiento crítico y el desarrollo lingüístico en el programa bilingüe a largo plazo, superando las limitaciones de una simple visita recreativa?"
+      ],
+      "questions_english": [
+        "What specific activities will the students perform during the visit to the Capitol to connect the tour with social studies and civics units, and how will the logistical aspect be coordinated?",
+        "In what way does this civic experience at the Capitol foster critical thinking and linguistic development in the bilingual program over the long term, overcoming the limitations of a simple recreational visit?"
+      ],
+      "shown": "Escenario: Estás organizando una excursión educativa al Capitolio de Texas para integrar la enseñanza del gobierno estatal con el currículo bilingüe. La Dra. Carmen Morales, coordinadora de programas bilingües del distrito, te pide más detalles sobre la planificación.",
+      "shown_english": "Scenario: You are organizing an educational field trip to the Texas State Capitol to integrate state government instruction with the bilingual curriculum. Dr. Carmen Morales, the district bilingual programs coordinator, asks you for more details about the planning."
+    },
+    {
+      "type": "presentation",
+      "topic": "5th grade, science: the solar system",
+      "task": {
+        "instructions": "Prepare una breve presentación para su clase de ciencias sobre el sistema solar.\nIntroduzca el tema de manera atractiva para sus estudiantes.\nExplique dos o tres ideas importantes sobre los planetas y el sol.\nProporcione un ejemplo claro que ayude a comprender las distancias en el espacio.\nConecte el tema con la exploración espacial y la curiosidad de los estudiantes.\nUtilice vocabulario académico apropiado para el nivel de quinto grado.\nTermine con una conclusión breve y una transición hacia la siguiente actividad.",
+        "instructions_english": "Prepare a short presentation for your science class about the solar system.\nIntroduce the topic in an engaging way for your students.\nExplain two or three important ideas about the planets and the sun.\nProvide a clear example that helps understand distances in space.\nConnect the topic to space exploration and students' curiosity.\nUse appropriate academic vocabulary for the fifth-grade level.\nEnd with a brief conclusion and a transition to the next activity.",
+        "heading": "Presentación",
+        "heading_english": "Presentation",
+        "content": "Grado: Quinto grado\nTema: Presente a su clase las características principales del sistema solar.\n\nInformación de apoyo:\n- El sistema solar está formado por el Sol y los cuerpos celestes que giran a su alrededor.\n- Los planetas rocosos cercanos al Sol se diferencian de los gigantes gaseosos exteriores.\n- La gravedad es la fuerza invisible que mantiene a los planetas en órbita.",
+        "content_english": "Grade: Fifth grade\nTopic: Present the main characteristics of the solar system to your class.\n\nSupporting information:\n- The solar system is made up of the Sun and the celestial bodies that orbit around it.\n- The rocky planets close to the Sun differ from the outer gas giants.\n- Gravity is the invisible force that keeps the planets in orbit.",
+        "spanish": "Prepare una breve presentación para su clase de ciencias sobre el sistema solar.\nIntroduzca el tema de manera atractiva para sus estudiantes.\nExplique dos o tres ideas importantes sobre los planetas y el sol.\nProporcione un ejemplo claro que ayude a comprender las distancias en el espacio.\nConecte el tema con la exploración espacial y la curiosidad de los estudiantes.\nUtilice vocabulario académico apropiado para el nivel de quinto grado.\nTermine con una conclusión breve y una transición hacia la siguiente actividad.\n\nPresentación\nGrado: Quinto grado\nTema: Presente a su clase las características principales del sistema solar.\n\nInformación de apoyo:\n- El sistema solar está formado por el Sol y los cuerpos celestes que giran a su alrededor.\n- Los planetas rocosos cercanos al Sol se diferencian de los gigantes gaseosos exteriores.\n- La gravedad es la fuerza invisible que mantiene a los planetas en órbita.",
+        "english": "Prepare a short presentation for your science class about the solar system.\nIntroduce the topic in an engaging way for your students.\nExplain two or three important ideas about the planets and the sun.\nProvide a clear example that helps understand distances in space.\nConnect the topic to space exploration and students' curiosity.\nUse appropriate academic vocabulary for the fifth-grade level.\nEnd with a brief conclusion and a transition to the next activity.\n\nPresentation\nGrade: Fifth grade\nTopic: Present the main characteristics of the solar system to your class.\n\nSupporting information:\n- The solar system is made up of the Sun and the celestial bodies that orbit around it.\n- The rocky planets close to the Sun differ from the outer gas giants.\n- Gravity is the invisible force that keeps the planets in orbit."
+      }
+    },
+    {
+      "type": "situation",
+      "topic": "spending this year's budget on new laptops or on more library books",
+      "task": {
+        "instructions": "Responda a la Dra. Elena Ruiz en una grabación de dos minutos.\nSalude a la Dra. Ruiz por su nombre al comenzar.\nIndique claramente si prefiere gastar el presupuesto de este año en computadoras portátiles o en más libros para la biblioteca.\nProporcione al menos dos razones convincentes para respaldar su recomendación.\nExplique cómo esta elección beneficia directamente a los estudiantes, a las familias o a la escuela.\nAborde las consecuencias prácticas de su recomendación para el funcionamiento diario.",
+        "instructions_english": "Respond to Dr. Elena Ruiz in a two-minute recording.\nGreet Dr. Ruiz by name at the beginning.\nClearly state whether you prefer to spend this year's budget on laptops or more library books.\nProvide at least two convincing reasons to support your recommendation.\nExplain how this choice directly benefits students, families, or the school.\nAddress the practical consequences of your recommendation for daily operations.",
+        "heading": "Situación",
+        "heading_english": "Situation",
+        "content": "La Dra. Elena Ruiz, directora de la Escuela Secundaria Las Palmas, está evaluando el uso del presupuesto anual de tecnología y recursos pedagógicos.\nLa escuela debe decidir entre destinar todos los fondos disponibles a la compra de nuevas computadoras portátiles para renovar el laboratorio de informática o invertirlos en la expansión de la colección de libros físicos y digitales de la biblioteca escolar.\nLa Dra. Ruiz le ha pedido su recomendación profesional por escrito o mediante un mensaje de voz sobre cuál de estas dos opciones sería más beneficiosa para nuestra comunidad escolar.",
+        "content_english": "Dr. Elena Ruiz, principal of Las Palmas Middle School, is evaluating the use of the annual technology and pedagogical resources budget.\nThe school must decide between allocating all available funds to purchase new laptops to renovate the computer lab or investing them in expanding the collection of physical and digital books in the school library.\nDr. Ruiz has asked for your professional recommendation in writing or via a voice message regarding which of these two options would be most beneficial for our school community.",
+        "spanish": "Responda a la Dra. Elena Ruiz en una grabación de dos minutos.\nSalude a la Dra. Ruiz por su nombre al comenzar.\nIndique claramente si prefiere gastar el presupuesto de este año en computadoras portátiles o en más libros para la biblioteca.\nProporcione al menos dos razones convincentes para respaldar su recomendación.\nExplique cómo esta elección beneficia directamente a los estudiantes, a las familias o a la escuela.\nAborde las consecuencias prácticas de su recomendación para el funcionamiento diario.\n\nSituación\nLa Dra. Elena Ruiz, directora de la Escuela Secundaria Las Palmas, está evaluando el uso del presupuesto anual de tecnología y recursos pedagógicos.\nLa escuela debe decidir entre destinar todos los fondos disponibles a la compra de nuevas computadoras portátiles para renovar el laboratorio de informática o invertirlos en la expansión de la colección de libros físicos y digitales de la biblioteca escolar.\nLa Dra. Ruiz le ha pedido su recomendación profesional por escrito o mediante un mensaje de voz sobre cuál de estas dos opciones sería más beneficiosa para nuestra comunidad escolar.",
+        "english": "Respond to Dr. Elena Ruiz in a two-minute recording.\nGreet Dr. Ruiz by name at the beginning.\nClearly state whether you prefer to spend this year's budget on laptops or more library books.\nProvide at least two convincing reasons to support your recommendation.\nExplain how this choice directly benefits students, families, or the school.\nAddress the practical consequences of your recommendation for daily operations.\n\nSituation\nDr. Elena Ruiz, principal of Las Palmas Middle School, is evaluating the use of the annual technology and pedagogical resources budget.\nThe school must decide between allocating all available funds to purchase new laptops to renovate the computer lab or investing them in expanding the collection of physical and digital books in the school library.\nDr. Ruiz has asked for your professional recommendation in writing or via a voice message regarding which of these two options would be most beneficial for our school community."
+      }
+    }
+  ],
+  "writing": [
+    {
+      "type": "correspondence",
+      "topic": "a parent upset that their child is being teased at recess (to a 3rd-grade teacher)",
+      "task": {
+        "instructions": "Escribe una respuesta formal en español a la carta recibida.\nUtiliza un saludo formal apropiado que termine con dos puntos.\nAborda y responde a cada una de las preocupaciones y preguntas planteadas sobre la dinámica social en el recreo y las políticas escolares.\nIncluye una despedida formal y firma con tu nombre y cargo.",
+        "instructions_english": "Write a formal reply in Spanish to the received letter.\nUse an appropriate formal greeting ending in a colon.\nAddress and answer each of the concerns and questions raised regarding social dynamics at recess and school policies.\nInclude a formal closing and sign with your name and title.",
+        "heading": "Carta de la Sra. Carmen Rivas (madre de familia)",
+        "heading_english": "Letter from Mrs. Carmen Rivas (parent)",
+        "content": "15 de octubre de 2023\n\nEstimada maestra de tercer grado:\n\nLe escribo esta carta con profunda preocupación respecto al bienestar emocional de mi hijo Mateo durante las horas de recreo en la Escuela Primaria Oak Creek.\n\nEn las últimas semanas, Mateo ha manifestado mucha resistencia para asistir a la escuela y, tras conversar con él en casa, me haconfesado que se siente marginado y objeto de burlas constantes por parte de algunos compañeros durante los juegos al aire libre.\n\nComo educadora, usted sabe que un ambiente escolar seguro es indispensable para el rendimiento académico, por lo que me gustaría saber qué medidas de supervisión existen actualmente en el patio y de qué manera la administración piensa reformar las políticas de convivencia para erradicar estas conductas dañinas que afectan la inclusión.\n\nAtentamente,\n\nCarmen Rivas",
+        "content_english": "October 15, 2023\n\nDear third-grade teacher:\n\nI am writing this letter to you with deep concern regarding the emotional well-being of my son Mateo during recess hours at Oak Creek Elementary School.\n\nIn recent weeks, Mateo has shown a lot of resistance to attending school and, after talking with him at home, he has confessed to me that he feels marginalized and the object of constant teasing by some classmates during outdoor games.\n\nAs an educator, you know that a safe school environment is essential for academic performance, so I would like to know what supervision measures currently exist on the playground and how the administration plans to reform coexistence policies to eradicate these harmful behaviors that affect inclusion.\n\nSincerely,\n\nCarmen Rivas",
+        "spanish": "Escribe una respuesta formal en español a la carta recibida.\nUtiliza un saludo formal apropiado que termine con dos puntos.\nAborda y responde a cada una de las preocupaciones y preguntas planteadas sobre la dinámica social en el recreo y las políticas escolares.\nIncluye una despedida formal y firma con tu nombre y cargo.\n\nCarta de la Sra. Carmen Rivas (madre de familia)\n15 de octubre de 2023\n\nEstimada maestra de tercer grado:\n\nLe escribo esta carta con profunda preocupación respecto al bienestar emocional de mi hijo Mateo durante las horas de recreo en la Escuela Primaria Oak Creek.\n\nEn las últimas semanas, Mateo ha manifestado mucha resistencia para asistir a la escuela y, tras conversar con él en casa, me haconfesado que se siente marginado y objeto de burlas constantes por parte de algunos compañeros durante los juegos al aire libre.\n\nComo educadora, usted sabe que un ambiente escolar seguro es indispensable para el rendimiento académico, por lo que me gustaría saber qué medidas de supervisión existen actualmente en el patio y de qué manera la administración piensa reformar las políticas de convivencia para erradicar estas conductas dañinas que afectan la inclusión.\n\nAtentamente,\n\nCarmen Rivas",
+        "english": "Write a formal reply in Spanish to the received letter.\nUse an appropriate formal greeting ending in a colon.\nAddress and answer each of the concerns and questions raised regarding social dynamics at recess and school policies.\nInclude a formal closing and sign with your name and title.\n\nLetter from Mrs. Carmen Rivas (parent)\nOctober 15, 2023\n\nDear third-grade teacher:\n\nI am writing this letter to you with deep concern regarding the emotional well-being of my son Mateo during recess hours at Oak Creek Elementary School.\n\nIn recent weeks, Mateo has shown a lot of resistance to attending school and, after talking with him at home, he has confessed to me that he feels marginalized and the object of constant teasing by some classmates during outdoor games.\n\nAs an educator, you know that a safe school environment is essential for academic performance, so I would like to know what supervision measures currently exist on the playground and how the administration plans to reform coexistence policies to eradicate these harmful behaviors that affect inclusion.\n\nSincerely,\n\nCarmen Rivas"
+      }
+    },
+    {
+      "type": "opinion",
+      "topic": "whether standardized test scores should be used to evaluate teachers",
+      "task": {
+        "instructions": "Redacta una opinión profesional sobre si los puntajes de los exámenes estandarizados deben utilizarse para evaluar el desempeño de los docentes.\nSustenta tus ideas indicando un mínimo de dos ventajas y dos desventajas.",
+        "instructions_english": "Write a professional opinion on whether standardized test scores should be used to evaluate teacher performance.\nSupport your ideas by indicating a minimum of two advantages and two disadvantages.",
+        "heading": "",
+        "heading_english": "",
+        "content": "",
+        "content_english": "",
+        "spanish": "Redacta una opinión profesional sobre si los puntajes de los exámenes estandarizados deben utilizarse para evaluar el desempeño de los docentes.\nSustenta tus ideas indicando un mínimo de dos ventajas y dos desventajas.",
+        "english": "Write a professional opinion on whether standardized test scores should be used to evaluate teacher performance.\nSupport your ideas by indicating a minimum of two advantages and two disadvantages."
+      }
+    }
+  ]
+}

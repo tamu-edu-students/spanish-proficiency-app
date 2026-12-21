@@ -1127,9 +1127,11 @@ Respond using the exact fields requested.
             ),
         )
 
-    def generate_task(self, kind: str, level: str = "B1", essay_type: str = "opinion", oral_type: str = None) -> dict:
+    def generate_task(self, kind: str, level: str = "B1", essay_type: str = "opinion", oral_type: str = None,
+                      topic: str = None) -> dict:
         """Generate a fresh, level-appropriate task prompt. Returns {spanish, english} plus the
-        structured instructions/heading/content fields (live generation only)."""
+        structured instructions/heading/content fields (live generation only). `topic` pins the
+        subject (the fixed assessment forms give every task its own)."""
         if not self.client:
             if kind == "essay":
                 return DEFAULT_ESSAY_TASK
@@ -1159,7 +1161,9 @@ Respond using the exact fields requested.
 Who answers: {TEACHER_ROLE_RULE}
 
 The prompt must be {shape}
-
+{f'''
+REQUIRED TOPIC (overrides any grade, subject or scenario suggested above): {topic}
+''' if topic else ''}
 Level {level} guidance: {LEVEL_GUIDANCE.get(level, LEVEL_GUIDANCE["B1"])}
 
 Setting: {SCHOOL_CONTEXT_RULE}

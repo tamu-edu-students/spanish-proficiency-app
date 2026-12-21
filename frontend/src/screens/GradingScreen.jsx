@@ -2,6 +2,7 @@ import { useState, useRef, useEffect, useCallback } from 'react'
 import axios from 'axios'
 import { strings } from '../i18n'
 import { fetchSpeech, playBuffer, stopSpeech, newAudioContext } from '../googleVoice'
+import { formatTime, sleep, beep, clipExtension } from '../timing'
 
 const API = '/api'
 
@@ -597,12 +598,6 @@ function TaskPrompt({ task, note, loading, onNew, t, custom, setCustom, appendNo
   )
 }
 
-function formatTime(totalSeconds) {
-  const m = Math.floor(totalSeconds / 60)
-  const s = totalSeconds % 60
-  return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`
-}
-
 // Max possible score for a result — the 'qa' oral task scores two questions
 // separately (result.questions) instead of one flat result.scores.
 function maxScoreOf(result) {
@@ -804,8 +799,6 @@ function parseConversation(task) {
   }
 }
 
-const sleep = ms => new Promise(resolve => setTimeout(resolve, ms))
-
 async function loadSpanishVoice() {
   const synth = window.speechSynthesis
   if (!synth.getVoices().length) {
@@ -833,19 +826,6 @@ function speakSpanish(text, voice, utteranceRef) {
     setTimeout(resolve, Math.max(8000, text.length * 150))   // safety net if onend never fires
   })
 }
-
-function beep(ctx) {
-  const osc = ctx.createOscillator()
-  const gain = ctx.createGain()
-  osc.frequency.value = 880
-  gain.gain.value = 0.2
-  osc.connect(gain).connect(ctx.destination)
-  osc.start()
-  osc.stop(ctx.currentTime + 0.3)
-  return sleep(400)
-}
-
-const clipExtension = mimeType => (mimeType.includes('mp4') ? 'mp4' : mimeType.includes('ogg') ? 'ogg' : 'webm')
 
 function ConversationRunner({ task, turns, turnsEnglish, showEnglish, sessionId, onGraded, lang, t }) {
   const [phase, setPhase]   = useState('idle')   // idle | speaking | recording | grading | done
@@ -1241,3 +1221,6 @@ function GradingScreen({ kind, sessionId, level, lang, essayType = 'opinion', or
 }
 
 export default GradingScreen
+
+// Shared with the Pre / Practice / Post assessments (AssessmentScreen).
+export { Results, AccentBar, TaskBody, MarkdownLite }

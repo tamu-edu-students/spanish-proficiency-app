@@ -1,3 +1,4 @@
+import json
 import re
 from concurrent.futures import ThreadPoolExecutor
 
@@ -342,8 +343,10 @@ No text before or after the JSON array."""
     return response.text
 
 
-def generate_reading_quiz(level="B1", count=5):
-    """Generate an academic Spanish reading-comprehension passage with assessment-style questions."""
+def generate_reading_quiz(level="B1", count=5, topic=None):
+    """Generate an academic Spanish reading-comprehension passage with assessment-style questions.
+    `topic` pins the subject (the fixed assessment forms give each passage its own); without
+    it the model picks, and tends to circle back to the same few topics."""
 
     client = genai.Client(api_key=settings.GEMINI_API_KEY)
 
@@ -391,7 +394,9 @@ teacher preparing for a Texas certification exam would plausibly read.
 
 Do NOT write a fictional story unless the topic naturally requires a
 narrative/biographical format.
-
+{f'''
+REQUIRED TOPIC: the passage must be about {topic}. Choose the genre that suits it.
+''' if topic else ''}
 The passage should:
 - develop a clear central idea
 - contain multiple connected paragraphs
@@ -633,6 +638,18 @@ Use exactly this structure:
     )
 
     return response.text
+
+
+def parse_reading_quiz(raw):
+    """The reading quiz JSON out of Gemini's reply (it sometimes wraps it in ``` fences).
+    Raises ValueError unless there is a passage and a question list."""
+    clean = raw.strip()
+    if clean.startswith('```'):
+        clean = '\n'.join(clean.split('\n')[1:-1])
+    payload = json.loads(clean.replace('```', '').strip())
+    if not isinstance(payload, dict) or not payload.get('passage') or not isinstance(payload.get('questions'), list):
+        raise ValueError('Expected a passage and question list')
+    return payload
 
 
 def check_quiz_answer(question, user_answer, correct_answer, level="B1"):

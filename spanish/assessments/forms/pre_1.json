@@ -1,0 +1,569 @@
+{
+  "id": "pre_1",
+  "kind": "pre",
+  "level": "B2",
+  "listening": [
+    {
+      "level": "B2",
+      "selection_type": "dialogue",
+      "title": "Progreso de lectura bilingüe",
+      "speakers": [
+        {
+          "name": "Maestra Elena Garza",
+          "role": "Maestra de educación bilingüe"
+        },
+        {
+          "name": "Sr. Roberto Morales",
+          "role": "Padre de familia"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Maestra Elena Garza",
+          "text": "Buenos días, don Roberto, pase adelante. Quería que conversáramos sobre los avances recientes de Sofía en nuestro programa de doble inmersión aquí en la escuela primaria."
+        },
+        {
+          "speaker": "Sr. Roberto Morales",
+          "text": "Buenos días, maestra Garza. La verdad es que vengo un poco preocupado porque noto que en casa le cuesta más leer los libros en español que los que trae en inglés."
+        },
+        {
+          "speaker": "Maestra Elena Garza",
+          "text": "Comprendo perfectamente su inquietud, pero le aseguro que es una etapa completamente normal dentro del desarrollo bilingüe. Su nivel de comprensión en inglés es sólido, lo cual facilita la transferencia de destrezas, aunque el vocabulario académico en español requiere mayor práctica constante."
+        },
+        {
+          "speaker": "Sr. Roberto Morales",
+          "text": "Es que me temo que pierda el interés por la lectura en su lengua materna si los textos siguen pareciéndole tan densos y complejos en comparación con los del otro idioma."
+        },
+        {
+          "speaker": "Maestra Elena Garza",
+          "text": "No se preocupe por eso, señor Morales. Para que ella no se desanime, he estado seleccionando lecturas con un andamiaje más accesible y tramas contextualizadas en su entorno cotidiano."
+        },
+        {
+          "speaker": "Sr. Roberto Morales",
+          "text": "Ojalá eso funcione, porque en las evaluaciones pasadas vi que su fluidez disminuía notablemente cuando se enfrentaba a estructuras sintácticas poco frecuentes en casa."
+        },
+        {
+          "speaker": "Maestra Elena Garza",
+          "text": "Justamente por eso hemos implementado estrategias metacognitivas en el salón para que ella misma desglose las oraciones subordinadas antes de llegar a frustrarse."
+        },
+        {
+          "speaker": "Sr. Roberto Morales",
+          "text": "Le agradezco mucho su dedicación y paciencia con ella. ¿Habría alguna actividad específica que me recomiende realizar por las tardes para reforzar esta parte?"
+        },
+        {
+          "speaker": "Maestra Elena Garza",
+          "text": "Le sugiero que lean juntos durante quince minutos diarios, alternando un párrafo cada uno, y que discutan los modismos o giros idiomáticos que aparezcan en la lectura."
+        },
+        {
+          "speaker": "Sr. Roberto Morales",
+          "text": "Me parece una excelente idea muy práctica. Pondremos esa rutina en marcha esta misma noche en casa sin falta."
+        }
+      ],
+      "questions": [
+        {
+          "question": "¿Cuánto tiempo diario recomienda la maestra que lean juntos en casa?",
+          "options": [
+            "Media hora cada tarde",
+            "Quince minutos diarios",
+            "Diez minutos diarios",
+            "Una hora durante los fines de semana"
+          ],
+          "answer": "Quince minutos diarios",
+          "explanation": "La maestra indica claramente que sugiere leer juntos durante quince minutos diarios.",
+          "explanation_english": "The teacher clearly indicates that she suggests reading together for fifteen minutes daily."
+        },
+        {
+          "question": "¿Cuál es el propósito principal de esta conversación entre el padre y la maestra?",
+          "options": [
+            "Revisar las calificaciones finales de matemáticas del semestre anterior",
+            "Planificar una excursión escolar para los estudiantes del programa de doble inmersión",
+            "Discutir los avances y estrategias de lectura de la estudiante en el programa bilingüe",
+            "Organizar una junta directiva para los padres de familia de la escuela primaria"
+          ],
+          "answer": "Discutir los avances y estrategias de lectura de la estudiante en el programa bilingüe",
+          "explanation": "La conversación gira en torno al progreso lector de Sofía y las estrategias pedagógicas para apoyarla en español.",
+          "explanation_english": "The conversation revolves around Sofia's reading progress and pedagogical strategies to support her in Spanish."
+        },
+        {
+          "question": "¿Qué se puede inferir razonablemente sobre la lectura de Sofía a partir de la conversación?",
+          "options": [
+            "Tiene un nivel de lectura muy avanzado que supera las expectativas del grado escolar",
+            "Presenta un desempeño idéntico y sin dificultades en ambos idiomas del programa",
+            "Ha dejado por completo de leer en inglés para concentrarse exclusivamente en su lengua materna",
+            "Muestra mayor facilidad con los textos en inglés que con los textos académicos en español"
+          ],
+          "answer": "Muestra mayor facilidad con los textos en inglés que con los textos académicos en español",
+          "explanation": "El padre menciona que a Sofía le cuesta más leer en español que en inglés, lo cual es confirmado y explicado por la maestra.",
+          "explanation_english": "The father mentions that it is harder for Sofia to read in Spanish than in English, which is confirmed and explained by the teacher."
+        },
+        {
+          "question": "¿Cuál es la actitud del padre al inicio de la conversación?",
+          "options": [
+            "Optimista y convencido de que su hija no necesita apoyo adicional",
+            "Preocupado por la diferencia en la dificultad de lectura entre ambos idiomas",
+            "Enojado con la escuela por el nivel de exigencia del programa bilingüe",
+            "Indiferente ante el rendimiento académico general de su hija"
+          ],
+          "answer": "Preocupado por la diferencia en la dificultad de lectura entre ambos idiomas",
+          "explanation": "El padre expresa directamente que viene un poco preocupado porque nota que a su hija le cuesta más leer en español.",
+          "explanation_english": "The father directly expresses that he comes a bit worried because he notices that his daughter struggles more reading in Spanish."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "a parent and the teacher discussing the child's reading progress in Spanish and English",
+      "audio": "pre_1_L1.mp3"
+    },
+    {
+      "level": "B2",
+      "selection_type": "narrative",
+      "title": "Un Puente de Palabras",
+      "speakers": [
+        {
+          "name": "Elena Morales",
+          "role": "Maestra de educación bilingüe"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Elena Morales",
+          "text": "Cuando llegué a esta escuela elemental en San Antonio procedente de Michoacán, yo tenía apenas siete años y no dominaba ni una sola palabra en inglés. Recuerdo perfectamente el miedo que sentía cada vez que la maestra de primer grado se dirigía a mí; me refugiaba en el silencio, deseando volverme invisible para evitar la frustración de no poder expresarme. Mi madre, quien trabajaba largas jornadas en una lavandería industrial para sostenernos, insistía en que la educación era nuestra única tabla de salvación, pero en casa el español seguía siendo nuestro único refugio emocional. El punto de inflexión ocurrió en noviembre de aquel año, cuando el maestro de la clase de apoyo de inglés, el señor Henderson, implementó una estrategia pedagógica innovadora que transformó mi perspectiva por completo. En lugar de forzarme a repetir vocabulario abstracto de manera mecánica, comenzó a utilizar cuentos ilustrados sobre migraciones de mariposas, pidiendo que yo dibujara y narrara oralmente mi propia interpretación en español mientras él anotaba pacientemente los equivalentes fonéticos en inglés. Me percaté de que mi lengua materna no constituía una barrera infranqueable, sino más bien el cimiento indispensable sobre el cual construiría el nuevo idioma. Aquella intervención oportuna no solo aceleró mi proceso de adquisición del inglés durante los siguientes cursos escolares, sino que sembró en mí la vocación profunda que hoy ejerzo con orgullo en este mismo distrito escolar. Al ver entrar a mis propios alumnos aterrorizados el primer día de clases, busco replicar esa misma paciencia infinita, asegurándome de que ningún niño tenga que renunciar a su identidad cultural para lograr integrarse plenamente al mundo académico."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Según el relato, ¿qué hacía la ponente en el salón de clases cuando la maestra le hablaba al principio?",
+          "options": [
+            "Dibujaba mariposas para explicar lo que sentía.",
+            "Respondía de manera incorrecta por la frustración.",
+            "Pedía ayuda inmediatamente a su madre.",
+            "Se quedaba callada intentando no llamar la atención."
+          ],
+          "answer": "Se quedaba callada intentando no llamar la atención.",
+          "explanation": "La ponente señala directamente que se refugiaba en el silencio y deseaba volverse invisible cada vez que la maestra le hablaba.",
+          "explanation_english": "The speaker directly states that she took refuge in silence and wished to become invisible every time the teacher spoke to her."
+        },
+        {
+          "question": "¿Cuál es el tema principal de esta narración?",
+          "options": [
+            "La historia de las escuelas primarias en la ciudad de San Antonio.",
+            "Las dificultades económicas que enfrentan los inmigrantes en Texas.",
+            "Los retos de trabajar en una lavandería industrial en Michoacán.",
+            "El impacto decisivo de una metodología inclusiva en el proceso de bilingüismo."
+          ],
+          "answer": "El impacto decisivo de una metodología inclusiva en el proceso de bilingüismo.",
+          "explanation": "La narración se centra en cómo una estrategia pedagógica adecuada transformó su aprendizaje y su actitud hacia el nuevo idioma.",
+          "explanation_english": "The narrative focuses on how an appropriate pedagogical strategy transformed her learning and her attitude toward the new language."
+        },
+        {
+          "question": "¿Qué se puede inferir razonablemente sobre la actitud actual de Elena hacia sus propios alumnos?",
+          "options": [
+            "Comprende profundamente su temor y busca apoyarlos con empatía y paciencia.",
+            "Espera que ellos aprendan solos sin la necesidad de intervención docente.",
+            "Les prohíbe utilizar el español para acelerar su asimilación cultural.",
+            "Exige que hablen exclusivamente en inglés desde el primer día de clases."
+          ],
+          "answer": "Comprende profundamente su temor y busca apoyarlos con empatía y paciencia.",
+          "explanation": "Dado que ella misma experimentó ese terror al llegar, busca replicar la paciencia infinita del señor Henderson para que sus alumnos no renuncien a su identidad.",
+          "explanation_english": "Since she herself experienced that terror upon arrival, she seeks to replicate Mr. Henderson's infinite patience so that her students do not relinquish their identity."
+        },
+        {
+          "question": "¿Qué función cumple la mención de los cuentos ilustrados sobre mariposas dentro del desarrollo del texto?",
+          "options": [
+            "Señala el motivo por el cual decidió estudiar ciencias naturales en la universidad.",
+            "Explica la razón por la cual su madre trabajaba en la lavandería industrial.",
+            "Ilustra el punto de inflexión donde su lengua materna se convirtió en base para aprender.",
+            "Demuestra por qué el sistema educativo rechazaba el uso del español en las aulas."
+          ],
+          "answer": "Ilustra el punto de inflexión donde su lengua materna se convirtió en base para aprender.",
+          "explanation": "El uso de los cuentos marcó el momento en que comprendió que su idioma no era una barrera, sino el cimiento para adquirir el nuevo idioma.",
+          "explanation_english": "The use of the stories marked the moment she understood that her language was not a barrier, but rather the foundation for acquiring the new language."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "a teacher recounting how she learned English as a child after immigrating",
+      "audio": "pre_1_L2.mp3"
+    },
+    {
+      "level": "B2",
+      "selection_type": "informational",
+      "title": "Anuncio matutino sobre el reto de lectura bilingüe",
+      "speakers": [
+        {
+          "name": "Mariana Gómez",
+          "role": "Directora de la escuela elemental"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Mariana Gómez",
+          "text": "Muy buenos días, estimados docentes, personal y queridos estudiantes de nuestra comunidad escolar bilingüe. Les habla la directora Mariana Gómez para hacerles un anuncio muy importante sobre nuestra iniciativa de alfabetización de este semestre. Como ustedes saben, el desarrollo de la lectoescritura en ambos idiomas es fundamental para el éxito académico de nuestros alumnos, razón por la cual estamos lanzando el reto de lectura titulado Leyendo sin fronteras. Este programa busca fomentar el hábito de la lectura tanto en español como en inglés, reconociendo que los niños que leen regularmente desarrollan un vocabulario más rico y una mejor comprensión analítica. Para participar, cada estudiante recibirá una bitácora en la cual registrará los minutos leídos en casa cada día, independientemente del idioma que elijan. Es imperativo que los maestros de ambos programas apoyen esta iniciativa dedicando los primeros diez minutos de la jornada matutina a la reflexión sobre los libros leídos, lo cual permitirá que los alumnos compartan sus impresiones de manera crítica. El curso pasado notamos que la falta de motivación en el hogar obstaculizaba el progreso lector, por lo que este año hemos incluido talleres vespertinos para que las familias comprendan cómo acompañar a sus hijos en este proceso. Aquellos grupos que logren superar la meta colectiva de cinco mil minutos al final del mes recibirán una selección especial de libros bilingües para enriquecer sus bibliotecas de aula. Exhorto a todo el cuerpo docente a integrar estas estrategias con entusiasmo, pues solo mediante un esfuerzo colaborativo lograremos que nuestros estudiantes alcancen una verdadera competencia bilingüe y un amor duradero por la lectura. Les deseo a todos una excelente jornada laboral."
+        }
+      ],
+      "questions": [
+        {
+          "question": "¿Cuál es la meta colectiva de minutos leídos que los grupos deben superar al final del mes?",
+          "options": [
+            "Cinco mil minutos",
+            "Tres mil minutos",
+            "Diez mil minutos",
+            "Dos mil quinientos minutos"
+          ],
+          "answer": "Cinco mil minutos",
+          "explanation": "La directora señala explícitamente que los grupos que logren superar la meta colectiva de cinco mil minutos recibirán una selección especial de libros.",
+          "explanation_english": "The principal explicitly states that groups that manage to surpass the collective goal of five thousand minutes will receive a special selection of books."
+        },
+        {
+          "question": "¿Cuál es el propósito principal del anuncio de la directora Mariana Gómez?",
+          "options": [
+            "Presentar los detalles del nuevo reto de lectura bilingüe para motivar a la comunidad escolar",
+            "Criticar el bajo rendimiento de los estudiantes en las pruebas estandarizadas de lectura",
+            "Anunciar la cancelación de las actividades extracurriculares debido a la falta de presupuesto",
+            "Convocar a una reunión urgente obligatoria para todo el personal docente de la escuela"
+          ],
+          "answer": "Presentar los detalles del nuevo reto de lectura bilingüe para motivar a la comunidad escolar",
+          "explanation": "El mensaje se centra en introducir la iniciativa Leyendo sin fronteras, explicando sus reglas, su propósito y la importancia de la participación conjunta.",
+          "explanation_english": "The message focuses on introducing the Read Without Borders initiative, explaining its rules, its purpose, and the importance of joint participation."
+        },
+        {
+          "question": "¿Qué se puede inferir sobre la estrategia implementada este año en comparación con el curso pasado?",
+          "options": [
+            "Se busca involucrar más activamente a las familias para superar el problema de la falta de motivación en el hogar",
+            "Se han eliminado por completo las bitácoras diarias porque los estudiantes no las utilizaban correctamente",
+            "Se reemplazaron los libros en español por materiales exclusivos en inglés para acelerar el dominio del idioma",
+            "Se suspendieron las actividades matutinas de reflexión debido a que interrumpían el tiempo de instrucción"
+          ],
+          "answer": "Se busca involucrar más activamente a las familias para superar el problema de la falta de motivación en el hogar",
+          "explanation": "Se menciona que el año pasado la falta de motivación familiar obstaculizó el progreso, lo que motivó la creación de talleres vespertinos para ayudarlas.",
+          "explanation_english": "It is mentioned that last year the lack of family motivation hindered progress, which led to the creation of afternoon workshops to assist them."
+        },
+        {
+          "question": "¿Cómo desarrolla la directora su punto principal sobre la importancia del reto de lectura?",
+          "options": [
+            "Explicando las reglas del programa y conectándolas con los beneficios cognitivos y el esfuerzo conjunto del año anterior",
+            "Citando estadísticas oficiales del distrito escolar sobre el incremento en las calificaciones de matemáticas",
+            "Presentando testimonios directos de los padres de familia sobre el éxito de sus hijos en el bilingüismo",
+            "Comparando el programa actual con métodos tradicionales de enseñanza que ya han sido descartados"
+          ],
+          "answer": "Explicando las reglas del programa y conectándolas con los beneficios cognitivos y el esfuerzo conjunto del año anterior",
+          "explanation": "La directora detalla el funcionamiento de las bitácoras y los talleres, justificándolos mediante los beneficios de la lectura y las lecciones aprendidas el año previo.",
+          "explanation_english": "The principal details how the logs and workshops work, justifying them through the benefits of reading and lessons learned the previous year."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "the principal's morning announcement about a schoolwide reading challenge",
+      "audio": "pre_1_L3.mp3"
+    }
+  ],
+  "reading": [
+    {
+      "topic": "the water cycle and drought in Texas, as a science article for teachers",
+      "passage": "El ciclo del agua, un proceso continuo y esencial para la vida en la Tierra, se manifiesta en Texas con particular intensidad, influenciado por su geografía diversa y su clima a menudo propenso a extremos. Este ciclo, impulsado por la energía solar, involucra la evaporación de cuerpos de agua, la transpiración de las plantas, la condensación en nubes y la precipitación en forma de lluvia o nieve. En Texas, la vastedad de sus llanuras, la presencia de importantes ríos como el Brazos y el Colorado, y su extensa costa en el Golfo de México, juegan roles cruciales en la dinámica de este ciclo.\n\nSin embargo, el estado también es susceptible a períodos de sequía prolongada, un fenómeno que interrumpe la regularidad del ciclo hídrico y tiene repercusiones significativas. Las sequías en Texas no son meras ausencias de lluvia; son complejas interacciones atmosféricas y oceánicas que reducen la humedad disponible, incrementan la evaporación y alteran la disponibilidad de agua para el consumo humano, la agricultura y los ecosistemas. La severidad de estas sequías puede variar, pero sus efectos acumulativos son profundos, afectando la economía agrícola, los niveles de los embalses y la salud de los bosques y praderas.\n\nLa comprensión de estos eventos extremos es fundamental para una gestión hídrica efectiva. Investigaciones recientes sugieren que el calentamiento global podría exacerbar la frecuencia e intensidad de las sequías en la región, al aumentar las temperaturas y modificar los patrones de precipitación. Esto implica que los gestores de recursos hídricos, los agricultores y la ciudadanía en general deben considerar estrategias de adaptación y mitigación más robustas. La implementación de tecnologías de riego eficientes, la conservación del agua a nivel doméstico y la restauración de hábitats naturales que mejoren la retención de agua son solo algunas de las medidas consideradas.\n\nEl ciclo del agua, en su estado ideal, provee un flujo constante de recursos hídricos. No obstante, la realidad texana a menudo presenta un desafío, donde la imprevisibilidad de las precipitaciones y la creciente demanda de agua obligan a una reevaluación continua de cómo interactuamos con este recurso vital. La resiliencia del estado frente a la sequía dependerá, en gran medida, de su capacidad para integrar el conocimiento científico sobre el ciclo hídrico con políticas de gestión proactivas y una conciencia pública sobre la importancia de la conservación.",
+      "questions": [
+        {
+          "question": "¿Cuál es la idea principal del texto?",
+          "type": "main idea",
+          "options": [
+            "Los efectos devastadores de la sequía en la agricultura texana.",
+            "La dinámica del ciclo del agua en Texas y los desafíos que presentan las sequías, así como la necesidad de adaptación.",
+            "La influencia del calentamiento global en los patrones de precipitación a nivel mundial.",
+            "La importancia de los ríos Brazos y Colorado en el ciclo del agua de Texas."
+          ],
+          "answer": "La dinámica del ciclo del agua en Texas y los desafíos que presentan las sequías, así como la necesidad de adaptación.",
+          "explanation": "El texto aborda la naturaleza del ciclo del agua en Texas, destaca su vulnerabilidad a las sequías, discute las posibles causas y consecuencias de estas sequías, y enfatiza la necesidad de estrategias de adaptación y gestión proactivas. Las otras opciones son detalles o aspectos secundarios del tema principal."
+        },
+        {
+          "question": "Según el texto, ¿qué papel juegan la geografía y el clima de Texas en el ciclo del agua?",
+          "type": "inference",
+          "options": [
+            "El clima de Texas, caracterizado por su humedad constante, asegura que la evaporación sea un proceso mínimo.",
+            "La geografía de Texas, incluyendo sus llanuras y costa, interactúa con el clima para hacer el estado particularmente susceptible a sequías.",
+            "Su geografía diversa y clima extremo son factores que facilitan un ciclo del agua estable y predecible.",
+            "La geografía de Texas es irrelevante para el ciclo del agua, siendo este un fenómeno puramente atmosférico."
+          ],
+          "answer": "La geografía de Texas, incluyendo sus llanuras y costa, interactúa con el clima para hacer el estado particularmente susceptible a sequías.",
+          "explanation": "El primer párrafo menciona que el ciclo del agua se manifiesta con \"particular intensidad, influenciado por su geografía diversa y su clima a menudo propenso a extremos\". El segundo párrafo luego detalla cómo las sequías interrumpen este ciclo. Por lo tanto, se puede inferir que la geografía y el clima de Texas contribuyen a su susceptibilidad a las sequías."
+        },
+        {
+          "question": "El autor menciona la \"transpiración de las plantas\" en el primer párrafo principalmente para:",
+          "type": "interpretation",
+          "options": [
+            "Destacar la importancia de la agricultura para el ciclo hídrico de Texas.",
+            "Explicar cómo las plantas contribuyen a la formación de nubes.",
+            "Demostrar que el ciclo del agua es un proceso exclusivamente natural.",
+            "Ilustrar la complejidad del ciclo del agua más allá de la simple evaporación."
+          ],
+          "answer": "Ilustrar la complejidad del ciclo del agua más allá de la simple evaporación.",
+          "explanation": "Al mencionar la transpiración junto con la evaporación, el autor está ampliando la descripción del ciclo del agua para incluir un proceso biológico que también libera agua a la atmósfera, mostrando así que no se trata solo de la evaporación de cuerpos de agua. No se enfoca en la agricultura ni en la formación de nubes específicamente, ni en si es natural o no, sino en la amplitud del ciclo."
+        },
+        {
+          "question": "¿Qué se puede deducir acerca de las futuras sequías en Texas, según el texto?",
+          "type": "cause and effect",
+          "options": [
+            "Es probable que las sequías se vuelvan más intensas y frecuentes debido al calentamiento global.",
+            "La gestión actual de recursos hídricos es suficiente para mitigar cualquier aumento en la severidad de las sequías.",
+            "La variabilidad natural del clima de Texas mantendrá las sequías en niveles manejables.",
+            "Se espera que las sequías sean menos frecuentes debido a las nuevas tecnologías de riego."
+          ],
+          "answer": "Es probable que las sequías se vuelvan más intensas y frecuentes debido al calentamiento global.",
+          "explanation": "El tercer párrafo afirma explícitamente que \"investigaciones recientes sugieren que el calentamiento global podría exacerbar la frecuencia e intensidad de las sequías en la región\". Esto permite deducir que se espera que las sequías futuras sean más severas y ocurran con mayor frecuencia."
+        },
+        {
+          "question": "¿Cuál es el propósito del texto?",
+          "type": "author's purpose",
+          "options": [
+            "Criticar las políticas de gestión hídrica actuales del estado de Texas por ser ineficaces.",
+            "Explicar el ciclo del agua en general y detallar los desafíos específicos que las sequías presentan en Texas, promoviendo la conciencia y la acción.",
+            "Convencer a los lectores de la necesidad de mudarse fuera de Texas debido a la escasez de agua.",
+            "Proporcionar una guía detallada sobre cómo los agricultores pueden mejorar sus técnicas de riego."
+          ],
+          "answer": "Explicar el ciclo del agua en general y detallar los desafíos específicos que las sequías presentan en Texas, promoviendo la conciencia y la acción.",
+          "explanation": "El texto describe el ciclo del agua, lo relaciona con la situación en Texas, expone los problemas de las sequías y sus posibles causas (calentamiento global), y concluye sugiriendo la necesidad de adaptación y conciencia. Por lo tanto, su propósito es informativo y de concientización, invitando a la reflexión sobre la gestión del agua."
+        }
+      ]
+    },
+    {
+      "topic": "a school district notice to families about a new dual-language program",
+      "passage": "El Distrito Escolar Unificado de Northwood se complace en anunciar la expansión de su programa de educación bilingüe con la introducción de un nuevo programa de inmersión dual en español e inglés. Esta iniciativa, que comenzará en el año escolar 2024-2025, está diseñada para brindar a los estudiantes la oportunidad de alcanzar el bilingüismo y la bialfabetización, así como una profunda apreciación de dos culturas.\n\nEl modelo de inmersión dual es un enfoque educativo en el que los estudiantes reciben instrucción académica en ambos idiomas, español e inglés. Los estudios han demostrado consistentemente que los estudiantes en programas de inmersión dual no solo desarrollan habilidades lingüísticas sólidas en ambos idiomas, sino que también obtienen beneficios cognitivos, como una mayor capacidad para resolver problemas y habilidades de pensamiento crítico mejoradas. Además, estos estudiantes tienden a mostrar una mayor conciencia cultural y una perspectiva más global.\n\nEl programa piloto se implementará inicialmente en el jardín de infantes y primer grado en tres escuelas primarias seleccionadas: Maplewood, Oakridge y Pinecrest. La selección de estas escuelas se basó en factores como la diversidad estudiantil y el interés de la comunidad. A medida que el programa madure, se planea expandirlo gradualmente a otros grados y escuelas dentro del distrito.\n\nLa participación en el programa de inmersión dual es voluntaria. Las familias interesadas en inscribir a sus hijos deben completar una solicitud de inscripción específica para el programa, disponible en el sitio web del distrito y en las oficinas de las escuelas participantes. La fecha límite para la presentación de solicitudes es el 15 de marzo de 2024. Dado que el espacio puede ser limitado, se recomienda a las familias que presenten su solicitud lo antes posible. Se realizarán sesiones informativas para padres en cada una de las escuelas piloto durante el mes de febrero para responder preguntas y proporcionar más detalles sobre la estructura y los beneficios del programa.",
+      "questions": [
+        {
+          "question": "¿Cuál es el propósito principal de la notificación del Distrito Escolar Unificado de Northwood?",
+          "type": "purpose",
+          "options": [
+            "Solicitar la opinión de los padres sobre la efectividad de la educación bilingüe en el distrito.",
+            "Anunciar la creación de un nuevo programa de inmersión dual y detallar el proceso de inscripción.",
+            "Presentar una lista de las escuelas que ofrecerán clases de español como lengua extranjera.",
+            "Informar a las familias sobre los resultados académicos de los programas bilingües existentes."
+          ],
+          "answer": "Anunciar la creación de un nuevo programa de inmersión dual y detallar el proceso de inscripción.",
+          "explanation": "El texto comienza anunciando la expansión del programa bilingüe y la introducción del nuevo programa de inmersión dual, y luego dedica párrafos a explicar qué es, dónde se implementará y cómo las familias pueden inscribirse. Esto indica que el propósito principal es informar sobre el nuevo programa y guiar a los interesados."
+        },
+        {
+          "question": "Según el texto, ¿qué se puede inferir sobre la implementación del programa de inmersión dual?",
+          "type": "inference",
+          "options": [
+            "El programa se ofrecerá en todas las escuelas del distrito a partir del próximo año escolar.",
+            "La expansión futura del programa dependerá de su éxito inicial y la demanda.",
+            "La participación de los estudiantes en el programa se basará en un examen de admisión riguroso.",
+            "Las escuelas seleccionadas para la fase piloto tienen una población estudiantil predominantemente hispanohablante."
+          ],
+          "answer": "La expansión futura del programa dependerá de su éxito inicial y la demanda.",
+          "explanation": "El tercer párrafo menciona que el programa piloto se implementará inicialmente en un número limitado de escuelas y grados, y que 'se planea expandirlo gradualmente a otros grados y escuelas dentro del distrito'. Esto implica que la expansión no es automática y dependerá de cómo funcione inicialmente y del interés que genere."
+        },
+        {
+          "question": "¿Qué sugiere el autor al mencionar que los estudiantes en programas de inmersión dual obtienen 'beneficios cognitivos'?",
+          "type": "interpretation",
+          "options": [
+            "Que los estudiantes bilingües desarrollan una mayor facilidad para aprender idiomas adicionales.",
+            "Que estos beneficios se manifiestan principalmente en la mejora de la memoria a corto plazo.",
+            "Que el programa tiene como objetivo principal mejorar las habilidades matemáticas de los estudiantes.",
+            "Que la adquisición de dos idiomas puede tener efectos positivos en el funcionamiento general del cerebro."
+          ],
+          "answer": "Que la adquisición de dos idiomas puede tener efectos positivos en el funcionamiento general del cerebro.",
+          "explanation": "El texto menciona 'beneficios cognitivos, como una mayor capacidad para resolver problemas y habilidades de pensamiento crítico mejoradas'. Esto sugiere que el aprendizaje de dos idiomas estimula el cerebro de maneras que mejoran funciones mentales generales, y no se limita a un área específica como las matemáticas o la memoria, aunque aprender otros idiomas pueda ser una consecuencia."
+        },
+        {
+          "question": "Las familias interesadas en el programa de inmersión dual deben realizar una acción específica antes del 15 de marzo de 2024. ¿Cuál es esta acción y por qué es importante?",
+          "type": "connecting information",
+          "options": [
+            "Enviar un ensayo personal que explique el interés de la familia en la educación bilingüe antes de la fecha límite.",
+            "Completar una solicitud de inscripción para asegurar una plaza, ya que el espacio podría ser limitado.",
+            "Contactar a la escuela seleccionada para confirmar la disponibilidad antes de la fecha límite.",
+            "Asistir a una sesión informativa para poder presentar la solicitud de inscripción."
+          ],
+          "answer": "Completar una solicitud de inscripción para asegurar una plaza, ya que el espacio podría ser limitado.",
+          "explanation": "El cuarto párrafo indica que las familias deben 'completar una solicitud de inscripción específica para el programa' y que la fecha límite es el 15 de marzo. Además, advierte que 'Dado que el espacio puede ser limitado, se recomienda a las familias que presenten su solicitud lo antes posible'. Esto conecta la acción de solicitar con la urgencia debido a la posible limitación de plazas."
+        },
+        {
+          "question": "En el contexto del segundo párrafo, ¿qué significa la frase 'bialfabetización'?",
+          "type": "vocabulary in context",
+          "options": [
+            "La competencia en la escritura académica en español e inglés.",
+            "El dominio de la lectura y la escritura en ambos idiomas.",
+            "La capacidad de comunicarse oralmente en dos idiomas diferentes.",
+            "La habilidad de leer y escribir en un solo idioma a un nivel avanzado."
+          ],
+          "answer": "El dominio de la lectura y la escritura en ambos idiomas.",
+          "explanation": "El segundo párrafo describe el programa de inmersión dual y menciona que busca 'alcanzar el bilingüismo y la bialfabetización'. Dado que 'bilingüismo' se refiere a la habilidad de hablar dos idiomas, 'bialfabetización' se refiere lógicamente a la habilidad de leer y escribir en esos dos idiomas, completando el dominio de las cuatro habilidades lingüísticas principales (hablar, escuchar, leer, escribir) en ambos idiomas."
+        }
+      ]
+    },
+    {
+      "topic": "the life and work of the poet Gabriela Mistral, the first Latin American Nobel laureate in literature",
+      "passage": "Gabriela Mistral, cuyo nombre real era Lucila Godoy Alcayaga, nació en Vicuña, Chile, en 1889. Su obra poética, profundamente arraigada en la tierra chilena y en las experiencias humanas universales, la consagró como la primera latinoamericana en recibir el Premio Nobel de Literatura en 1945. Mistral no fue solo una poeta; también dedicó gran parte de su vida a la educación, desempeñándose como maestra y luego como inspectora de educación primaria y secundaria en Chile. Su visión pedagógica, humanista y progresista, se reflejó en sus escritos sobre educación, donde abogaba por una enseñanza que cultivara la sensibilidad y el pensamiento crítico.\n\nLa infancia de Mistral estuvo marcada por la ausencia de su padre y por la influencia de su abuela materna, quien le inculcó el amor por la lectura y la tradición oral. Estas experiencias tempranas, junto con su conexión con la naturaleza del valle de Elqui, moldearon los temas recurrentes en su poesía: el amor maternal, la infancia perdida, el dolor, la muerte, la naturaleza y la identidad latinoamericana. Su estilo se caracteriza por una intensidad emocional cruda, un lenguaje sensorial y, a menudo, una musicalidad que evoca las canciones populares y las oraciones religiosas.\n\nTras obtener el Nobel, Mistral continuó su labor diplomática y cultural, representando a Chile en diversas organizaciones internacionales y universidades. Sin embargo, su salud comenzó a deteriorarse, y pasó sus últimos años en Long Island, Nueva York, donde falleció en 1957. A pesar de su muerte, su legado literario y pedagógico sigue vigente. Sus poemas se estudian en escuelas de todo el mundo, y su pensamiento sobre la educación, enfocado en el desarrollo integral del ser humano, continúa inspirando a educadores y pensadores. La figura de Gabriela Mistral trasciende la mera etiqueta de poeta; es un símbolo de la fuerza y la sensibilidad del espíritu latinoamericano, una voz que resonó y sigue resonando en la conciencia colectiva.",
+      "questions": [
+        {
+          "question": "¿Cuál es la idea principal del texto?",
+          "type": "main idea",
+          "options": [
+            "La importancia de la naturaleza en la poesía de Gabriela Mistral.",
+            "La biografía de Gabriela Mistral y su contribución a la literatura y la educación.",
+            "La infancia de Gabriela Mistral y su influencia en su obra poética.",
+            "La labor diplomática de Gabriela Mistral después de ganar el Premio Nobel."
+          ],
+          "answer": "La biografía de Gabriela Mistral y su contribución a la literatura y la educación.",
+          "explanation": "El texto abarca aspectos biográficos de Gabriela Mistral, su reconocimiento literario (Premio Nobel), su trayectoria educativa y la influencia de sus experiencias vitales y su entorno en su obra. Esta opción engloba de manera más completa todos estos elementos."
+        },
+        {
+          "question": "¿Qué se puede inferir acerca de la visión pedagógica de Gabriela Mistral?",
+          "type": "inference",
+          "options": [
+            "Abogaba por un sistema educativo altamente competitivo y selectivo.",
+            "Priorizaba la memorización de datos históricos y geográficos.",
+            "Consideraba la educación como un medio para formar individuos completos y reflexivos.",
+            "Creía que la enseñanza debía centrarse exclusivamente en la literatura."
+          ],
+          "answer": "Consideraba la educación como un medio para formar individuos completos y reflexivos.",
+          "explanation": "El texto menciona que su visión pedagógica era 'humanista y progresista, donde abogaba por una enseñanza que cultivara la sensibilidad y el pensamiento crítico', lo cual implica un enfoque en el desarrollo integral del ser humano, más allá de la simple adquisición de conocimientos."
+        },
+        {
+          "question": "Según el texto, ¿cuál fue una influencia significativa en la obra poética de Mistral?",
+          "type": "literal comprehension",
+          "options": [
+            "La influencia de otros poetas latinoamericanos contemporáneos.",
+            "Su experiencia como diplomática en Europa.",
+            "La ausencia paterna y la crianza de su abuela, junto con el entorno natural.",
+            "Su estancia prolongada en Nueva York durante sus últimos años."
+          ],
+          "answer": "La ausencia paterna y la crianza de su abuela, junto con el entorno natural.",
+          "explanation": "El segundo párrafo establece claramente que 'La infancia de Mistral estuvo marcada por la ausencia de su padre y por la influencia de su abuela materna... Estas experiencias tempranas, junto con su conexión con la naturaleza del valle de Elqui, moldearon los temas recurrentes en su poesía'."
+        },
+        {
+          "question": "¿Qué función cumple la mención de su nombramiento como la primera latinoamericana en recibir el Premio Nobel de Literatura?",
+          "type": "text organization",
+          "options": [
+            "Destacar la importancia de su labor diplomática.",
+            "Introducir la relevancia de su obra poética y su reconocimiento internacional.",
+            "Explicar la razón de su exilio en Estados Unidos.",
+            "Argumentar en contra de la valoración de la literatura latinoamericana."
+          ],
+          "answer": "Introducir la relevancia de su obra poética y su reconocimiento internacional.",
+          "explanation": "La mención del Premio Nobel, al inicio del texto, sirve para establecer la magnitud de su logro literario y su impacto global, contextualizando así la importancia de su biografía y obra que se desarrollará posteriormente."
+        },
+        {
+          "question": "En el contexto del último párrafo, ¿qué se puede deducir sobre el legado de Gabriela Mistral?",
+          "type": "inference",
+          "options": [
+            "Su pensamiento educativo ha quedado obsoleto ante las nuevas metodologías.",
+            "Su influencia se limita únicamente al ámbito literario chileno.",
+            "Su legado trasciende su obra escrita y se manifiesta en su impacto duradero.",
+            "Su reconocimiento actual se debe principalmente a su labor diplomática."
+          ],
+          "answer": "Su legado trasciende su obra escrita y se manifiesta en su impacto duradero.",
+          "explanation": "El último párrafo enfatiza que su legado 'sigue vigente', sus poemas 'se estudian en escuelas de todo el mundo' y su pensamiento 'continúa inspirando'. Además, la describe como un 'símbolo de la fuerza y la sensibilidad del espíritu latinoamericano', lo que indica un impacto que va más allá de sus escritos y obras específicas."
+        }
+      ]
+    }
+  ],
+  "oral": [
+    {
+      "type": "conversation",
+      "topic": "a mother who wants to know why her son was moved to a different reading group",
+      "task": {
+        "instructions": "Participa en una conversación simulada de 4 turnos como maestro bilingüe.\nLas líneas de la otra persona se leerán en voz alta una a la vez y no aparecerán en la pantalla.\nDespués de cada pitido, tienes 20 segundos para responder en voz alta como en una conversación real.\nSaluda a la otra persona y dirígete a ella por su nombre en tu primera intervención.\nAsegúrate de cerrar la interacción apropiadamente en el turno final.",
+        "instructions_english": "Participate in a simulated 4-turn conversation as a bilingual teacher.\nThe other person's lines will be read aloud one at a time and will not appear on the screen.\nAfter each beep, you have 20 seconds to answer aloud as in a real conversation.\nGreet the other person and address them by name in your first intervention.\nMake sure to close the interaction appropriately in the final turn.",
+        "heading": "Conversación",
+        "heading_english": "Conversation",
+        "content": "Escenario: Te encuentras en la entrada de la escuela y hablas con la Sra. Carmen Rivas, madre del estudiante Mateo. Ella quiere saber por qué su hijo fue cambiado a un grupo de lectura diferente.\n\nTurno 1: Maestra, acabo de ver las notas y no entiendo por qué movieron a Mateo a otro grupo de lectura esta semana.\nTurno 2: Pero él siempre ha estado en el grupo avanzado y me preocupa que esto afecte su motivación y su autoestima.\nTurno 3: Entiendo lo que dice sobre las estrategias, pero ¿qué tipo de actividades adicionales harán para asegurar que él siga progresando al mismo nivel?\nTurno 4: Muchas gracias por aclararme las dudas, profesora. Que tenga un excelente día.",
+        "content_english": "Scenario: You are at the school entrance and you are talking with Ms. Carmen Rivas, mother of the student Mateo. She wants to know why her son was moved to a different reading group.\n\nTurn 1: Teacher, I just saw the grades and I don't understand why Mateo was moved to another reading group this week.\nTurn 2: But he has always been in the advanced group and I am worried that this will affect his motivation and self-esteem.\nTurn 3: I understand what you say about the strategies, but what kind of additional activities will you do to ensure that he continues to progress at the same level?\nTurn 4: Thank you very much for clearing up my doubts, teacher. Have a great day.",
+        "spanish": "Participa en una conversación simulada de 4 turnos como maestro bilingüe.\nLas líneas de la otra persona se leerán en voz alta una a la vez y no aparecerán en la pantalla.\nDespués de cada pitido, tienes 20 segundos para responder en voz alta como en una conversación real.\nSaluda a la otra persona y dirígete a ella por su nombre en tu primera intervención.\nAsegúrate de cerrar la interacción apropiadamente en el turno final.\n\nConversación\nEscenario: Te encuentras en la entrada de la escuela y hablas con la Sra. Carmen Rivas, madre del estudiante Mateo. Ella quiere saber por qué su hijo fue cambiado a un grupo de lectura diferente.\n\nTurno 1: Maestra, acabo de ver las notas y no entiendo por qué movieron a Mateo a otro grupo de lectura esta semana.\nTurno 2: Pero él siempre ha estado en el grupo avanzado y me preocupa que esto afecte su motivación y su autoestima.\nTurno 3: Entiendo lo que dice sobre las estrategias, pero ¿qué tipo de actividades adicionales harán para asegurar que él siga progresando al mismo nivel?\nTurno 4: Muchas gracias por aclararme las dudas, profesora. Que tenga un excelente día.",
+        "english": "Participate in a simulated 4-turn conversation as a bilingual teacher.\nThe other person's lines will be read aloud one at a time and will not appear on the screen.\nAfter each beep, you have 20 seconds to answer aloud as in a real conversation.\nGreet the other person and address them by name in your first intervention.\nMake sure to close the interaction appropriately in the final turn.\n\nConversation\nScenario: You are at the school entrance and you are talking with Ms. Carmen Rivas, mother of the student Mateo. She wants to know why her son was moved to a different reading group.\n\nTurn 1: Teacher, I just saw the grades and I don't understand why Mateo was moved to another reading group this week.\nTurn 2: But he has always been in the advanced group and I am worried that this will affect his motivation and self-esteem.\nTurn 3: I understand what you say about the strategies, but what kind of additional activities will you do to ensure that he continues to progress at the same level?\nTurn 4: Thank you very much for clearing up my doubts, teacher. Have a great day."
+      },
+      "turns": [
+        "Maestra, acabo de ver las notas y no entiendo por qué movieron a Mateo a otro grupo de lectura esta semana.",
+        "Pero él siempre ha estado en el grupo avanzado y me preocupa que esto afecte su motivación y su autoestima.",
+        "Entiendo lo que dice sobre las estrategias, pero ¿qué tipo de actividades adicionales harán para asegurar que él siga progresando al mismo nivel?",
+        "Muchas gracias por aclararme las dudas, profesora. Que tenga un excelente día."
+      ],
+      "turns_english": [
+        "Teacher, I just saw the grades and I don't understand why Mateo was moved to another reading group this week.",
+        "But he has always been in the advanced group and I am worried that this will affect his motivation and self-esteem.",
+        "I understand what you say about the strategies, but what kind of additional activities will you do to ensure that he continues to progress at the same level?",
+        "Thank you very much for clearing up my doubts, teacher. Have a great day."
+      ],
+      "shown": "Escenario: Te encuentras en la entrada de la escuela y hablas con la Sra. Carmen Rivas, madre del estudiante Mateo. Ella quiere saber por qué su hijo fue cambiado a un grupo de lectura diferente.",
+      "shown_english": "Scenario: You are at the school entrance and you are talking with Ms. Carmen Rivas, mother of the student Mateo. She wants to know why her son was moved to a different reading group."
+    },
+    {
+      "type": "qa",
+      "topic": "the student's proposal to start a school vegetable garden",
+      "task": {
+        "instructions": "Responde a ambas preguntas en una sola grabación.\nSaluda a la Sra. Elena Vega y dirígete a ella por su nombre.\nProporciona una respuesta detallada de 60 segundos para cada pregunta.",
+        "instructions_english": "Answer both questions in a single recording.\nGreet Ms. Elena Vega and address her by name.\nProvide a detailed 60-second answer for each question.",
+        "heading": "Preguntas",
+        "heading_english": "Questions",
+        "content": "Escenario: Propusiste iniciar un huerto escolar de vegetales en una reunión de planificación curricular con la subdirectora, la Sra. Elena Vega. Ella te hace dos preguntas sobre tu propuesta.\n\nPregunta 1: ¿Cómo integraría el huerto de vegetales en el plan de estudios actual de ciencias y matemáticas, y qué actividades prácticas realizarían los estudiantes?\n\nPregunta 2: Desde una perspectiva pedagógica, ¿de qué manera este proyecto fomenta el pensamiento crítico y la responsabilidad a largo plazo en el alumnado?",
+        "content_english": "Scenario: You proposed starting a school vegetable garden during a curriculum planning meeting with the assistant principal, Ms. Elena Vega. She asks you two questions about your proposal.\n\nQuestion 1: How would you integrate the vegetable garden into the current science and math curriculum, and what hands-on activities would the students perform?\n\nQuestion 2: From a pedagogical perspective, in what ways does this project foster critical thinking and long-term responsibility in the student body?",
+        "spanish": "Responde a ambas preguntas en una sola grabación.\nSaluda a la Sra. Elena Vega y dirígete a ella por su nombre.\nProporciona una respuesta detallada de 60 segundos para cada pregunta.\n\nPreguntas\nEscenario: Propusiste iniciar un huerto escolar de vegetales en una reunión de planificación curricular con la subdirectora, la Sra. Elena Vega. Ella te hace dos preguntas sobre tu propuesta.\n\nPregunta 1: ¿Cómo integraría el huerto de vegetales en el plan de estudios actual de ciencias y matemáticas, y qué actividades prácticas realizarían los estudiantes?\n\nPregunta 2: Desde una perspectiva pedagógica, ¿de qué manera este proyecto fomenta el pensamiento crítico y la responsabilidad a largo plazo en el alumnado?",
+        "english": "Answer both questions in a single recording.\nGreet Ms. Elena Vega and address her by name.\nProvide a detailed 60-second answer for each question.\n\nQuestions\nScenario: You proposed starting a school vegetable garden during a curriculum planning meeting with the assistant principal, Ms. Elena Vega. She asks you two questions about your proposal.\n\nQuestion 1: How would you integrate the vegetable garden into the current science and math curriculum, and what hands-on activities would the students perform?\n\nQuestion 2: From a pedagogical perspective, in what ways does this project foster critical thinking and long-term responsibility in the student body?"
+      },
+      "questions": [
+        "¿Cómo integraría el huerto de vegetales en el plan de estudios actual de ciencias y matemáticas, y qué actividades prácticas realizarían los estudiantes?",
+        "Desde una perspectiva pedagógica, ¿de qué manera este proyecto fomenta el pensamiento crítico y la responsabilidad a largo plazo en el alumnado?"
+      ],
+      "questions_english": [
+        "How would you integrate the vegetable garden into the current science and math curriculum, and what hands-on activities would the students perform?",
+        "From a pedagogical perspective, in what ways does this project foster critical thinking and long-term responsibility in the student body?"
+      ],
+      "shown": "Escenario: Propusiste iniciar un huerto escolar de vegetales en una reunión de planificación curricular con la subdirectora, la Sra. Elena Vega. Ella te hace dos preguntas sobre tu propuesta.",
+      "shown_english": "Scenario: You proposed starting a school vegetable garden during a curriculum planning meeting with the assistant principal, Ms. Elena Vega. She asks you two questions about your proposal."
+    },
+    {
+      "type": "presentation",
+      "topic": "3rd grade, science: the life cycle of the butterfly",
+      "task": {
+        "instructions": "Presente un breve discurso a su clase de tercer grado sobre el ciclo de vida de la mariposa.\nIntroduzca el tema de manera atractiva para los estudiantes.\nExplique dos o tres ideas importantes sobre las etapas de desarrollo.\nProporcione un ejemplo claro de una etapa.\nConecte el tema con las experiencias de los estudiantes en la naturaleza.\nUtilice vocabulario académico apropiado para la ciencia.\nTermine con una breve conclusión o transición hacia la siguiente actividad.",
+        "instructions_english": "Give a short presentation to your third-grade class about the butterfly life cycle.\nIntroduce the topic in an engaging way for the students.\nExplain two or three important ideas about the development stages.\nProvide a clear example of a stage.\nConnect the topic to the students' experiences in nature.\nUse appropriate content-area vocabulary for science.\nEnd with a brief conclusion or transition to the next activity.",
+        "heading": "Presentación",
+        "heading_english": "Presentation",
+        "content": "Grado: Tercer grado\nTema: El ciclo de vida de la mariposa\n\nInformación de apoyo:\n- La transformación incluye cuatro etapas principales: huevo, oruga, crisálida y mariposa adulta.\n- Durante la etapa de la oruga, el insecto se alimenta constantemente para crecer.\n- Este proceso es un ejemplo fascinante de la metamorfosis en los seres vivos.",
+        "content_english": "Grade: Third grade\nTopic: The life cycle of the butterfly\n\nSupporting information:\n- The transformation includes four main stages: egg, caterpillar, chrysalis, and adult butterfly.\n- During the caterpillar stage, the insect feeds constantly in order to grow.\n- This process is a fascinating example of metamorphosis in living things.",
+        "spanish": "Presente un breve discurso a su clase de tercer grado sobre el ciclo de vida de la mariposa.\nIntroduzca el tema de manera atractiva para los estudiantes.\nExplique dos o tres ideas importantes sobre las etapas de desarrollo.\nProporcione un ejemplo claro de una etapa.\nConecte el tema con las experiencias de los estudiantes en la naturaleza.\nUtilice vocabulario académico apropiado para la ciencia.\nTermine con una breve conclusión o transición hacia la siguiente actividad.\n\nPresentación\nGrado: Tercer grado\nTema: El ciclo de vida de la mariposa\n\nInformación de apoyo:\n- La transformación incluye cuatro etapas principales: huevo, oruga, crisálida y mariposa adulta.\n- Durante la etapa de la oruga, el insecto se alimenta constantemente para crecer.\n- Este proceso es un ejemplo fascinante de la metamorfosis en los seres vivos.",
+        "english": "Give a short presentation to your third-grade class about the butterfly life cycle.\nIntroduce the topic in an engaging way for the students.\nExplain two or three important ideas about the development stages.\nProvide a clear example of a stage.\nConnect the topic to the students' experiences in nature.\nUse appropriate content-area vocabulary for science.\nEnd with a brief conclusion or transition to the next activity.\n\nPresentation\nGrade: Third grade\nTopic: The life cycle of the butterfly\n\nSupporting information:\n- The transformation includes four main stages: egg, caterpillar, chrysalis, and adult butterfly.\n- During the caterpillar stage, the insect feeds constantly in order to grow.\n- This process is a fascinating example of metamorphosis in living things."
+      }
+    },
+    {
+      "type": "situation",
+      "topic": "holding parent-teacher conferences in person or by video call",
+      "task": {
+        "instructions": "Salude a la Dra. Elena Ruiz por su nombre al comenzar su respuesta.\nIndique claramente su preferencia o recomendación entre las dos opciones presentadas.\nProporcione al menos dos razones convincentes para apoyar su elección.\nExplique cómo su recomendación beneficia a los estudiantes, a las familias y a la comunidad escolar.\nAborde las consecuencias prácticas de su recomendación, incluyendo la gestión del tiempo y la participación de los padres.\nHable durante aproximadamente dos minutos.",
+        "instructions_english": "Greet Dr. Elena Ruiz by name at the beginning of your response.\nClearly state your preference or recommendation between the two presented options.\nProvide at least two convincing reasons to support your choice.\nExplain how your recommendation benefits students, families, and the school community.\nAddress the practical consequences of your recommendation, including time management and parent participation.\nSpeak for approximately two minutes.",
+        "heading": "Situación",
+        "heading_english": "Situation",
+        "content": "La Dra. Elena Ruiz, directora de la Escuela Secundaria Las Brisas, está evaluando el formato para las próximas conferencias de padres y maestros del semestre de otoño.\nElla se debate entre mantener las reuniones presenciales tradicionales en las aulas o implementar exclusivamente conferencias virtuales por video llamada.\nLa Dra. Ruiz le ha pedido su recomendación profesional sobre cuál de las dos modalidades se debe adoptar para toda la escuela.\nDebe elegir entre el formato presencial y el formato virtual, considerando las ventajas pedagógicas, la equidad de acceso para las familias trabajadoras y el impacto en la relación entre el hogar y la escuela.",
+        "content_english": "Dr. Elena Ruiz, principal of Las Brisas Middle School, is evaluating the format for the upcoming autumn semester parent-teacher conferences.\nShe is debating between maintaining traditional in-person meetings in the classrooms or exclusively implementing virtual video call conferences.\nDr. Ruiz has asked for your professional recommendation on which of the two modalities should be adopted school-wide.\nYou must choose between the in-person format and the virtual format, considering pedagogical advantages, equity of access for working families, and the impact on the home-school relationship.",
+        "spanish": "Salude a la Dra. Elena Ruiz por su nombre al comenzar su respuesta.\nIndique claramente su preferencia o recomendación entre las dos opciones presentadas.\nProporcione al menos dos razones convincentes para apoyar su elección.\nExplique cómo su recomendación beneficia a los estudiantes, a las familias y a la comunidad escolar.\nAborde las consecuencias prácticas de su recomendación, incluyendo la gestión del tiempo y la participación de los padres.\nHable durante aproximadamente dos minutos.\n\nSituación\nLa Dra. Elena Ruiz, directora de la Escuela Secundaria Las Brisas, está evaluando el formato para las próximas conferencias de padres y maestros del semestre de otoño.\nElla se debate entre mantener las reuniones presenciales tradicionales en las aulas o implementar exclusivamente conferencias virtuales por video llamada.\nLa Dra. Ruiz le ha pedido su recomendación profesional sobre cuál de las dos modalidades se debe adoptar para toda la escuela.\nDebe elegir entre el formato presencial y el formato virtual, considerando las ventajas pedagógicas, la equidad de acceso para las familias trabajadoras y el impacto en la relación entre el hogar y la escuela.",
+        "english": "Greet Dr. Elena Ruiz by name at the beginning of your response.\nClearly state your preference or recommendation between the two presented options.\nProvide at least two convincing reasons to support your choice.\nExplain how your recommendation benefits students, families, and the school community.\nAddress the practical consequences of your recommendation, including time management and parent participation.\nSpeak for approximately two minutes.\n\nSituation\nDr. Elena Ruiz, principal of Las Brisas Middle School, is evaluating the format for the upcoming autumn semester parent-teacher conferences.\nShe is debating between maintaining traditional in-person meetings in the classrooms or exclusively implementing virtual video call conferences.\nDr. Ruiz has asked for your professional recommendation on which of the two modalities should be adopted school-wide.\nYou must choose between the in-person format and the virtual format, considering pedagogical advantages, equity of access for working families, and the impact on the home-school relationship."
+      }
+    }
+  ],
+  "writing": [
+    {
+      "type": "correspondence",
+      "topic": "a parent asking why her daughter's science grades dropped (to a 5th-grade teacher)",
+      "task": {
+        "instructions": "Escribe una respuesta formal en español a la carta recibida.\nUtiliza un saludo formal adecuado que termine con dos puntos, como Estimada Sra. Rivas:\nResponde a cada una de las preocupaciones y solicitudes planteadas sobre la bajada de notas en ciencias.\nIncluye una despedida formal y firma con tu rol profesional.",
+        "instructions_english": "Write a formal reply in Spanish to the letter received.\nUse an appropriate formal greeting ending in a colon, such as Estimada Sra. Rivas:\nAnswer each of the concerns and requests raised regarding the drop in science grades.\nInclude a formal closing and sign with your professional role.",
+        "heading": "Carta de la Sra. Elena Rivas (madre de familia)",
+        "heading_english": "Letter from Ms. Elena Rivas (parent)",
+        "content": "12 de octubre de 2024\n\nEstimada maestra de quinto grado:\n\nLe escribo muy preocupada porque acabo de revisar el portal escolar y noté que mi hija Sofía ha bajado considerablemente sus calificaciones en la clase de ciencias en este periodo, obteniendo un desempeño muy por debajo de lo habitual.\n\nMe gustaría saber cuáles son los factores pedagógicos específicos que han influido en este descenso académico, considerando que en los años anteriores siempre había destacado en esta asignatura.\n\nAsimismo, quisiera solicitarle una cita presencial o virtual para discutir las posibles adaptaciones curriculares y estrategias de apoyo que podemos implementar en casa y en la escuela para garantizar que Sofía recupere su nivel óptimo de aprendizaje.\n\nQuedo a la espera de su amable respuesta para coordinar nuestro encuentro.\n\nAtentamente,\n\nElena Rivas\nMadre de familia de Sofía Rivas",
+        "content_english": "October 12, 2024\n\nDear fifth-grade teacher:\n\nI am writing to you with great concern because I just checked the school portal and noticed that my daughter Sofia's grades in science have dropped considerably this grading period, falling well below her usual performance.\n\nI would like to know what specific pedagogical factors have influenced this academic decline, considering that in previous years she had always excelled in this subject.\n\nLikewise, I would like to request an in-person or virtual meeting to discuss possible curricular adaptations and support strategies that we can implement at home and at school to ensure that Sofia regains her optimal level of learning.\n\nI look forward to your kind response to coordinate our meeting.\n\nSincerely,\n\nElena Rivas\nParent of Sofia Rivas",
+        "spanish": "Escribe una respuesta formal en español a la carta recibida.\nUtiliza un saludo formal adecuado que termine con dos puntos, como Estimada Sra. Rivas:\nResponde a cada una de las preocupaciones y solicitudes planteadas sobre la bajada de notas en ciencias.\nIncluye una despedida formal y firma con tu rol profesional.\n\nCarta de la Sra. Elena Rivas (madre de familia)\n12 de octubre de 2024\n\nEstimada maestra de quinto grado:\n\nLe escribo muy preocupada porque acabo de revisar el portal escolar y noté que mi hija Sofía ha bajado considerablemente sus calificaciones en la clase de ciencias en este periodo, obteniendo un desempeño muy por debajo de lo habitual.\n\nMe gustaría saber cuáles son los factores pedagógicos específicos que han influido en este descenso académico, considerando que en los años anteriores siempre había destacado en esta asignatura.\n\nAsimismo, quisiera solicitarle una cita presencial o virtual para discutir las posibles adaptaciones curriculares y estrategias de apoyo que podemos implementar en casa y en la escuela para garantizar que Sofía recupere su nivel óptimo de aprendizaje.\n\nQuedo a la espera de su amable respuesta para coordinar nuestro encuentro.\n\nAtentamente,\n\nElena Rivas\nMadre de familia de Sofía Rivas",
+        "english": "Write a formal reply in Spanish to the letter received.\nUse an appropriate formal greeting ending in a colon, such as Estimada Sra. Rivas:\nAnswer each of the concerns and requests raised regarding the drop in science grades.\nInclude a formal closing and sign with your professional role.\n\nLetter from Ms. Elena Rivas (parent)\nOctober 12, 2024\n\nDear fifth-grade teacher:\n\nI am writing to you with great concern because I just checked the school portal and noticed that my daughter Sofia's grades in science have dropped considerably this grading period, falling well below her usual performance.\n\nI would like to know what specific pedagogical factors have influenced this academic decline, considering that in previous years she had always excelled in this subject.\n\nLikewise, I would like to request an in-person or virtual meeting to discuss possible curricular adaptations and support strategies that we can implement at home and at school to ensure that Sofia regains her optimal level of learning.\n\nI look forward to your kind response to coordinate our meeting.\n\nSincerely,\n\nElena Rivas\nParent of Sofia Rivas"
+      }
+    },
+    {
+      "type": "opinion",
+      "topic": "whether elementary schools should require students to learn a third language",
+      "task": {
+        "instructions": "Escribe un ensayo de opinión dirigido a la comunidad escolar sobre si las escuelas primarias deben requerir que los estudiantes aprendan un tercer idioma. Sustenta tus ideas indicando un mínimo de dos ventajas y dos desventajas.",
+        "instructions_english": "Write an opinion essay addressed to the school community on whether elementary schools should require students to learn a third language. Support your ideas by indicating a minimum of two advantages and two disadvantages.",
+        "heading": "",
+        "heading_english": "",
+        "content": "",
+        "content_english": "",
+        "spanish": "Escribe un ensayo de opinión dirigido a la comunidad escolar sobre si las escuelas primarias deben requerir que los estudiantes aprendan un tercer idioma. Sustenta tus ideas indicando un mínimo de dos ventajas y dos desventajas.",
+        "english": "Write an opinion essay addressed to the school community on whether elementary schools should require students to learn a third language. Support your ideas by indicating a minimum of two advantages and two disadvantages."
+      }
+    }
+  ]
+}

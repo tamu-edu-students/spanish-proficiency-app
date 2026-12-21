@@ -1,0 +1,566 @@
+{
+  "id": "practice_1",
+  "kind": "practice",
+  "level": "B2",
+  "listening": [
+    {
+      "level": "B2",
+      "selection_type": "dialogue",
+      "title": "Inscripcion y Transporte Escolar",
+      "speakers": [
+        {
+          "name": "Sofia Mendoza",
+          "role": "Madre de familia"
+        },
+        {
+          "name": "Javier Garza",
+          "role": "Recepcionista de la escuela"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Sofia Mendoza",
+          "text": "Buenos dias, vengo a la escuela primaria Rincon del Valle porque nos acabamos de mudar desde Monterrey y necesito inscribir a mi hijo de nueve anos en el programa bilingue."
+        },
+        {
+          "speaker": "Javier Garza",
+          "text": "Buenos dias, bienvenida a Texas y a nuestra institucion. Con mucho gusto la atiendo. Para formalizar la matricula, es imprescindible que presente el acta de nacimiento, el historial academico previo, la cartilla de vacunas actualizadas y, sobre todo, un comprobante de domicilio reciente que demuestre que reside dentro de nuestra zona escolar."
+        },
+        {
+          "speaker": "Sofia Mendoza",
+          "text": "Comprendo perfectamente los requisitos. El contrato de arrendamiento que firmamos la semana pasada deberia servir como comprobante de domicilio, ¿verdad?"
+        },
+        {
+          "speaker": "Javier Garza",
+          "text": "Asi es, el contrato de arrendamiento es perfectamente valido, siempre y cuando aparezca el nombre del padre o de la madre y la direccion completa. Sin embargo, antes de proceder con el registro en el sistema informatico, me gustaria advertirle que los grupos para cuarto grado estan a su maxima capacidad, aunque evaluaremos si es necesario abrir una excepcion para mantener la equidad en la instruccion dual."
+        },
+        {
+          "speaker": "Sofia Mendoza",
+          "text": "Eso me preocupa un poco porque temo que se retrase en sus estudios, especialmente en la lectoescritura en ingles, ya que en su escuela anterior el enfoque era principalmente en espanol."
+        },
+        {
+          "speaker": "Javier Garza",
+          "text": "No se preocupe demasiado por esa transicion. Nuestros docentes cuentan con la certificacion bilingue necesaria para acompanarlo y facilitarle una adaptacion paulatina sin descuidar sus avances academicos."
+        },
+        {
+          "speaker": "Sofia Mendoza",
+          "text": "Le agradezco enormemente sus palabras de aliento. Adicionalmente, quisiera averiguar los detalles pertinentes al transporte escolar, ya que nuestro departamento queda un poco retirado y carecemos de vehiculo propio por el momento."
+        },
+        {
+          "speaker": "Javier Garza",
+          "text": "El autobus escolar pasa por su complejo residencial aproximadamente a las seis y cuarenta y cinco de la manana, pero para que el estudiante pueda abordar el primer dia, es requisito indispensable haber completado previamente la solicitud en linea de asignacion de ruta."
+        },
+        {
+          "speaker": "Sofia Mendoza",
+          "text": "Entiendo la condicion. Me pondre a completar ese formulario digital en cuanto llegue a la residencia provisional para no demorar el proceso."
+        },
+        {
+          "speaker": "Javier Garza",
+          "text": "Excelente decision. Si completa el tramite antes de las tres de la tarde, podremos procesar su credencial provisional para que empiece a asistir a clases pasado manana."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Segun el empleado escolar, ¿cual de los siguientes documentos es estrictamente indispensable para comprobar la residencia?",
+          "options": [
+            "Una carta de recomendacion de la escuela anterior",
+            "Un recibo reciente de servicios publicos",
+            "Un contrato de arrendamiento valido",
+            "Una identificacion oficial con fotografia"
+          ],
+          "answer": "Un contrato de arrendamiento valido",
+          "explanation": "El recepcionista menciona explicitamente que el contrato de arrendamiento es un comprobante valido siempre que muestre la direccion completa.",
+          "explanation_english": "The receptionist explicitly mentions that the lease agreement is a valid proof as long as it shows the complete address."
+        },
+        {
+          "question": "¿Cual es el proposito principal de la conversacion entre los interlocutores?",
+          "options": [
+            "Gestionar la inscripcion de un alumno y resolver dudas sobre el transporte",
+            "Solicitar una beca para el programa bilingue de la escuela primaria",
+            "Coordinar una reunion urgente con el director de la institucion",
+            "Quejarse sobre la falta de autobuses escolares en el distrito"
+          ],
+          "answer": "Gestionar la inscripcion de un alumno y resolver dudas sobre el transporte",
+          "explanation": "La madre acude a la escuela para matricular a su hijo y aprovechar para consultar sobre la ruta del autobus escolar.",
+          "explanation_english": "The mother goes to the school to enroll her son and takes the opportunity to inquire about the school bus route."
+        },
+        {
+          "question": "¿Que se puede inferir razonablemente sobre la situacion academica del nino al ingresar a la escuela?",
+          "options": [
+            "Debera repetir el cuarto grado completo por haber cambiado de pais",
+            "Recibira apoyo estructurado para adaptarse al programa bilingue de la escuela",
+            "Tendra dificultades insuperables debido a su falta total de ingles",
+            "Sera colocado automaticamente en un grado escolar superior al que le corresponde"
+          ],
+          "answer": "Recibira apoyo estructurado para adaptarse al programa bilingue de la escuela",
+          "explanation": "El recepcionista asegura que los maestros tienen la certificacion bilingue para facilitar una adaptacion paulatina sin descuidar sus avances.",
+          "explanation_english": "The receptionist assures that the teachers have the bilingual certification to facilitate a gradual adaptation without neglecting his progress."
+        },
+        {
+          "question": "¿Que actitud demuestra el recepcionista al responder a la preocupacion de la madre sobre la transicion escolar?",
+          "options": [
+            "Desinteres por los problemas administrativos de los nuevos residentes",
+            "Rechazo absoluto hacia los estudiantes provenientes de otros paises",
+            "Rigidez inflexible frente a los protocolos de admision del distrito",
+            "Empatia y disposicion para tranquilizarla respecto al desarrollo academico"
+          ],
+          "answer": "Empatia y disposicion para tranquilizarla respecto al desarrollo academico",
+          "explanation": "El recepcionista busca calmar a la madre diciendole que no se preocupe y que los docentes ayudaran al alumno en su adaptacion.",
+          "explanation_english": "The receptionist seeks to calm the mother by telling her not to worry and that the teachers will help the student in his adaptation."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "a newly arrived parent asking the front office about enrollment documents and the bus route",
+      "audio": "practice_1_L1.mp3"
+    },
+    {
+      "level": "B2",
+      "selection_type": "narrative",
+      "title": "El experimento que cambió mi destino",
+      "speakers": [
+        {
+          "name": "Mateo Silva",
+          "role": "Exalumno"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Mateo Silva",
+          "text": "Buenos días a todos los maestros y maestras aquí reunidos en la Escuela Primaria Guadalupe Victoria. Mi nombre es Mateo Silva, y hoy estoy aquí no solo como un exalumno que caminó por estos mismos pasillos bilingües hace más de una década, sino como un investigador científico que recientemente ha publicado sus primeros descubrimientos en el campo de la biología ambiental. Si me hubieran preguntado cuando cursaba el cuarto grado si alguna vez trabajaría en un laboratorio, seguramente me habría reído, pues mi rendimiento en las clases de ciencias era bastante mediocre y mi confianza brillaba por su ausencia. Sin embargo, mi perspectiva dio un giro radical gracias a un evento escolar que en su momento me pareció una pesadilla obligatoria: la feria de ciencias institucional. Recuerdo perfectamente la tarde en que la maestra de quinto grado anunció que el proyecto era obligatorio y que se evaluaría con rigor académico. Al principio sentí pánico, pero mi profesor de apoyo lingüístico, el señor Garza, me convenció de que no necesitaba dominar todo el vocabulario técnico de inmediato, sino enfocarme en un problema real de nuestra comunidad que me apasionara. Decidí investigar por qué las plantas de calabaza en el huerto escolar de nuestra escuela se marchiten prematuramente a pesar del riego constante. Durante semanas, pasé mis tardes libres midiendo la acidez del suelo y recolectando muestras de agua con una paciencia que jamás creí poseer. Descubrí que el exceso de minerales en el agua local era el verdadero culpable del problema. Cuando presenté mis hallazgos ante la comunidad escolar, no obtuve el primer lugar, pero experimenté por primera vez la emoción genuina de resolver un enigma mediante el método científico. Aquella feria no solo transformó mi relación con la ciencia, sino que validó mi identidad bilingüe al permitirme explicar fenómenos complejos combinando mis dos idiomas sin temor a equivocarme. Ese pequeño impulso marcó el inicio de mi carrera profesional, demostrando que un maestro comprometido puede sembrar una semilla que tarda años en florecer."
+        }
+      ],
+      "questions": [
+        {
+          "question": "¿Qué problema específico investigó el orador durante la feria de ciencias escolar?",
+          "options": [
+            "La cantidad exacta de minerales que contenía el agua potable de toda la comunidad.",
+            "El impacto de la contaminación del agua en la salud de los estudiantes de la primaria.",
+            "La razón por la cual las plantas de calabaza del huerto se marchitaban antes de tiempo.",
+            "El crecimiento deficiente de las verduras debido a la falta de riego constante."
+          ],
+          "answer": "La razón por la cual las plantas de calabaza del huerto se marchitaban antes de tiempo.",
+          "explanation": "El orador afirma explícitamente que decidió investigar por qué las plantas de calabaza en el huerto escolar se marchitaban prematuramente.",
+          "explanation_english": "The speaker explicitly states that he decided to investigate why the pumpkin plants in the school garden were withering prematurely."
+        },
+        {
+          "question": "¿Cuál es el tema principal de este relato autobiográfico?",
+          "options": [
+            "La competencia rigurosa que existe en las ferias científicas de las escuelas primarias.",
+            "La importancia de aprender inglés rápidamente en las escuelas primarias bilingües.",
+            "Las dificultades económicas que enfrentan los jóvenes investigadores en el campo de la biología.",
+            "La influencia decisiva que puede tener un proyecto escolar en la trayectoria de un estudiante."
+          ],
+          "answer": "La influencia decisiva que puede tener un proyecto escolar en la trayectoria de un estudiante.",
+          "explanation": "El relato se centra en cómo un evento escolar transformó su perspectiva y marcó el inicio de su carrera profesional en la ciencia.",
+          "explanation_english": "The story focuses on how a school event transformed his perspective and marked the beginning of his professional career in science."
+        },
+        {
+          "question": "¿Qué se puede inferir sobre la actitud inicial de Mateo hacia las clases de ciencias antes de la feria?",
+          "options": [
+            "Carecía de confianza en sus capacidades y obtenía calificaciones bajas en la materia.",
+            "Estaba muy interesado en la biología pero tenía problemas con el idioma inglés.",
+            "Se sentía frustrado porque sus maestros no le prestaban suficiente atención.",
+            "Prefería dedicarse exclusivamente a las actividades artísticas y literarias."
+          ],
+          "answer": "Carecía de confianza en sus capacidades y obtenía calificaciones bajas en la materia.",
+          "explanation": "Mateo menciona que su rendimiento era mediocre y su confianza brillaba por su ausencia, lo que permite inferir su inseguridad previa.",
+          "explanation_english": "Mateo mentions that his performance was mediocre and his confidence was lacking, which allows us to infer his previous insecurity."
+        },
+        {
+          "question": "¿Con qué propósito principal menciona el orador el apoyo recibido por su profesor de apoyo lingüístico, el señor Garza?",
+          "options": [
+            "Para ilustrar el factor clave que le ayudó a superar sus temores y abordar el proyecto con éxito.",
+            "Para criticar la falta de preparación de los maestros de ciencia regulares de la escuela primaria.",
+            "Para explicar que el dominio del vocabulario técnico era el único requisito para ganar la feria.",
+            "Para demostrar que los proyectos científicos complejos requieren la ayuda constante de expertos."
+          ],
+          "answer": "Para ilustrar el factor clave que le ayudó a superar sus temores y abordar el proyecto con éxito.",
+          "explanation": "El orador explica que el señor Garza lo convenció de enfocarse en un problema real en lugar de temerle al vocabulario técnico, impulsando su participación.",
+          "explanation_english": "The speaker explains that Mr. Garza convinced him to focus on a real problem instead of fearing technical vocabulary, driving his participation."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "a former student telling how a school science fair changed his career",
+      "audio": "practice_1_L2.mp3"
+    },
+    {
+      "level": "B2",
+      "selection_type": "informational",
+      "title": "Novedades en la biblioteca escolar",
+      "speakers": [
+        {
+          "name": "Carmen Mendoza",
+          "role": "bibliotecaria escolar"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Carmen Mendoza",
+          "text": "Buenos días a toda la comunidad educativa de nuestra escuela primaria. Les habla Carmen Mendoza, la bibliotecaria, con un aviso muy importante respecto a los nuevos horarios y las próximas actividades que transformarán nuestra dinámica escolar este semestre. A partir del próximo lunes, la biblioteca ampliará sus puertas desde las siete y media de la mañana hasta las cinco de la tarde, con el fin de que las familias de nuestro programa bilingüe puedan aprovechar el acervo literario junto a sus hijos antes y después de la jornada académica. Esta ampliación responde a la inquietud manifestada por muchos padres que trabajan y necesitaban un espacio de lectura accesible fuera del horario escolar habitual. Asimismo, me complace anunciar que la feria anual del libro infantil bilingüe se llevará a cabo durante la primera semana de noviembre. Para garantizar el éxito de este evento, requerimos que los maestros de ambos idiomas coordinen con anticipación las visitas guiadas de sus grupos, asegurando que cada estudiante tenga la oportunidad de explorar las novedades editoriales en español y en inglés. Es fundamental que los docentes incentiven la participación activa de los alumnos mediante actividades previas en el aula, tales como la redacción de reseñas breves sobre sus libros favoritos. Aquellos grupos que logren una mayor integración de lectura familiar recibirán un lote especial de libros para enriquecer sus bibliotecas de aula. Agradezco de antemano su valiosa colaboración para fomentar el amor por la lectura en nuestra niñez y espero que estas medidas beneficien significativamente el rendimiento académico de todos nuestros estudiantes."
+        }
+      ],
+      "questions": [
+        {
+          "question": "¿Cuál será el nuevo horario de apertura de la biblioteca escolar a partir del próximo lunes?",
+          "options": [
+            "Desde las siete de la mañana hasta las seis de la tarde",
+            "Desde las ocho y media de la mañana hasta las cinco de la tarde",
+            "Desde las siete y media de la mañana hasta las cinco de la tarde",
+            "Desde las ocho de la mañana hasta las cuatro de la tarde"
+          ],
+          "answer": "Desde las siete y media de la mañana hasta las cinco de la tarde",
+          "explanation": "La bibliotecaria afirma claramente que la biblioteca abrirá desde las siete y media de la mañana hasta las cinco de la tarde.",
+          "explanation_english": "The librarian clearly states that the library will open from 7:30 in the morning until 5:00 in the afternoon."
+        },
+        {
+          "question": "¿Cuál es el propósito principal de este anuncio realizado por la bibliotecaria?",
+          "options": [
+            "Solicitar voluntarios para la recolección de fondos destinados a la compra de libros bilingües",
+            "Criticar la falta de participación de las familias en las actividades de lectura anteriores",
+            "Informar sobre la ampliación del horario de la biblioteca y la organización de la feria del libro",
+            "Explicar las nuevas normas disciplinarias que regirán dentro de las instalaciones de la biblioteca"
+          ],
+          "answer": "Informar sobre la ampliación del horario de la biblioteca y la organización de la feria del libro",
+          "explanation": "El mensaje central comunica la extensión del horario de atención y los detalles sobre la próxima feria del libro infantil bilingüe.",
+          "explanation_english": "The core message communicates the extension of service hours and details about the upcoming bilingual children's book fair."
+        },
+        {
+          "question": "¿Qué se puede inferir sobre la decisión de modificar los horarios de la biblioteca?",
+          "options": [
+            "Fue una imposición administrativa sin consultar previamente a los docentes",
+            "Buscaba reducir el número de visitas de los estudiantes durante el horario de clases",
+            "Surgió como respuesta directa a las necesidades de las familias trabajadoras",
+            "Se implementó exclusivamente para mejorar las calificaciones de los exámenes estatales"
+          ],
+          "answer": "Surgió como respuesta directa a las necesidades de las familias trabajadoras",
+          "explanation": "Se menciona que la ampliación responde a la inquietud expresada por muchos padres que necesitaban un espacio accesible fuera del horario escolar habitual.",
+          "explanation_english": "It is mentioned that the expansion responds to the concern expressed by many parents who needed an accessible space outside the usual school hours."
+        },
+        {
+          "question": ",¿Cómo planea la biblioteca motivar la participación de los estudiantes en la feria del libro?",
+          "options": [
+            "Ofreciendo calificaciones adicionales en la clase de español a quienes compren más libros",
+            "Permitiendo que los alumnos elijan los títulos que se comprarán para el próximo año",
+            "Otorgando un lote especial de libros a los grupos que logren mayor integración familiar",
+            "Eximiendo a los estudiantes participantes de las tareas escolares durante esa semana"
+          ],
+          "answer": "Otorgando un lote especial de libros a los grupos que logren mayor integración familiar",
+          "explanation": "La ponente indica que los grupos que logren una mayor integración de lectura familiar recibirán un lote especial para sus aulas.",
+          "explanation_english": "The speaker indicates that the groups that achieve greater family reading integration will receive a special batch for their classrooms."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "the librarian's announcement about new library hours and the book fair",
+      "audio": "practice_1_L3.mp3"
+    }
+  ],
+  "reading": [
+    {
+      "topic": "the influence of social media on public opinion",
+      "passage": "La proliferación de las redes sociales ha transformado drásticamente el panorama de la opinión pública. Plataformas como Facebook, Twitter e Instagram, inicialmente concebidas como herramientas de conexión personal, han evolucionado hasta convertirse en poderosos vehículos para la difusión de información, la formación de consensos y, en ocasiones, la polarización de debates.\n\nUna de las dinámicas más notables es la creación de \"cámaras de eco\" y \"burbujas de filtro\". Los algoritmos de estas plataformas tienden a mostrar a los usuarios contenido que se alinea con sus preferencias e interacciones previas. Si bien esto puede mejorar la experiencia del usuario al personalizar el contenido, también puede limitar la exposición a perspectivas diversas. Como resultado, los individuos pueden acabar reforzando sus propias creencias sin un escrutinio adecuado de puntos de vista alternativos, lo que potencialmente conduce a una visión del mundo más sesgada y a una menor empatía hacia quienes piensan diferente.\n\nAdemás, la velocidad con la que la información, tanto veraz como falsa, puede propagarse en las redes sociales es asombrosa. Las noticias falsas (fake news) y la desinformación, a menudo diseñadas para apelar a las emociones o para explotar sesgos existentes, pueden volverse virales antes de que los mecanismos de verificación de hechos puedan actuar. Esto plantea un desafío significativo para la formación de una opinión pública informada y para la toma de decisiones democráticas, ya que las narrativas engañosas pueden influir en la percepción pública de eventos y figuras políticas.\n\nSin embargo, las redes sociales también ofrecen oportunidades sin precedentes para la movilización ciudadana y la amplificación de voces tradicionalmente marginadas. Movimientos sociales y activistas han utilizado estas plataformas para organizar protestas, difundir sus mensajes y ejercer presión sobre gobiernos e instituciones. La inmediatez y el alcance global de las redes sociales permiten que las causas justas ganen tracción rápidamente, desafiando el control de los medios de comunicación tradicionales y democratizando el acceso a la esfera pública.\n\nEn conclusión, el impacto de las redes sociales en la opinión pública es un fenómeno complejo y multifacético. Si bien presentan riesgos inherentes de desinformación y polarización, también proporcionan herramientas valiosas para la participación cívica y la expresión de ideas. La clave para navegar este nuevo ecosistema informativo reside en el desarrollo de un pensamiento crítico robusto y en la promoción de la alfabetización mediática entre los usuarios, capacitándolos para discernir la información fiable y para interactuar de manera constructiva en el espacio digital.",
+      "questions": [
+        {
+          "question": "¿Cuál es la idea principal del texto?",
+          "type": "main idea",
+          "options": [
+            "Las redes sociales son herramientas exclusivamente negativas que polarizan a la sociedad y difunden noticias falsas.",
+            "Los algoritmos de las redes sociales son los únicos responsables de la formación de cámaras de eco y burbujas de filtro.",
+            "El impacto de las redes sociales en la opinión pública es complejo, presentando tanto riesgos de desinformación y polarización como oportunidades para la participación ciudadana.",
+            "El principal beneficio de las redes sociales es su capacidad para movilizar ciudadanos y dar voz a grupos marginados."
+          ],
+          "answer": "El impacto de las redes sociales en la opinión pública es complejo, presentando tanto riesgos de desinformación y polarización como oportunidades para la participación ciudadana.",
+          "explanation": "La respuesta correcta resume la dualidad del impacto de las redes sociales, mencionando tanto los aspectos negativos (desinformación, polarización) como los positivos (participación ciudadana, amplificación de voces), tal como se desarrolla a lo largo de los párrafos del texto. Las otras opciones presentan visiones parciales o exageradas del fenómeno."
+        },
+        {
+          "question": "Según el texto, ¿qué se puede inferir acerca de las \"cámaras de eco\" y las \"burbujas de filtro\"?",
+          "type": "inference",
+          "options": [
+            "Son el resultado de algoritmos que priorizan el contenido afín a las creencias del usuario, limitando la exposición a puntos de vista divergentes.",
+            "Permiten a los usuarios acceder a una mayor diversidad de información, fortaleciendo su capacidad de análisis crítico.",
+            "Son mecanismos que garantizan la veracidad de la información presentada a los usuarios.",
+            "Son fenómenos intencionalmente creados por los desarrolladores de redes sociales para manipular a los usuarios."
+          ],
+          "answer": "Son el resultado de algoritmos que priorizan el contenido afín a las creencias del usuario, limitando la exposición a puntos de vista divergentes.",
+          "explanation": "El segundo párrafo explica que los algoritmos 'tienden a mostrar a los usuarios contenido que se alinea con sus preferencias e interacciones previas', lo que 'limita la exposición a perspectivas diversas'. Esto se infiere directamente de la descripción del funcionamiento de estas cámaras y burbujas."
+        },
+        {
+          "question": "¿Cuál es el propósito del autor al mencionar la velocidad de propagación de la información en redes sociales?",
+          "type": "interpretation",
+          "options": [
+            "Ilustrar el desafío que esto representa para la formación de una opinión pública informada y la toma de decisiones.",
+            "Criticar la falta de control de los medios de comunicación tradicionales sobre la información.",
+            "Destacar la eficiencia de las redes sociales para la difusión de noticias importantes.",
+            "Explicar por qué las noticias falsas son más populares que la información veraz."
+          ],
+          "answer": "Ilustrar el desafío que esto representa para la formación de una opinión pública informada y la toma de decisiones.",
+          "explanation": "El tercer párrafo vincula directamente la velocidad de propagación de la información (incluida la desinformación) con 'un desafío significativo para la formación de una opinión pública informada y para la toma de decisiones democráticas'. El autor usa este punto para enfatizar un riesgo de las redes sociales."
+        },
+        {
+          "question": "En el contexto del cuarto párrafo, ¿qué significa la frase \"amplificación de voces tradicionalmente marginadas\"?",
+          "type": "vocabulary in context",
+          "options": [
+            "Que las redes sociales hacen que las voces de los grupos marginados suenen más fuertes y autorizadas.",
+            "Que las redes sociales permiten a los grupos marginados controlar los medios de comunicación.",
+            "Que las redes sociales dan más volumen a las opiniones de personas que normalmente no son escuchadas.",
+            "Que las redes sociales ayudan a los grupos marginados a tener más seguidores en línea."
+          ],
+          "answer": "Que las redes sociales dan más volumen a las opiniones de personas que normalmente no son escuchadas.",
+          "explanation": "La expresión 'amplificación de voces' se refiere a dar mayor alcance y visibilidad a algo. 'Tradicionalmente marginadas' indica grupos o individuos que usualmente no tienen una plataforma o no son escuchados. Por lo tanto, la frase significa que las redes sociales les otorgan una mayor difusión a sus opiniones."
+        },
+        {
+          "question": "¿Qué función cumple el último párrafo del texto?",
+          "type": "text organization",
+          "options": [
+            "Presentar una solución detallada a los problemas de desinformación en redes sociales.",
+            "Comparar las redes sociales con los medios de comunicación tradicionales en términos de influencia.",
+            "Resumir la complejidad del tema y proponer una estrategia general para abordar sus desafíos.",
+            "Introducir un nuevo argumento sobre el papel de la educación en la era digital."
+          ],
+          "answer": "Resumir la complejidad del tema y proponer una estrategia general para abordar sus desafíos.",
+          "explanation": "El último párrafo comienza con 'En conclusión', señalando que resume el contenido anterior. Reitera la complejidad del impacto de las redes sociales y, al final, 'proponer una estrategia general' al mencionar la necesidad de 'pensamiento crítico robusto y ... alfabetización mediática'."
+        }
+      ]
+    },
+    {
+      "topic": "summer reading and how it prevents learning loss",
+      "passage": "La llegada del verano, si bien es esperada con entusiasmo por estudiantes y educadores, presenta un desafío académico silencioso pero significativo: la pérdida de aprendizaje, comúnmente conocida como el \"efecto de la villa de verano\" o \"summer slide\". Este fenómeno se refiere a la regresión en las habilidades académicas, especialmente en lectura y matemáticas, que ocurre durante las vacaciones escolares prolongadas. La investigación ha demostrado consistentemente que los estudiantes, particularmente aquellos de entornos socioeconómicos desfavorecidos, pueden perder hasta un mes de aprendizaje durante el verano.\n\nPara contrarrestar este efecto, la lectura de verano emerge como una estrategia fundamental. No se trata simplemente de mantener a los niños ocupados, sino de fomentar una participación activa y continuada con el material escrito. Una lectura regular y comprometida durante los meses de verano ayuda a reforzar las habilidades adquiridas durante el año escolar, a expandir el vocabulario y a mejorar la comprensión lectora. El acceso a libros interesantes y apropiados para el nivel del lector es crucial. Las bibliotecas públicas, los programas de lectura de verano organizados por escuelas y las iniciativas comunitarias juegan un papel vital en proporcionar estos recursos.\n\nMás allá de la simple adquisición de conocimientos, la lectura veraniega fomenta la curiosidad intelectual y el amor por el aprendizaje, aspectos que trascienden el ámbito académico. Al permitir a los estudiantes elegir temas que les interesan, se cultiva la autonomía y se fortalece la motivación intrínseca. Los padres y tutores pueden ser aliados poderosos en este proceso, modelando el hábito de la lectura, creando un ambiente propicio para leer en casa y participando en actividades de lectura conjuntas. La colaboración entre el hogar y la escuela es, por tanto, esencial para maximizar los beneficios de la lectura durante el receso escolar.\n\nEn conclusión, la lectura de verano no es un mero pasatiempo, sino una inversión estratégica en el desarrollo académico y personal de los estudiantes. Abordar la pérdida de aprendizaje durante el verano requiere un esfuerzo concertado que involucre a estudiantes, familias, educadores y la comunidad en general. Al priorizar el acceso y la promoción de la lectura, se sientan las bases para un regreso a clases más exitoso y un aprendizaje continuo a lo largo de la vida.",
+      "questions": [
+        {
+          "question": "¿Cuál es el propósito principal del texto?",
+          "type": "purpose",
+          "options": [
+            "Analizar las causas socioeconómicas de la baja comprensión lectora en estudiantes.",
+            "Describir las actividades recreativas populares durante el verano.",
+            "Criticar la efectividad de los programas de lectura de verano.",
+            "Informar sobre el problema de la pérdida de aprendizaje en verano y proponer la lectura como solución."
+          ],
+          "answer": "Informar sobre el problema de la pérdida de aprendizaje en verano y proponer la lectura como solución.",
+          "explanation": "El texto identifica el problema de la 'pérdida de aprendizaje' en verano y dedica varios párrafos a explicar cómo la lectura puede contrarrestar este efecto, destacando su importancia y las estrategias para fomentarla. Las otras opciones no reflejan el enfoque central del pasaje."
+        },
+        {
+          "question": "¿Qué se puede inferir acerca de los estudiantes de entornos socioeconómicos desfavorecidos, según el texto?",
+          "type": "inference",
+          "options": [
+            "Generalmente desarrollan un mayor amor por la lectura en verano.",
+            "Son menos propensos a experimentar la pérdida de aprendizaje que otros estudiantes.",
+            "Prefieren actividades recreativas a la lectura durante las vacaciones.",
+            "Tienen un acceso limitado a recursos de lectura durante el verano."
+          ],
+          "answer": "Tienen un acceso limitado a recursos de lectura durante el verano.",
+          "explanation": "El texto menciona que los estudiantes, 'particularmente aquellos de entornos socioeconómicos desfavorecidos', son los que más sufren la pérdida de aprendizaje. Aunque no lo dice explícitamente, la implicación es que estos estudiantes pueden tener menos acceso a recursos educativos o un ambiente de apoyo para la lectura durante el verano, lo que exacerba el problema."
+        },
+        {
+          "question": "¿Qué función cumple el segundo párrafo en el desarrollo del texto?",
+          "type": "text_organization",
+          "options": [
+            "Ofrece ejemplos concretos de libros que los estudiantes deberían leer.",
+            "Detalla las estrategias específicas para implementar programas de lectura en escuelas.",
+            "Presenta un argumento opuesto a la idea de la pérdida de aprendizaje.",
+            "Introduce la lectura de verano como una solución y explica sus beneficios inmediatos."
+          ],
+          "answer": "Introduce la lectura de verano como una solución y explica sus beneficios inmediatos.",
+          "explanation": "Después de presentar el problema en el primer párrafo, el segundo párrafo se enfoca en 'la lectura de verano' como una 'estrategia fundamental' y describe sus efectos positivos directos en las habilidades académicas, el vocabulario y la comprensión lectora, además de mencionar la importancia del acceso a libros."
+        },
+        {
+          "question": "Según el texto, ¿cuál de las siguientes afirmaciones describe mejor el rol de los padres en la promoción de la lectura veraniega?",
+          "type": "interpretation",
+          "options": [
+            "Deben inscribir a sus hijos en programas de lectura de verano organizados por bibliotecas públicas.",
+            "Su principal responsabilidad es proporcionar acceso a recursos de lectura, pero su participación activa es secundaria.",
+            "Su participación activa, incluyendo el modelado del hábito lector y la creación de un ambiente propicio, es crucial.",
+            "Deben asegurarse de que sus hijos lean libros asignados por la escuela para evitar la pérdida de aprendizaje."
+          ],
+          "answer": "Su participación activa, incluyendo el modelado del hábito lector y la creación de un ambiente propicio, es crucial.",
+          "explanation": "El tercer párrafo enfatiza que 'Los padres y tutores pueden ser aliados poderosos en este proceso, modelando el hábito de la lectura, creando un ambiente propicio para leer en casa y participando en actividades de lectura conjuntas'. Esta opción captura la esencia de su rol activo y multifacético."
+        },
+        {
+          "question": "En el contexto del último párrafo, ¿qué significa la frase \"una inversión estratégica en el desarrollo académico y personal de los estudiantes\"?",
+          "type": "vocabulary_in_context",
+          "options": [
+            "Un gasto financiero necesario para asegurar el éxito escolar.",
+            "Una acción con beneficios a largo plazo que va más allá del rendimiento inmediato.",
+            "Una forma de mantener a los estudiantes ocupados durante el verano sin un propósito educativo claro.",
+            "Una actividad que requiere una planificación cuidadosa para evitar resultados negativos."
+          ],
+          "answer": "Una acción con beneficios a largo plazo que va más allá del rendimiento inmediato.",
+          "explanation": "La frase 'inversión estratégica' sugiere que la lectura de verano no es solo una solución temporal, sino que tiene un valor duradero ('desarrollo académico y personal') y produce rendimientos significativos a lo largo del tiempo, como se desprende de la idea de 'aprendizaje continuo a lo largo de la vida' mencionada al final del pasaje."
+        }
+      ]
+    },
+    {
+      "topic": "renewable wind and solar energy in Texas",
+      "passage": "Texas, un estado conocido por su vasta extensión territorial y su robusta economía, se ha posicionado como un líder indiscutible en la generación de energía renovable, particularmente a través de la eólica y la solar. La geografía del estado, con sus extensas llanuras en el oeste y su abundante sol en gran parte del territorio, ofrece condiciones ideales para la instalación de parques eólicos y solares a gran escala.\n\nLa energía eólica ha experimentado un crecimiento exponencial en Texas durante las últimas dos décadas. La región de West Texas, en particular, se ha convertido en un epicentro de la producción eólica, beneficiándose de los fuertes y constantes vientos que atraviesan la zona. Los avances tecnológicos en el diseño de turbinas, haciéndolas más eficientes y capaces de operar en una gama más amplia de condiciones de viento, han sido un factor clave. Además, las políticas de incentivos y la inversión privada han impulsado la construcción de parques eólicos cada vez más grandes, contribuyendo significativamente al suministro energético del estado y reduciendo su dependencia de los combustibles fósiles.\n\nParalelamente, la energía solar está ganando terreno rápidamente. Si bien históricamente Texas ha sido un jugador menor en comparación con otros estados en energía solar, la caída de los costos de los paneles solares y las crecientes preocupaciones ambientales han catalizado su desarrollo. El sur y el oeste de Texas, con su alta radiación solar, son particularmente propicios para la energía fotovoltaica. Se están implementando proyectos tanto a gran escala, con vastos campos de paneles, como a nivel residencial y comercial, democratizando el acceso a la generación de energía limpia.\n\nLa integración de estas dos fuentes de energía renovable presenta desafíos, especialmente en lo que respecta a la intermitencia inherente de la generación eólica y solar. La disponibilidad de viento y sol varía, lo que requiere soluciones de almacenamiento de energía y una red eléctrica robusta y flexible. Texas está invirtiendo en tecnologías de almacenamiento, como baterías a gran escala, y modernizando su infraestructura de transmisión para gestionar estas fluctuaciones y asegurar un suministro eléctrico estable. La visión a largo plazo del estado es consolidarse como un modelo de transición energética, demostrando que es posible un crecimiento económico sostenido de la mano de la sostenibilidad ambiental.",
+      "questions": [
+        {
+          "question": "¿Cuál es la idea principal del texto?",
+          "type": "main idea",
+          "options": [
+            "El estado de Texas está aprovechando sus recursos naturales para liderar la generación de energía renovable, especialmente eólica y solar, a pesar de los retos inherentes.",
+            "Texas se enfrenta a importantes desafíos para integrar la energía eólica y solar en su red eléctrica.",
+            "La energía solar está superando a la energía eólica en Texas debido a la disminución de costos y la creciente conciencia ambiental.",
+            "Las políticas de incentivos en Texas han sido el único factor determinante en el crecimiento de las energías renovables."
+          ],
+          "answer": "El estado de Texas está aprovechando sus recursos naturales para liderar la generación de energía renovable, especialmente eólica y solar, a pesar de los retos inherentes.",
+          "explanation": "La respuesta correcta resume la idea central del texto, que aborda el liderazgo de Texas en energía eólica y solar, destacando los recursos naturales del estado y reconociendo los desafíos de integración y almacenamiento, así como las inversiones en curso. Las otras opciones presentan detalles específicos o interpretaciones parciales que no abarcan la totalidad del mensaje principal."
+        },
+        {
+          "question": "¿Qué se puede inferir acerca de la red eléctrica de Texas, basándose en el texto?",
+          "type": "inference",
+          "options": [
+            "La red eléctrica de Texas es completamente autosuficiente y no depende de fuentes externas de energía.",
+            "La red eléctrica de Texas está obsoleta y no ha sido actualizada en las últimas décadas.",
+            "La infraestructura de transmisión de Texas necesita modernización para manejar la variabilidad de las fuentes renovables.",
+            "Las baterías a gran escala son la única solución tecnológica que se está implementando para el almacenamiento de energía."
+          ],
+          "answer": "La infraestructura de transmisión de Texas necesita modernización para manejar la variabilidad de las fuentes renovables.",
+          "explanation": "El texto menciona que \"requiere soluciones de almacenamiento de energía y una red eléctrica robusta y flexible\" y que \"Texas está invirtiendo en [...] modernizando su infraestructura de transmisión para gestionar estas fluctuaciones\". Esto permite inferir que la red actual necesita mejoras para adaptarse a la intermitencia de las energías renovables."
+        },
+        {
+          "question": "Según el texto, ¿cuál fue un factor clave para el crecimiento exponencial de la energía eólica en Texas?",
+          "type": "supporting evidence",
+          "options": [
+            "Los avances tecnológicos en el diseño de turbinas eólicas y las políticas de incentivos.",
+            "La disminución de los costos de los paneles solares.",
+            "La geografía del oeste de Texas con extensas llanuras.",
+            "La alta radiación solar en el sur del estado."
+          ],
+          "answer": "Los avances tecnológicos en el diseño de turbinas eólicas y las políticas de incentivos.",
+          "explanation": "El segundo párrafo afirma explícitamente que \"Los avances tecnológicos en el diseño de turbinas, haciéndolas más eficientes [...] han sido un factor clave. Además, las políticas de incentivos y la inversión privada han impulsado la construcción de parques eólicos\". Las otras opciones se refieren a la energía solar o a condiciones geográficas generales, no a factores específicos del crecimiento eólico mencionados en ese párrafo."
+        },
+        {
+          "question": "El autor menciona la \"intermitencia inherente de la generación eólica y solar\" para explicar:",
+          "type": "interpretation",
+          "options": [
+            "La razón por la cual los costos de la energía renovable siguen siendo elevados en comparación con los combustibles fósiles.",
+            "Por qué la energía solar está ganando terreno más rápidamente que la eólica.",
+            "La principal razón por la que Texas no ha adoptado completamente las energías renovables.",
+            "Un desafío significativo que requiere soluciones tecnológicas y de infraestructura para la integración de estas energías."
+          ],
+          "answer": "Un desafío significativo que requiere soluciones tecnológicas y de infraestructura para la integración de estas energías.",
+          "explanation": "Al introducir el concepto de \"intermitencia\", el texto lo relaciona inmediatamente con la necesidad de \"soluciones de almacenamiento de energía y una red eléctrica robusta y flexible\" y las inversiones en \"modernización\" y \"baterías a gran escala\". Esto demuestra que la intermitencia es presentada como un desafío que impulsa la necesidad de ciertas soluciones, y no como una razón para la lentitud en la adopción o para costos elevados."
+        },
+        {
+          "question": "¿Cuál es el propósito principal del texto?",
+          "type": "author's purpose",
+          "options": [
+            "Informar sobre el liderazgo de Texas en energía eólica y solar, destacando sus recursos, avances y desafíos.",
+            "Criticar la dependencia de Texas de los combustibles fósiles.",
+            "Promover la inversión en tecnologías de almacenamiento de energía en el estado.",
+            "Comparar la eficiencia de las turbinas eólicas con la de los paneles solares."
+          ],
+          "answer": "Informar sobre el liderazgo de Texas en energía eólica y solar, destacando sus recursos, avances y desafíos.",
+          "explanation": "El texto presenta de manera objetiva la situación de Texas en cuanto a energía eólica y solar, describiendo sus ventajas geográficas, el crecimiento de ambas industrias, los avances tecnológicos y las políticas, así como los retos de integración. No busca criticar, promover una inversión específica ni realizar una comparación técnica detallada, sino ofrecer una visión general informativa del tema."
+        }
+      ]
+    }
+  ],
+  "oral": [
+    {
+      "type": "conversation",
+      "topic": "a father worried that his daughter has too much homework",
+      "task": {
+        "instructions": "Escucha las cuatro intervenciones de la otra persona que se leerán en voz alta una a una, sin aparecer en la pantalla.\nDespués de cada pitido, tienes veinte segundos para responder en voz alta como en una conversación real.\nSaluda a la otra persona y dirígete a ella por su nombre usando su título correspondiente.\nLa conversación trata sobre un padre preocupado por la cantidad de tareas asignadas a su hija.",
+        "instructions_english": "Listen to the other person's four turns, which will be read aloud one at a time and do not appear on screen.\nAfter each beep, you have twenty seconds to answer aloud as in a real conversation.\nGreet the other person and address them by name using their appropriate title.\nThe conversation is about a father worried about the amount of homework assigned to his daughter.",
+        "heading": "Conversación",
+        "heading_english": "Conversation",
+        "content": "Escenario: Te encuentras con el Sr. Roberto Morales, padre de una de tus alumnas, en la entrada de la escuela y hablas con él sobre sus preocupaciones.\n\nTurno 1: Maestra, necesito hablar con usted porque mi hija Sofia llega todas las noches llorando porque tiene demasiada tarea y no le queda tiempo para descansar.\nTurno 2: Entiendo que la práctica es importante, pero no creo que sea pedagógicamente justificable pasar tres horas en casa después de una jornada escolar completa.\nTurno 3: Me preocupa que tanto estrés académico afecte negativamente su salud mental y su entusiasmo por aprender. ¿Podría haber una alternativa?\nTurno 4: Le agradezco mucho su disposición para escuchar y revisar este asunto. Buenas tardes.",
+        "content_english": "Scenario: You run into Mr. Roberto Morales, the father of one of your students, at the school entrance and speak with him about his concerns.\n\nTurn 1: Teacher, I need to talk to you because my daughter Sofia comes home crying every night because she has too much homework and no time left to rest.\nTurn 2: I understand that practice is important, but I don't think it is pedagogically justifiable to spend three hours at home after a full school day.\nTurn 3: I am worried that so much academic stress will negatively affect her mental health and enthusiasm for learning. Could there be an alternative?\nTurn 4: Thank you very much for your willingness to listen and review this matter. Good afternoon.",
+        "spanish": "Escucha las cuatro intervenciones de la otra persona que se leerán en voz alta una a una, sin aparecer en la pantalla.\nDespués de cada pitido, tienes veinte segundos para responder en voz alta como en una conversación real.\nSaluda a la otra persona y dirígete a ella por su nombre usando su título correspondiente.\nLa conversación trata sobre un padre preocupado por la cantidad de tareas asignadas a su hija.\n\nConversación\nEscenario: Te encuentras con el Sr. Roberto Morales, padre de una de tus alumnas, en la entrada de la escuela y hablas con él sobre sus preocupaciones.\n\nTurno 1: Maestra, necesito hablar con usted porque mi hija Sofia llega todas las noches llorando porque tiene demasiada tarea y no le queda tiempo para descansar.\nTurno 2: Entiendo que la práctica es importante, pero no creo que sea pedagógicamente justificable pasar tres horas en casa después de una jornada escolar completa.\nTurno 3: Me preocupa que tanto estrés académico afecte negativamente su salud mental y su entusiasmo por aprender. ¿Podría haber una alternativa?\nTurno 4: Le agradezco mucho su disposición para escuchar y revisar este asunto. Buenas tardes.",
+        "english": "Listen to the other person's four turns, which will be read aloud one at a time and do not appear on screen.\nAfter each beep, you have twenty seconds to answer aloud as in a real conversation.\nGreet the other person and address them by name using their appropriate title.\nThe conversation is about a father worried about the amount of homework assigned to his daughter.\n\nConversation\nScenario: You run into Mr. Roberto Morales, the father of one of your students, at the school entrance and speak with him about his concerns.\n\nTurn 1: Teacher, I need to talk to you because my daughter Sofia comes home crying every night because she has too much homework and no time left to rest.\nTurn 2: I understand that practice is important, but I don't think it is pedagogically justifiable to spend three hours at home after a full school day.\nTurn 3: I am worried that so much academic stress will negatively affect her mental health and enthusiasm for learning. Could there be an alternative?\nTurn 4: Thank you very much for your willingness to listen and review this matter. Good afternoon."
+      },
+      "turns": [
+        "Maestra, necesito hablar con usted porque mi hija Sofia llega todas las noches llorando porque tiene demasiada tarea y no le queda tiempo para descansar.",
+        "Entiendo que la práctica es importante, pero no creo que sea pedagógicamente justificable pasar tres horas en casa después de una jornada escolar completa.",
+        "Me preocupa que tanto estrés académico afecte negativamente su salud mental y su entusiasmo por aprender. ¿Podría haber una alternativa?",
+        "Le agradezco mucho su disposición para escuchar y revisar este asunto. Buenas tardes."
+      ],
+      "turns_english": [
+        "Teacher, I need to talk to you because my daughter Sofia comes home crying every night because she has too much homework and no time left to rest.",
+        "I understand that practice is important, but I don't think it is pedagogically justifiable to spend three hours at home after a full school day.",
+        "I am worried that so much academic stress will negatively affect her mental health and enthusiasm for learning. Could there be an alternative?",
+        "Thank you very much for your willingness to listen and review this matter. Good afternoon."
+      ],
+      "shown": "Escenario: Te encuentras con el Sr. Roberto Morales, padre de una de tus alumnas, en la entrada de la escuela y hablas con él sobre sus preocupaciones.",
+      "shown_english": "Scenario: You run into Mr. Roberto Morales, the father of one of your students, at the school entrance and speak with him about his concerns."
+    },
+    {
+      "type": "qa",
+      "topic": "the student's idea for monthly family math nights",
+      "task": {
+        "instructions": "Grabe una sola respuesta que aborde ambas preguntas de manera detallada.\nComience su intervención saludando a la Dra. Elena Morales y dirigiéndose a ella por su nombre.\nHable durante aproximadamente 60 segundos por pregunta, utilizando vocabulario profesional de nivel B2 y un tono persuasivo.",
+        "instructions_english": "Record a single response that addresses both questions in detail.\nBegin your response by greeting Dr. Elena Morales and addressing her by name.\nSpeak for approximately 60 seconds per question, using professional B2-level vocabulary and a persuasive tone.",
+        "heading": "Escenario y Preguntas",
+        "heading_english": "Scenario and Questions",
+        "content": "Escenario: Durante una reunión de planificación curricular, la directora, la Dra. Elena Morales, le pide su propuesta institucional para implementar noches mensuales de matemáticas para las familias con el fin de fortalecer la colaboración comunitaria.\n\nPregunta 1: ¿Qué estrategias metodológicas específicas y recursos didácticos implementaría en estas sesiones para garantizar que las familias comprendan el currículo matemático actual y puedan aplicarlos eficazmente en el hogar?\n\nPregunta 2: Desde una perspectiva pedagógica a largo plazo, ¿cómo justificaría la inversión de recursos y tiempo institucional en este programa para mejorar el rendimiento académico y la equidad educativa en nuestra comunidad escolar?",
+        "content_english": "Scenario: During a curriculum planning meeting, the principal, Dr. Elena Morales, asks for your institutional proposal to implement monthly family math nights in order to strengthen community collaboration.\n\nPregunta 1: What specific methodological strategies and instructional resources would you implement in these sessions to ensure that families understand the current math curriculum and can apply them effectively at home?\n\nPregunta 2: From a long-term pedagogical perspective, how would you justify the investment of institutional resources and time in this program to improve academic achievement and educational equity in our school community?",
+        "spanish": "Grabe una sola respuesta que aborde ambas preguntas de manera detallada.\nComience su intervención saludando a la Dra. Elena Morales y dirigiéndose a ella por su nombre.\nHable durante aproximadamente 60 segundos por pregunta, utilizando vocabulario profesional de nivel B2 y un tono persuasivo.\n\nEscenario y Preguntas\nEscenario: Durante una reunión de planificación curricular, la directora, la Dra. Elena Morales, le pide su propuesta institucional para implementar noches mensuales de matemáticas para las familias con el fin de fortalecer la colaboración comunitaria.\n\nPregunta 1: ¿Qué estrategias metodológicas específicas y recursos didácticos implementaría en estas sesiones para garantizar que las familias comprendan el currículo matemático actual y puedan aplicarlos eficazmente en el hogar?\n\nPregunta 2: Desde una perspectiva pedagógica a largo plazo, ¿cómo justificaría la inversión de recursos y tiempo institucional en este programa para mejorar el rendimiento académico y la equidad educativa en nuestra comunidad escolar?",
+        "english": "Record a single response that addresses both questions in detail.\nBegin your response by greeting Dr. Elena Morales and addressing her by name.\nSpeak for approximately 60 seconds per question, using professional B2-level vocabulary and a persuasive tone.\n\nScenario and Questions\nScenario: During a curriculum planning meeting, the principal, Dr. Elena Morales, asks for your institutional proposal to implement monthly family math nights in order to strengthen community collaboration.\n\nPregunta 1: What specific methodological strategies and instructional resources would you implement in these sessions to ensure that families understand the current math curriculum and can apply them effectively at home?\n\nPregunta 2: From a long-term pedagogical perspective, how would you justify the investment of institutional resources and time in this program to improve academic achievement and educational equity in our school community?"
+      },
+      "questions": [
+        "¿Qué estrategias metodológicas específicas y recursos didácticos implementaría en estas sesiones para garantizar que las familias comprendan el currículo matemático actual y puedan aplicarlos eficazmente en el hogar?",
+        "Desde una perspectiva pedagógica a largo plazo, ¿cómo justificaría la inversión de recursos y tiempo institucional en este programa para mejorar el rendimiento académico y la equidad educativa en nuestra comunidad escolar?"
+      ],
+      "questions_english": [],
+      "shown": "Escenario: Durante una reunión de planificación curricular, la directora, la Dra. Elena Morales, le pide su propuesta institucional para implementar noches mensuales de matemáticas para las familias con el fin de fortalecer la colaboración comunitaria.",
+      "shown_english": "Scenario: During a curriculum planning meeting, the principal, Dr. Elena Morales, asks for your institutional proposal to implement monthly family math nights in order to strengthen community collaboration.\n\nPregunta 1: What specific methodological strategies and instructional resources would you implement in these sessions to ensure that families understand the current math curriculum and can apply them effectively at home?\n\nPregunta 2: From a long-term pedagogical perspective, how would you justify the investment of institutional resources and time in this program to improve academic achievement and educational equity in our school community?"
+    },
+    {
+      "type": "presentation",
+      "topic": "2nd grade, health: healthy eating and the food groups",
+      "task": {
+        "instructions": "Presente a su clase de segundo grado una breve charla sobre la alimentación saludable y los grupos de alimentos.\nIntroduzca el tema de manera atractiva para los niños.\nExplique dos o tres ideas importantes sobre los nutrientes que aportan energía.\nProporcione un ejemplo práctico de un plato balanceado.\nConecte el tema con la vida diaria de sus estudiantes en el comedor escolar.\nUtilice vocabulario académico apropiado como frutas, verduras, proteínas y cereales.\nTermine con una breve conclusión que motive a los alumnos a comer mejor.",
+        "instructions_english": "Present a short talk to your second-grade class about healthy eating and the food groups.\nIntroduce the topic in an engaging way for children.\nExplain two or three important ideas about nutrients that provide energy.\nProvide a practical example of a balanced plate.\nConnect the topic to your students' daily lives in the school cafeteria.\nUse appropriate academic vocabulary such as fruits, vegetables, proteins, and grains.\nEnd with a brief conclusion that motivates students to eat better.",
+        "heading": "Presentación",
+        "heading_english": "Presentation",
+        "content": "Grado: Segundo grado\nTema: La alimentación saludable y los grupos de alimentos.\nInformación de apoyo:\n- Los cinco grupos principales son frutas, verduras, granos, proteínas y lácteos.\n- Cada grupo proporciona nutrientes esenciales para crecer fuertes y tener energía para aprender.\n- Un plato saludable debe incluir una variedad de colores y porciones equilibradas.",
+        "content_english": "Grade: Second grade\nTopic: Healthy eating and the food groups.\nSupporting information:\n- The five main groups are fruits, vegetables, grains, proteins, and dairy.\n- Each group provides essential nutrients to grow strong and have energy to learn.\n- A healthy plate should include a variety of colors and balanced portions.",
+        "spanish": "Presente a su clase de segundo grado una breve charla sobre la alimentación saludable y los grupos de alimentos.\nIntroduzca el tema de manera atractiva para los niños.\nExplique dos o tres ideas importantes sobre los nutrientes que aportan energía.\nProporcione un ejemplo práctico de un plato balanceado.\nConecte el tema con la vida diaria de sus estudiantes en el comedor escolar.\nUtilice vocabulario académico apropiado como frutas, verduras, proteínas y cereales.\nTermine con una breve conclusión que motive a los alumnos a comer mejor.\n\nPresentación\nGrado: Segundo grado\nTema: La alimentación saludable y los grupos de alimentos.\nInformación de apoyo:\n- Los cinco grupos principales son frutas, verduras, granos, proteínas y lácteos.\n- Cada grupo proporciona nutrientes esenciales para crecer fuertes y tener energía para aprender.\n- Un plato saludable debe incluir una variedad de colores y porciones equilibradas.",
+        "english": "Present a short talk to your second-grade class about healthy eating and the food groups.\nIntroduce the topic in an engaging way for children.\nExplain two or three important ideas about nutrients that provide energy.\nProvide a practical example of a balanced plate.\nConnect the topic to your students' daily lives in the school cafeteria.\nUse appropriate academic vocabulary such as fruits, vegetables, proteins, and grains.\nEnd with a brief conclusion that motivates students to eat better.\n\nPresentation\nGrade: Second grade\nTopic: Healthy eating and the food groups.\nSupporting information:\n- The five main groups are fruits, vegetables, grains, proteins, and dairy.\n- Each group provides essential nutrients to grow strong and have energy to learn.\n- A healthy plate should include a variety of colors and balanced portions."
+      }
+    },
+    {
+      "type": "situation",
+      "topic": "scheduling recess before lunch or after lunch",
+      "task": {
+        "instructions": "Responda a la Dra. Elena Castillo, directora de la escuela, en una presentación de 2 minutos sobre el horario del recreo y el almuerzo.\nSalude a la Dra. Castillo por su nombre al comenzar.\nIndique claramente su recomendación entre tener el recreo antes del almuerzo o después del almuerzo.\nProporcione al menos dos razones convincentes para apoyar su elección.\nExplique cómo esta decisión beneficia el bienestar y el aprendizaje de los estudiantes.\nDiscuta las consecuencias prácticas de su propuesta para la organización diaria de la escuela.",
+        "instructions_english": "Respond to Dr. Elena Castillo, the school principal, in a 2-minute presentation regarding the recess and lunch schedule.\nGreet Dr. Castillo by name at the beginning.\nClearly state your recommendation between having recess before lunch or after lunch.\nProvide at least two convincing reasons to support your choice.\nExplain how this decision benefits student wellbeing and learning.\nDiscuss the practical consequences of your proposal for the daily organization of the school.",
+        "heading": "Situación",
+        "heading_english": "Situation",
+        "content": "La escuela primaria está evaluando una modificación en el horario diario para mejorar el aprovechamiento académico y la conducta de los alumnos después del mediodía.\nActualmente se debate si el recreo debe programarse antes del almuerzo para reducir el desperdicio de comida y calmar a los niños, o si debe mantenerse después del almuerzo para permitir la digestión y el juego libre.\nLa Dra. Elena Castillo, directora de la Escuela Primaria San Lucas, le ha pedido a usted que evalúe ambas opciones desde su perspectiva como docente bilingüe.\nPrepare su recomendación profesional para la directora y preséntela durante la próxima junta de facultad.",
+        "content_english": "The elementary school is evaluating a change in the daily schedule to improve academic achievement and student behavior after midday.\nThere is currently a debate over whether recess should be scheduled before lunch to reduce food waste and calm the children down, or if it should be kept after lunch to allow for digestion and free play.\nDr. Elena Castillo, principal of San Lucas Elementary School, has asked you to evaluate both options from your perspective as a bilingual teacher.\nPrepare your professional recommendation for the principal and present it during the next faculty meeting.",
+        "spanish": "Responda a la Dra. Elena Castillo, directora de la escuela, en una presentación de 2 minutos sobre el horario del recreo y el almuerzo.\nSalude a la Dra. Castillo por su nombre al comenzar.\nIndique claramente su recomendación entre tener el recreo antes del almuerzo o después del almuerzo.\nProporcione al menos dos razones convincentes para apoyar su elección.\nExplique cómo esta decisión beneficia el bienestar y el aprendizaje de los estudiantes.\nDiscuta las consecuencias prácticas de su propuesta para la organización diaria de la escuela.\n\nSituación\nLa escuela primaria está evaluando una modificación en el horario diario para mejorar el aprovechamiento académico y la conducta de los alumnos después del mediodía.\nActualmente se debate si el recreo debe programarse antes del almuerzo para reducir el desperdicio de comida y calmar a los niños, o si debe mantenerse después del almuerzo para permitir la digestión y el juego libre.\nLa Dra. Elena Castillo, directora de la Escuela Primaria San Lucas, le ha pedido a usted que evalúe ambas opciones desde su perspectiva como docente bilingüe.\nPrepare su recomendación profesional para la directora y preséntela durante la próxima junta de facultad.",
+        "english": "Respond to Dr. Elena Castillo, the school principal, in a 2-minute presentation regarding the recess and lunch schedule.\nGreet Dr. Castillo by name at the beginning.\nClearly state your recommendation between having recess before lunch or after lunch.\nProvide at least two convincing reasons to support your choice.\nExplain how this decision benefits student wellbeing and learning.\nDiscuss the practical consequences of your proposal for the daily organization of the school.\n\nSituation\nThe elementary school is evaluating a change in the daily schedule to improve academic achievement and student behavior after midday.\nThere is currently a debate over whether recess should be scheduled before lunch to reduce food waste and calm the children down, or if it should be kept after lunch to allow for digestion and free play.\nDr. Elena Castillo, principal of San Lucas Elementary School, has asked you to evaluate both options from your perspective as a bilingual teacher.\nPrepare your professional recommendation for the principal and present it during the next faculty meeting."
+      }
+    }
+  ],
+  "writing": [
+    {
+      "type": "correspondence",
+      "topic": "a colleague asking to share resources for teaching fractions in Spanish",
+      "task": {
+        "instructions": "Escribe una respuesta formal en español dirigida a la maestra de cuarto grado.\nUsa un saludo formal apropiado que termine con dos puntos.\nResponde a cada una de sus preguntas sobre la enseñanza de las fracciones y la integración de la pedagogía constructivista en el programa bilingüe.\nIncluye una despedida formal y firma con tu nombre y cargo.",
+        "instructions_english": "Write a formal response in Spanish addressed to the fourth-grade teacher.\nUse an appropriate formal greeting ending in a colon.\nAnswer each of her questions regarding teaching fractions and integrating constructivist pedagogy in the bilingual program.\nInclude a formal closing and sign with your name and title.",
+        "heading": "Memorándum de la Sra. Elena Cárdenas (maestra de cuarto grado)",
+        "heading_english": "Memorandum from Mrs. Elena Cárdenas (fourth-grade teacher)",
+        "content": "A: Maestra de tercer grado\nDe: Sra. Elena Cárdenas\nFecha: 12 de abril de 2024\nAsunto: Recursos didácticos para fracciones\n\nEstimada maestra de tercer grado:\n\nEspero que te encuentres muy bien en tu aula. Como sabes, en cuarto grado estamos profundizando en los conceptos abstractos de las fracciones y su representación equivalente, pero he notado que muchos estudiantes llegan con lagunas conceptuales sobre cómo aplicar esto en problemas de la vida real.\n\nMe gustaría saber qué estrategias metodológicas y materiales concretos utilizas para que los alumnos de tercer grado comprendan la noción de parte y todo antes de pasar al simbolismo numérico.\n\nAsimismo, quisiera preguntarte si consideras que el enfoque bilingüe simultáneo facilita la transición de la terminología matemática en español o si prefieres introducir los términos académicos de manera secuencial.\n\nFinalmente, me pregunto si estarías dispuesta a compartir tus planeaciones didácticas de esta unidad para coordinar nuestros esfuerzos pedagógicos este semestre.\n\nAtentamente,\n\nSra. Elena Cárdenas\nMaestra de cuarto grado",
+        "content_english": "To: Third-grade teacher\nFrom: Mrs. Elena Cárdenas\nDate: April 12, 2024\nSubject: Didactic resources for fractions\n\nDear third-grade teacher:\n\nI hope you are doing very well in your classroom. As you know, in fourth grade we are delving into the abstract concepts of fractions and their equivalent representation, but I have noticed that many students arrive with conceptual gaps on how to apply this in real-life problems.\n\nI would like to know what methodological strategies and concrete materials you use so that third-grade students understand the notion of part and whole before moving on to numerical symbolism.\n\nLikewise, I would like to ask you if you consider that the simultaneous bilingual approach facilitates the transition of mathematical terminology in Spanish or if you prefer to introduce academic terms sequentially.\n\nFinally, I wonder if you would be willing to share your lesson plans for this unit to coordinate our pedagogical efforts this semester.\n\nSincerely,\n\nMrs. Elena Cárdenas\nFourth-grade teacher",
+        "spanish": "Escribe una respuesta formal en español dirigida a la maestra de cuarto grado.\nUsa un saludo formal apropiado que termine con dos puntos.\nResponde a cada una de sus preguntas sobre la enseñanza de las fracciones y la integración de la pedagogía constructivista en el programa bilingüe.\nIncluye una despedida formal y firma con tu nombre y cargo.\n\nMemorándum de la Sra. Elena Cárdenas (maestra de cuarto grado)\nA: Maestra de tercer grado\nDe: Sra. Elena Cárdenas\nFecha: 12 de abril de 2024\nAsunto: Recursos didácticos para fracciones\n\nEstimada maestra de tercer grado:\n\nEspero que te encuentres muy bien en tu aula. Como sabes, en cuarto grado estamos profundizando en los conceptos abstractos de las fracciones y su representación equivalente, pero he notado que muchos estudiantes llegan con lagunas conceptuales sobre cómo aplicar esto en problemas de la vida real.\n\nMe gustaría saber qué estrategias metodológicas y materiales concretos utilizas para que los alumnos de tercer grado comprendan la noción de parte y todo antes de pasar al simbolismo numérico.\n\nAsimismo, quisiera preguntarte si consideras que el enfoque bilingüe simultáneo facilita la transición de la terminología matemática en español o si prefieres introducir los términos académicos de manera secuencial.\n\nFinalmente, me pregunto si estarías dispuesta a compartir tus planeaciones didácticas de esta unidad para coordinar nuestros esfuerzos pedagógicos este semestre.\n\nAtentamente,\n\nSra. Elena Cárdenas\nMaestra de cuarto grado",
+        "english": "Write a formal response in Spanish addressed to the fourth-grade teacher.\nUse an appropriate formal greeting ending in a colon.\nAnswer each of her questions regarding teaching fractions and integrating constructivist pedagogy in the bilingual program.\nInclude a formal closing and sign with your name and title.\n\nMemorandum from Mrs. Elena Cárdenas (fourth-grade teacher)\nTo: Third-grade teacher\nFrom: Mrs. Elena Cárdenas\nDate: April 12, 2024\nSubject: Didactic resources for fractions\n\nDear third-grade teacher:\n\nI hope you are doing very well in your classroom. As you know, in fourth grade we are delving into the abstract concepts of fractions and their equivalent representation, but I have noticed that many students arrive with conceptual gaps on how to apply this in real-life problems.\n\nI would like to know what methodological strategies and concrete materials you use so that third-grade students understand the notion of part and whole before moving on to numerical symbolism.\n\nLikewise, I would like to ask you if you consider that the simultaneous bilingual approach facilitates the transition of mathematical terminology in Spanish or if you prefer to introduce academic terms sequentially.\n\nFinally, I wonder if you would be willing to share your lesson plans for this unit to coordinate our pedagogical efforts this semester.\n\nSincerely,\n\nMrs. Elena Cárdenas\nFourth-grade teacher"
+      }
+    },
+    {
+      "type": "lesson_plan",
+      "topic": "3rd grade, language arts: identifying the main idea of a text",
+      "task": {
+        "instructions": "Escriba un plan de clase detallado en español para un grupo de quinto grado.\nSu plan de clase debe abordar una política educativa o estrategia compleja relacionada con la alfabetización crítica.\nIncluya obligatoriamente las siguientes cinco categorías: Grado escolar, Vocabulario, Materiales, Procedimientos y Evaluación.\nAsegúrese de que los procedimientos detallen los pasos pedagógicos para enseñar a identificar la idea principal y que la evaluación mida de manera efectiva el logro del objetivo de aprendizaje.",
+        "instructions_english": "Write a detailed lesson plan in Spanish for a fifth-grade group.\nYour lesson plan must address a complex educational policy or strategy related to critical literacy.\nYou must include the following five categories: Grade level, Vocabulary, Materials, Procedures, and Evaluation.\nMake sure the procedures detail the pedagogical steps for teaching how to identify the main idea and that the evaluation effectively measures the achievement of the learning objective.",
+        "heading": "Plan de clase",
+        "heading_english": "Lesson plan",
+        "content": "Grado: 5.o grado\nMateria: Artes del Lenguaje y Lectura en Español (TEKS §128.7)\nTEKS: TEKS §128.7 - Artes del Lenguaje y Lectura, 5.o grado\nTema: La implementación institucional de estrategias de lectura crítica para analizar textos informativos complejos y evaluar políticas públicas sobre el acceso a la información.\nObjetivo: Los estudiantes analizarán la estructura de un texto informativo complejo para sintetizar y articular la idea principal de manera coherente, utilizando vocabulario académico avanzado y respaldando su argumento con evidencia textual.",
+        "content_english": "Grade: 5th grade\nSubject: Spanish Language Arts and Reading (TEKS §128.7)\nTEKS: TEKS §128.7 - Spanish Language Arts and Reading, 5th grade\nTopic: The institutional implementation of critical reading strategies to analyze complex informational texts and evaluate public policies regarding access to information.\nObjective: Students will analyze the structure of a complex informational text to synthesize and articulate the main idea coherently, using advanced academic vocabulary and supporting their argument with textual evidence.",
+        "spanish": "Escriba un plan de clase detallado en español para un grupo de quinto grado.\nSu plan de clase debe abordar una política educativa o estrategia compleja relacionada con la alfabetización crítica.\nIncluya obligatoriamente las siguientes cinco categorías: Grado escolar, Vocabulario, Materiales, Procedimientos y Evaluación.\nAsegúrese de que los procedimientos detallen los pasos pedagógicos para enseñar a identificar la idea principal y que la evaluación mida de manera efectiva el logro del objetivo de aprendizaje.\n\nPlan de clase\nGrado: 5.o grado\nMateria: Artes del Lenguaje y Lectura en Español (TEKS §128.7)\nTEKS: TEKS §128.7 - Artes del Lenguaje y Lectura, 5.o grado\nTema: La implementación institucional de estrategias de lectura crítica para analizar textos informativos complejos y evaluar políticas públicas sobre el acceso a la información.\nObjetivo: Los estudiantes analizarán la estructura de un texto informativo complejo para sintetizar y articular la idea principal de manera coherente, utilizando vocabulario académico avanzado y respaldando su argumento con evidencia textual.",
+        "english": "Write a detailed lesson plan in Spanish for a fifth-grade group.\nYour lesson plan must address a complex educational policy or strategy related to critical literacy.\nYou must include the following five categories: Grade level, Vocabulary, Materials, Procedures, and Evaluation.\nMake sure the procedures detail the pedagogical steps for teaching how to identify the main idea and that the evaluation effectively measures the achievement of the learning objective.\n\nLesson plan\nGrade: 5th grade\nSubject: Spanish Language Arts and Reading (TEKS §128.7)\nTEKS: TEKS §128.7 - Spanish Language Arts and Reading, 5th grade\nTopic: The institutional implementation of critical reading strategies to analyze complex informational texts and evaluate public policies regarding access to information.\nObjective: Students will analyze the structure of a complex informational text to synthesize and articulate the main idea coherently, using advanced academic vocabulary and supporting their argument with textual evidence."
+      }
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+{
+  "id": "practice_2",
+  "kind": "practice",
+  "level": "B2",
+  "listening": [
+    {
+      "level": "B2",
+      "selection_type": "dialogue",
+      "title": "Seleccion de libros bilingues",
+      "speakers": [
+        {
+          "name": "Maestra Sofia Rodriguez",
+          "role": "Maestra de educacion bilingue"
+        },
+        {
+          "name": "Bibliotecario Mateo Gomez",
+          "role": "Bibliotecario escolar"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Maestra Sofia Rodriguez",
+          "text": "Hola Mateo, necesito revisar el catalogo de literatura infantil en espanol antes de que empiece el programa de doble inmersion el proximo mes."
+        },
+        {
+          "speaker": "Bibliotecario Mateo Gomez",
+          "text": "Hola Sofia, con mucho gusto. Ya separe varias cajas con novedades editoriales que llegaron de Mexico y Espana para nuestra primaria."
+        },
+        {
+          "speaker": "Maestra Sofia Rodriguez",
+          "text": "Excelente, porque dudo que los libros tradicionales mantengan el interes de los alumnos de cuarto ano que ya dominan ambos idiomas con fluidez."
+        },
+        {
+          "speaker": "Bibliotecario Mateo Gomez",
+          "text": "Tienes toda la razon. Por eso inclui obras que abordan temas contemporaneos y dilemas cotidianos, no solo traducciones de clasicos."
+        },
+        {
+          "speaker": "Maestra Sofia Rodriguez",
+          "text": "Busco especialmente textos que reflejen la identidad cultural de nuestra comunidad aqui en Texas sin caer en estereotipos simplistas."
+        },
+        {
+          "speaker": "Bibliotecario Mateo Gomez",
+          "text": "He seleccionado un par de novelas graficas y poemarios bilingues que exploran la experiencia transnacional de forma muy respetuosa."
+        },
+        {
+          "speaker": "Maestra Sofia Rodriguez",
+          "text": "Me parece perfecto. Ojala incluyeran tambien mas ensayos biograficos sobre figuras latinoamericanas contemporaneas que inspiren a los ninos."
+        },
+        {
+          "speaker": "Bibliotecario Mateo Gomez",
+          "text": "De hecho, hay una coleccion completa sobre cientificos y artistas hispanos que apenas cataloge esta manana."
+        },
+        {
+          "speaker": "Maestra Sofia Rodriguez",
+          "text": "Maravilloso, pasame esa lista de titulos para solicitar la autorizacion de la direccion antes de pedirlos."
+        },
+        {
+          "speaker": "Bibliotecario Mateo Gomez",
+          "text": "Te la envio por correo en este preciso instante para que puedas revisar los codigos y hacer el pedido hoy mismo."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Que tipo de literatura busca especificamente la maestra para sus alumnos de cuarto ano?",
+          "options": [
+            "Textos que reflejen la identidad cultural de la comunidad",
+            "Traducciones de obras clasicas europeas",
+            "Historietas clasicas sin contenido educativo",
+            "Manuales de gramatica avanzada en espanol"
+          ],
+          "answer": "Textos que reflejen la identidad cultural de la comunidad",
+          "explanation": "La maestra menciona que busca especialmente textos que reflejen la identidad cultural de su comunidad en Texas.",
+          "explanation_english": "The teacher mentions that she specifically looks for texts that reflect the cultural identity of her community in Texas."
+        },
+        {
+          "question": "Cual es el contexto principal de la conversacion?",
+          "options": [
+            "La seleccion de libros bilingues para una biblioteca escolar",
+            "La evaluacion de los resultados de comprension lectora",
+            "La organizacion de una feria de ciencias escolares",
+            "La contratacion de nuevos profesores para el programa"
+          ],
+          "answer": "La seleccion de libros bilingues para una biblioteca escolar",
+          "explanation": "La conversacion se centra en revisar catalogos y seleccionar obras literarias para el programa de doble inmersion de la escuela primaria.",
+          "explanation_english": "The conversation focuses on reviewing catalogs and selecting literary works for the elementary school dual language program."
+        },
+        {
+          "question": "Que se puede inferir sobre las obras que el bibliotecario ya tiene separadas?",
+          "options": [
+            "Tratan unicamente sobre la historia colonial de Mexico",
+            "Son demasiado avanzadas para estudiantes de cuarto grado",
+            "Cumplen con las expectativas pedagogicas expresadas por la maestra",
+            "Fueron impresas exclusivamente en los Estados Unidos"
+          ],
+          "answer": "Cumplen con las expectativas pedagogicas expresadas por la maestra",
+          "explanation": "El bibliotecario responde a las preocupaciones de la maestra mostrando que ya ha seleccionado material adecuado que evita estereotipos y aborda temas contemporaneos.",
+          "explanation_english": "The librarian responds to the teacher's concerns by showing that he has already selected appropriate material that avoids stereotypes and addresses contemporary issues."
+        },
+        {
+          "question": "Que actitud muestra la maestra hacia los libros tradicionales?",
+          "options": [
+            "Pide que se compren multiples copias para los grados inferiores",
+            "Considera que son los unicos utiles para desarrollar la fluidez",
+            "Exige que sean retirados inmediatamente de todas las aulas",
+            "Opina que probablemente no lograran captar el interes de sus estudiantes avanzados"
+          ],
+          "answer": "Opina que probablemente no lograran captar el interes de sus estudiantes avanzados",
+          "explanation": "La maestra expresa dudas de que los libros tradicionales mantengan el interes de los alumnos que ya dominan ambos idiomas.",
+          "explanation_english": "The teacher expresses doubts that traditional books will maintain the interest of students who already master both languages."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "a teacher and the librarian choosing bilingual books for the classroom library",
+      "audio": "practice_2_L1.mp3"
+    },
+    {
+      "level": "B2",
+      "selection_type": "narrative",
+      "title": "Nuestra llegada a Houston",
+      "speakers": [
+        {
+          "name": "Sofía Garza",
+          "role": "madre de familia"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Sofía Garza",
+          "text": "Buenos días, maestra. Quería compartir con usted cómo ha sido este proceso de adaptación para nuestra familia desde que dejamos Monterrey el verano pasado. Tomamos la difícil decisión de mudarnos a Houston buscando mejores oportunidades laborales para mi esposo, lo cual implicó dejar atrás toda nuestra red de apoyo familiar. Al principio, el cambio resultó abrumador para mis dos hijos, especialmente para Mateo, quien entraba al tercer grado en esta escuela primaria. Me preocupaba profundamente que no lograra integrarse debido a la barrera del idioma y a la diferencia en las dinámicas escolares. Sin embargo, el programa bilingüe de la escuela ha superado todas nuestras expectativas. Desde el primer día, la maestra de Mateo valoró su español como un activo académico y no como un obstáculo, lo que le devolvió la confianza rápidamente. Aunque extrañamos las tradiciones y la comida de nuestra tierra, ver la sonrisa de mis hijos al regresar de clases me confirma que valió la pena arriesgarnos. Hoy me siento profundamente agradecida con la comunidad escolar, pues nos han recibido con una calidez inmensa, facilitando que este nuevo capítulo en Texas comience con el pie derecho."
+        }
+      ],
+      "questions": [
+        {
+          "question": "¿De qué ciudad se mudó la familia de la hablante?",
+          "options": [
+            "Dallas",
+            "Monterrey",
+            "Houston",
+            "San Antonio"
+          ],
+          "answer": "Monterrey",
+          "explanation": "La hablante menciona directamente al inicio que dejaron la ciudad de Monterrey el verano pasado para mudarse a Houston.",
+          "explanation_english": "The speaker directly mentions at the beginning that they left the city of Monterrey last summer to move to Houston."
+        },
+        {
+          "question": "¿Cuál es el tema principal de este relato?",
+          "options": [
+            "La exitosa adaptación escolar y familiar tras una mudanza internacional",
+            "El proceso de aprendizaje del inglés en una escuela primaria de Texas",
+            "La decisión de regresar a su país de origen por nostalgia familiar",
+            "Las dificultades económicas que enfrentaron al buscar trabajo en Houston"
+          ],
+          "answer": "La exitosa adaptación escolar y familiar tras una mudanza internacional",
+          "explanation": "El relato se centra en narrar todo el proceso de cambio desde Monterrey hasta su exitosa integración en la escuela primaria de Houston.",
+          "explanation_english": "The narrative focuses on recounting the entire process of change from Monterrey to their successful integration into the Houston elementary school."
+        },
+        {
+          "question": "¿Qué se puede inferir sobre la actitud inicial del hijo, Mateo, respecto a la escuela nueva?",
+          "options": [
+            "Estaba muy emocionado por conocer a nuevos amigos angloparlantes",
+            "Prefería asistir a una escuela completamente en inglés para aprender más rápido",
+            "Exigía cambiarse a otra escuela debido a su bajo rendimiento académico",
+            "Su madre temía que tuviera problemas de integración por el idioma y el cambio"
+          ],
+          "answer": "Su madre temía que tuviera problemas de integración por el idioma y el cambio",
+          "explanation": "Se infiere su temor cuando la madre expresa que le preocupaba profundamente que él no lograra integrarse debido a la barrera del idioma.",
+          "explanation_english": "Her fear is inferred when the mother expresses that she was deeply worried he wouldn't manage to integrate due to the language barrier."
+        },
+        {
+          "question": "¿Con qué propósito principal menciona la hablante el trato de la maestra hacia el español del niño?",
+          "options": [
+            "Para ilustrar cómo el programa bilingüe ayudó a que su hijo recuperara la confianza",
+            "Para justificar por qué decidieron no hablar español en casa durante el verano",
+            "Para demostrar que su hijo ya dominaba el idioma inglés antes de llegar a Texas",
+            "Para criticar que en otras escuelas no se valora adecuadamente el idioma inglés"
+          ],
+          "answer": "Para ilustrar cómo el programa bilingüe ayudó a que su hijo recuperara la confianza",
+          "explanation": "La hablante explica que la maestra valoró el español como un activo, lo cual le devolvió rápidamente la confianza al niño en su nuevo entorno escolar.",
+          "explanation_english": "The speaker explains that the teacher valued Spanish as an asset, which quickly restored the child's confidence in his new school environment."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "a parent describing the family's move from Monterrey to Houston and the first weeks of school",
+      "audio": "practice_2_L2.mp3"
+    },
+    {
+      "level": "B2",
+      "selection_type": "informational",
+      "title": "Impacto del tiempo de pantalla en la visión infantil",
+      "speakers": [
+        {
+          "name": "Dra. Elena Morales",
+          "role": "Optometrista pediátrica"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Dra. Elena Morales",
+          "text": "Buenas tardes a todos los padres de familia y colegas de la escuela primaria. Como especialista en salud visual infantil, hoy quiero abordar un tema urgente que afecta directamente el rendimiento académico y el bienestar físico de nuestros estudiantes en el programa bilingüe. Me refiero al incremento alarmante en el uso excesivo de dispositivos digitales y sus consecuencias perjudiciales para la salud ocular de los niños. Cuando los menores pasan horas frente a pantallas de tabletas, computadoras y teléfonos inteligentes, la concentración visual cercana es constante y prolongada. Este hábito provoca que parpadeen con mucha menos frecuencia, lo que deshidrata la superficie ocular y genera el síndrome del ojo seco, además de fatiga visual crónica. Es fundamental que comprendamos que los ojos infantiles aún están en desarrollo y son sumamente vulnerables. La exposición prolongada a la luz azul emitida por estos aparatos no solo altera los patrones naturales del sueño, sino que acelera significativamente la progresión de la miopía en la infancia. A menos que establezcamos límites estrictos en el hogar y en la escuela, veremos un aumento drástico en los problemas de visión de nuestros alumnos. Por ello, recomiendo firmemente implementar la regla veinte veinte veinte: cada veinte minutos, el estudiante debe mirar hacia un objeto situado a veinte pies de distancia durante al menos veinte segundos para relajar los músculos oculares. Asimismo, sugiero prohibir el uso de pantallas al menos dos horas antes de dormir. Si trabajamos juntos, familias y maestros, podremos salvaguardar la salud visual de las futuras generaciones de nuestra comunidad escolar."
+        }
+      ],
+      "questions": [
+        {
+          "question": "¿Qué síntoma físico provoca directamente la disminución del parpadeo según la especialista?",
+          "options": [
+            "La pérdida total e irreversible de la visión central",
+            "El desarrollo prematuro de cataratas en la infancia",
+            "La inflamación severa de los párpados superiores",
+            "El síndrome del ojo seco y la fatiga visual crónica"
+          ],
+          "answer": "El síndrome del ojo seco y la fatiga visual crónica",
+          "explanation": "La ponente señala explícitamente que mirar pantallas con frecuencia reduce el parpadeo, lo cual deshidrata el ojo y genera el síndrome del ojo seco y fatiga visual.",
+          "explanation_english": "The speaker explicitly states that looking at screens frequently reduces blinking, which dehydrates the eye and generates dry eye syndrome and visual fatigue."
+        },
+        {
+          "question": "¿Cuál es el propósito principal de esta presentación dirigida a la comunidad escolar?",
+          "options": [
+            "Promover la compra de lentes especiales con filtro de luz azul para la escuela primaria",
+            "Analizar el impacto negativo de la falta de sueño en las calificaciones de los estudiantes",
+            "Advertir sobre los daños del uso excesivo de pantallas en la vista infantil y proponer soluciones",
+            "Explicar los beneficios pedagógicos del uso de tabletas digitales en el programa bilingüe"
+          ],
+          "answer": "Advertir sobre los daños del uso excesivo de pantallas en la vista infantil y proponer soluciones",
+          "explanation": "La charla busca concienciar a las familias sobre las consecuencias negativas del tiempo de pantalla en la salud ocular y ofrece medidas prácticas como la regla veinte veinte veinte.",
+          "explanation_english": "The talk aims to raise awareness among families about the negative consequences of screen time on eye health and offers practical measures such as the twenty twenty twenty rule."
+        },
+        {
+          "question": "¿Qué se puede inferir sobre el desarrollo de la miopía infantil a partir de la información ofrecida?",
+          "options": [
+            "La exposición a la luz azul de las pantallas acelera la progresión de la miopía en los niños",
+            "El uso de dispositivos digitales es la única causa ambiental que provoca miopía en la niñez",
+            "Los niños bilingües tienen una predisposición genética más alta a desarrollar problemas visuales",
+            "La miopía infantil es una condición temporal que desaparece al llegar a la adolescencia"
+          ],
+          "answer": "La exposición a la luz azul de las pantallas acelera la progresión de la miopía en los niños",
+          "explanation": "La especialista menciona que la luz azul emitida por los aparatos acelera significativamente la progresión de la miopía, lo que permite inferir su relación directa.",
+          "explanation_english": "The specialist mentions that the blue light emitted by the devices significantly accelerates the progression of myopia, which allows us to infer its direct relationship."
+        },
+        {
+          "question": "¿Cómo desarrolla la especialista su argumento principal sobre el cuidado de la salud visual?",
+          "options": [
+            "Comparando las estadísticas de rendimiento académico entre estudiantes bilingües y monolingües",
+            "Narrando anécdotas personales sobre sus pacientes más jóvenes en la clínica optométrica",
+            "Criticando las políticas educativas del distrito escolar respecto al uso de tecnología en las aulas",
+            "Explicando causas médicas, consecuencias en el desarrollo y ofreciendo recomendaciones preventivas"
+          ],
+          "answer": "Explicando causas médicas, consecuencias en el desarrollo y ofreciendo recomendaciones preventivas",
+          "explanation": "La doctora estructura su presentación explicando el mecanismo físico del problema, sus efectos en el desarrollo infantil y cerrando con pautas prácticas como la regla veinte veinte veinte.",
+          "explanation_english": "The doctor structures her presentation by explaining the physical mechanism of the problem, its effects on child development, and closing with practical guidelines such as the twenty twenty twenty rule."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "a health talk for families about screen time and children's eyesight",
+      "audio": "practice_2_L3.mp3"
+    }
+  ],
+  "reading": [
+    {
+      "topic": "the scientist Ellen Ochoa, the first Hispanic woman in space",
+      "passage": "Ellen Ochoa, nacida en 1958 en California, se erige como una figura pionera en la exploración espacial y un modelo a seguir para las comunidades hispanas y para las mujeres en la ciencia. Su trayectoria académica y profesional es un testimonio de dedicación, inteligencia y perseverancia.\n\nTras obtener un título en Ingeniería Eléctrica de la Universidad de Stanford y un doctorado en Ingeniería Eléctrica de la Universidad de Rice, Ochoa se dedicó a la investigación en el campo de los sistemas ópticos. Su trabajo inicial se centró en el desarrollo de sensores para la detección remota de la Tierra, una labor que sentaría las bases para futuras aplicaciones tecnológicas. Sin embargo, su ambición la llevó a postularse para el programa de astronautas de la NASA, un hito que pocos logran alcanzar.\n\nEn 1993, Ochoa hizo historia al convertirse en la primera mujer hispana en viajar al espacio, a bordo del transbordador espacial Discovery. Durante su misión, participó activamente en experimentos científicos y demostró una notable capacidad para el trabajo en equipo y la resolución de problemas en un entorno de alta exigencia. A lo largo de su carrera, acumularía casi 1,000 horas de vuelo espacial, participando en un total de cuatro misiones.\n\nMás allá de sus logros técnicos, la influencia de Ellen Ochoa trasciende el ámbito científico. Su presencia en la NASA y su posterior ascenso a Directora del Centro Espacial Johnson la convirtieron en una defensora incansable de la educación STEM (Ciencia, Tecnología, Ingeniería y Matemáticas), especialmente entre los jóvenes de grupos subrepresentados. Ha enfatizado repetidamente la importancia de la diversidad en la exploración espacial y en la ciencia en general, argumentando que diferentes perspectivas enriquecen la innovación y la resolución de desafíos complejos.\n\nLa historia de Ellen Ochoa no es solo la de una astronauta exitosa, sino la de una visionaria que ha inspirado a generaciones a soñar en grande y a perseguir sus pasiones, independientemente de su origen. Su legado continúa impulsando a jóvenes a explorar las fronteras de la ciencia y la tecnología, recordándonos que las estrellas son alcanzables con determinación y estudio.",
+      "questions": [
+        {
+          "question": "¿Cuál es la idea principal del texto?",
+          "type": "main idea",
+          "options": [
+            "El texto describe detalladamente las misiones espaciales en las que participó Ellen Ochoa.",
+            "El propósito principal del texto es destacar la trayectoria de Ellen Ochoa como científica y astronauta, y su impacto como modelo a seguir.",
+            "Se detalla la formación académica de Ellen Ochoa y su contribución a la investigación en sistemas ópticos.",
+            "El texto explica la importancia de la diversidad en la NASA y cómo Ellen Ochoa promovió este valor."
+          ],
+          "answer": "El propósito principal del texto es destacar la trayectoria de Ellen Ochoa como científica y astronauta, y su impacto como modelo a seguir.",
+          "explanation": "La respuesta correcta resume la información central del texto, que abarca tanto los logros profesionales de Ochoa (científica, astronauta) como su rol inspirador y su defensa de la educación y la diversidad."
+        },
+        {
+          "question": "¿Qué se puede inferir acerca de la actitud de Ellen Ochoa hacia la educación?",
+          "type": "inference",
+          "options": [
+            "Prioriza la formación científica sobre cualquier otra disciplina educativa.",
+            "Piensa que la educación STEM es importante, pero solo para quienes desean ser astronautas.",
+            "Cree que la educación es un medio para que personas de orígenes diversos alcancen sus metas.",
+            "Considera que la educación en ciencias es un campo exclusivo para personas con talento innato."
+          ],
+          "answer": "Cree que la educación es un medio para que personas de orígenes diversos alcancen sus metas.",
+          "explanation": "El texto menciona que Ochoa es una \"defensora incansable de la educación STEM, especialmente entre los jóvenes de grupos subrepresentados\", lo que implica que ve la educación como una vía para el empoderamiento y el logro de metas, particularmente para aquellos con menos oportunidades."
+        },
+        {
+          "question": "Según el texto, ¿cuál fue la contribución inicial de Ellen Ochoa en el campo de la ingeniería antes de unirse al programa de astronautas?",
+          "type": "literal comprehension",
+          "options": [
+            "Trabajó en el diseño de trajes espaciales avanzados.",
+            "Diseñó sensores para la detección remota de la Tierra.",
+            "Desarrolló nuevos sistemas de propulsión para cohetes.",
+            "Investigó sobre la viabilidad de la vida en otros planetas."
+          ],
+          "answer": "Diseñó sensores para la detección remota de la Tierra.",
+          "explanation": "El segundo párrafo afirma explícitamente: \"Su trabajo inicial se centró en el desarrollo de sensores para la detección remota de la Tierra\"."
+        },
+        {
+          "question": "¿Qué función cumple la mención de sus \"casi 1,000 horas de vuelo espacial\" y sus \"cuatro misiones\"?",
+          "type": "text organization",
+          "options": [
+            "Demostrar la complejidad técnica de cada misión espacial.",
+            "Indicar el número de personas que viajaron con ella en esas misiones.",
+            "Contrastar su carrera científica con su carrera espacial.",
+            "Resaltar la extensión y la experiencia acumulada de Ochoa como astronauta."
+          ],
+          "answer": "Resaltar la extensión y la experiencia acumulada de Ochoa como astronauta.",
+          "explanation": "Estas cifras (horas de vuelo y número de misiones) se presentan para cuantificar y enfatizar la considerable experiencia y la dedicación de Ochoa a la exploración espacial, añadiendo peso a su figura como astronauta."
+        },
+        {
+          "question": "¿Qué se puede deducir acerca de la perspectiva del autor sobre el legado de Ellen Ochoa?",
+          "type": "interpretation",
+          "options": [
+            "El autor valora tanto sus logros profesionales como su rol inspirador y su defensa de la diversidad.",
+            "El autor considera que su mayor logro fue ser la primera mujer hispana en el espacio.",
+            "El autor opina que su influencia disminuyó tras dejar la dirección del Centro Espacial Johnson.",
+            "El autor cree que su impacto se limita al ámbito de la exploración espacial."
+          ],
+          "answer": "El autor valora tanto sus logros profesionales como su rol inspirador y su defensa de la diversidad.",
+          "explanation": "El último párrafo, al describir su legado como \"no solo la de una astronauta exitosa, sino la de una visionaria que ha inspirado a generaciones\" y mencionar su impulso a \"jóvenes a explorar las fronteras de la ciencia y la tecnología\", demuestra que el autor aprecia múltiples facetas de su contribución."
+        }
+      ]
+    },
+    {
+      "topic": "homework policies and how they affect families",
+      "passage": "Las políticas de asignación de tareas escolares han sido objeto de un debate continuo, especialmente en lo que respecta a su impacto en el entorno familiar. Tradicionalmente, la tarea se ha concebido como una extensión del aprendizaje en el aula, destinada a reforzar conceptos, fomentar la autodisciplina y desarrollar habilidades de gestión del tiempo. Sin embargo, la creciente evidencia sugiere que las cargas de tarea excesivas o mal diseñadas pueden tener efectos contraproducentes, generando estrés tanto en los estudiantes como en sus familias.\n\nEn muchas comunidades, particularmente aquellas con alta diversidad socioeconómica, las familias enfrentan desafíos adicionales para apoyar la tarea de sus hijos. La falta de recursos en el hogar, como acceso a internet o un espacio tranquilo para estudiar, puede crear disparidades significativas. Además, los padres que trabajan largas jornadas o múltiples empleos pueden tener tiempo limitado para supervisar y ayudar, lo que a menudo resulta en frustración y tensión familiar. La comunicación entre la escuela y el hogar se vuelve crucial en estos casos, pero no siempre es fluida ni efectiva.\n\nLas escuelas están comenzando a reevaluar sus enfoques. Algunas han adoptado políticas de \"tarea sin deberes\" o han implementado \"noches sin tarea\", promoviendo actividades alternativas como la lectura por placer, la exploración de intereses personales o el tiempo en familia. El objetivo es equilibrar la responsabilidad académica con el bienestar integral del estudiante. Se argumenta que la calidad de la tarea, su relevancia y su nivel de dificultad son factores más importantes que la cantidad. Tareas bien diseñadas pueden estimular la curiosidad y el pensamiento crítico, mientras que tareas repetitivas o demasiado complejas pueden alienar a los estudiantes y generar una percepción negativa del aprendizaje.\n\nLa colaboración entre educadores y padres es esencial para diseñar políticas de tarea que sean equitativas y efectivas. Esto implica no solo considerar las necesidades académicas de los estudiantes, sino también reconocer las realidades de sus vidas fuera del aula. Una tarea significativa, que fomente la conexión entre el hogar y la escuela, y que sea adaptable a las circunstancias individuales, podría ser la clave para maximizar sus beneficios sin exacerbar las desigualdades existentes.",
+      "questions": [
+        {
+          "question": "¿Cuál es la idea principal del texto?",
+          "type": "main idea",
+          "options": [
+            "La importancia de la comunicación fluida entre escuelas y familias.",
+            "El impacto negativo de la tarea excesiva en el rendimiento académico de los estudiantes.",
+            "Los desafíos de la tarea escolar y la necesidad de políticas más equitativas y flexibles.",
+            "Las estrategias alternativas a la tarea tradicional que promueven el bienestar familiar."
+          ],
+          "answer": "Los desafíos de la tarea escolar y la necesidad de políticas más equitativas y flexibles.",
+          "explanation": "La idea principal se centra en cómo las políticas de tarea, sus cargas y la forma en que se implementan presentan desafíos para las familias, especialmente aquellas con menos recursos, y aboga por enfoques más equitativos y flexibles que consideren el bienestar integral."
+        },
+        {
+          "question": "¿Qué se puede inferir acerca de la relación entre la tarea escolar y la equidad educativa según el texto?",
+          "type": "inference",
+          "options": [
+            "La tarea escolar, si no se diseña cuidadosamente, puede ampliar las brechas educativas entre estudiantes de distintos contextos socioeconómicos.",
+            "Las políticas de tarea actuales benefician por igual a todos los estudiantes, independientemente de su origen.",
+            "La falta de acceso a internet es el único factor que impide a los estudiantes completar su tarea de manera efectiva.",
+            "Las escuelas deben eliminar completamente la tarea para garantizar la equidad en el sistema educativo."
+          ],
+          "answer": "La tarea escolar, si no se diseña cuidadosamente, puede ampliar las brechas educativas entre estudiantes de distintos contextos socioeconómicos.",
+          "explanation": "El texto menciona explícitamente que la falta de recursos en el hogar y los desafíos que enfrentan las familias con menos recursos pueden crear \"disparidades significativas\", lo que implica que la tarea puede agravar las desigualdades si no se aborda con sensibilidad."
+        },
+        {
+          "question": "Según el texto, ¿cuál es la función principal que se le ha atribuido tradicionalmente a la tarea escolar?",
+          "type": "literal comprehension",
+          "options": [
+            "Proporcionar a los padres más oportunidades para interactuar con el material académico de sus hijos.",
+            "Extender el aprendizaje del aula, reforzar conceptos y desarrollar autodisciplina.",
+            "Fomentar la lectura por placer y el desarrollo de intereses personales.",
+            "Reducir el tiempo de pantalla y promover actividades familiares al aire libre."
+          ],
+          "answer": "Extender el aprendizaje del aula, reforzar conceptos y desarrollar autodisciplina.",
+          "explanation": "El primer párrafo del texto establece claramente que \"la tarea se ha concebido como una extensión del aprendizaje en el aula, destinada a reforzar conceptos, fomentar la autodisciplina y desarrollar habilidades de gestión del tiempo.\""
+        },
+        {
+          "question": "¿Qué sugiere el autor al mencionar las políticas de \"tarea sin deberes\" o \"noches sin tarea\"?",
+          "type": "interpretation",
+          "options": [
+            "Que estas iniciativas son solo temporales y no representan un cambio real en la educación.",
+            "Que las escuelas están reconociendo la importancia del equilibrio entre el estudio y el bienestar de los estudiantes y sus familias.",
+            "Que la tarea escolar es intrínsecamente perjudicial y debe ser eliminada.",
+            "Que estas políticas son la solución definitiva para todos los problemas relacionados con la tarea."
+          ],
+          "answer": "Que las escuelas están reconociendo la importancia del equilibrio entre el estudio y el bienestar de los estudiantes y sus familias.",
+          "explanation": "Al presentar estas políticas como una forma en que las escuelas \"están comenzando a reevaluar sus enfoques\" y con el objetivo de \"equilibrar la responsabilidad académica con el bienestar integral del estudiante\", el autor sugiere que son un reconocimiento de la necesidad de un enfoque más holístico."
+        },
+        {
+          "question": "¿Cuál es el propósito del texto?",
+          "type": "author's purpose",
+          "options": [
+            "Criticar la falta de recursos en los hogares de estudiantes de bajos ingresos.",
+            "Explicar detalladamente cómo diseñar tareas escolares efectivas.",
+            "Defender la eliminación total de la tarea escolar en todos los niveles educativos.",
+            "Promover un debate informado sobre las políticas de tarea escolar y su impacto familiar."
+          ],
+          "answer": "Promover un debate informado sobre las políticas de tarea escolar y su impacto familiar.",
+          "explanation": "El texto presenta diferentes facetas del debate sobre la tarea escolar, sus desafíos y posibles soluciones, con el fin de informar al lector y fomentar una reflexión sobre cómo mejorar las políticas existentes, en lugar de proponer una única solución o una crítica unilateral."
+        }
+      ]
+    },
+    {
+      "topic": "the Maya civilization and its contributions to mathematics and astronomy",
+      "passage": "La civilización Maya, floreciendo en Mesoamérica desde el Preclásico (c. 2000 a.C.) hasta el Posclásico (c. 1500 d.C.), no solo es reconocida por su arquitectura monumental y su complejo sistema de escritura, sino también por sus notables avances en matemáticas y astronomía. Estos campos estaban intrínsecamente ligados en su cosmovisión, influyendo en prácticas religiosas, agrícolas y de gobierno.\n\nEn matemáticas, los mayas desarrollaron de manera independiente el concepto del cero, un logro que revolucionó su capacidad para realizar cálculos complejos. Utilizaban un sistema vigesimal (basado en el número 20) y un sistema posicional de escritura de números, representado por puntos, barras y conchas. Esta notación les permitía manejar cifras muy grandes, esenciales para sus observaciones astronómicas y su calendario.\n\nLa astronomía maya era excepcionalmente precisa para su tiempo. Observaban los movimientos celestes con gran detalle, registrando los ciclos del Sol, la Luna, Venus y otros cuerpos celestes. Desarrollaron varios calendarios interconectados, siendo el más conocido el Tzolk'in (calendario sagrado de 260 días) y el Haab' (calendario solar de 365 días). La combinación de estos calendarios, junto con la Cuenta Larga, les permitía fechar eventos con una precisión asombrosa y predecir fenómenos astronómicos como eclipses.\n\nLa interrelación entre matemáticas y astronomía era fundamental. La precisión de sus cálculos matemáticos era la base para la exactitud de sus predicciones astronómicas, y a su vez, la necesidad de registrar y comprender los fenómenos celestes impulsaba el desarrollo de métodos matemáticos más sofisticados. Esta profunda comprensión del cosmos no era meramente académica; guiaba la vida cotidiana, desde la siembra y la cosecha hasta las ceremonias religiosas y la sucesión de gobernantes, reflejando una visión del universo como un ente ordenado y predecible.",
+      "questions": [
+        {
+          "question": "¿Cuál es la idea principal del texto?",
+          "type": "main idea",
+          "options": [
+            "La arquitectura monumental y la escritura jeroglífica de los mayas.",
+            "La precisión de los calendarios mayas y su uso en la predicción de eclipses.",
+            "El desarrollo del concepto del cero por parte de los mayas y su sistema vigesimal.",
+            "Las contribuciones significativas de la civilización Maya a las matemáticas y la astronomía, y su profunda interconexión."
+          ],
+          "answer": "Las contribuciones significativas de la civilización Maya a las matemáticas y la astronomía, y su profunda interconexión.",
+          "explanation": "El texto se centra en cómo los mayas destacaron en matemáticas y astronomía, detallando sus avances en ambos campos y enfatizando la relación intrínseca entre ellos, lo cual constituye la idea central del pasaje."
+        },
+        {
+          "question": "Según el texto, ¿qué implicaba el desarrollo del concepto del cero para la civilización Maya?",
+          "type": "inference",
+          "options": [
+            "Facilitó la realización de cálculos de mayor complejidad.",
+            "Estaba directamente ligado a la observación de las fases lunares.",
+            "Les permitió simplificar su sistema de escritura.",
+            "Fue un requisito para la creación de su calendario sagrado."
+          ],
+          "answer": "Facilitó la realización de cálculos de mayor complejidad.",
+          "explanation": "El texto menciona que el desarrollo del cero 'revolucionó su capacidad para realizar cálculos complejos', lo que directamente apoya la idea de que facilitó cálculos de mayor complejidad."
+        },
+        {
+          "question": "¿Qué se puede inferir acerca de la cosmovisión Maya en relación con las matemáticas y la astronomía?",
+          "type": "inference",
+          "options": [
+            "Que la astronomía era un dominio exclusivo de los sacerdotes, sin influencia en la agricultura.",
+            "Que ambas disciplinas jugaban un papel crucial en la organización y el entendimiento de su mundo.",
+            "Que estas disciplinas eran consideradas puramente académicas y separadas de la vida cotidiana.",
+            "Que su comprensión del cosmos se basaba en la observación empírica sin necesidad de cálculos."
+          ],
+          "answer": "Que ambas disciplinas jugaban un papel crucial en la organización y el entendimiento de su mundo.",
+          "explanation": "El pasaje afirma que las matemáticas y la astronomía 'estaban intrínsecamente ligados en su cosmovisión, influyendo en prácticas religiosas, agrícolas y de gobierno' y que 'guiaba la vida cotidiana', lo que sugiere su papel fundamental en la organización de su mundo."
+        },
+        {
+          "question": "¿Cuál es el propósito del autor al mencionar la interconexión entre el Tzolk'in y el Haab'?",
+          "type": "interpretation",
+          "options": [
+            "Criticar la superposición de diferentes sistemas de medición temporal.",
+            "Ilustrar la precisión y sofisticación de sus métodos de registro del tiempo.",
+            "Explicar la razón por la cual los mayas abandonaron sus calendarios.",
+            "Demostrar la complejidad innecesaria de los calendarios mayas."
+          ],
+          "answer": "Ilustrar la precisión y sofisticación de sus métodos de registro del tiempo.",
+          "explanation": "Al describir cómo la combinación de estos calendarios y la Cuenta Larga permitía 'fechar eventos con una precisión asombrosa y predecir fenómenos astronómicos', el autor utiliza este ejemplo para destacar la sofisticación y precisión del sistema temporal Maya."
+        },
+        {
+          "question": "En el contexto del segundo párrafo, ¿qué significa la frase 'un logro que revolucionó su capacidad para realizar cálculos complejos'?",
+          "type": "vocabulary in context",
+          "options": [
+            "Que el cero permitió a los mayas realizar operaciones matemáticas mucho más avanzadas.",
+            "Que el cero fue un concepto que los mayas adoptaron de otras civilizaciones.",
+            "Que el cero fue un descubrimiento que solo benefició a los matemáticos.",
+            "Que el desarrollo del cero hizo que los cálculos fueran más difíciles."
+          ],
+          "answer": "Que el cero permitió a los mayas realizar operaciones matemáticas mucho más avanzadas.",
+          "explanation": "La palabra 'revolucionó' implica un cambio significativo y positivo. En el contexto de 'cálculos complejos', significa que el cero les otorgó la capacidad de realizar operaciones matemáticas mucho más avanzadas y elaboradas de lo que podían hacer antes."
+        }
+      ]
+    }
+  ],
+  "oral": [
+    {
+      "type": "conversation",
+      "topic": "the school counselor asking about a student who cries every morning at drop-off",
+      "task": {
+        "instructions": "Escucha las cuatro intervenciones del consejero escolar que se leerán una por una.\nDespués de cada señal sonora, responde en voz alta en español en un plazo de 20 segundos para mantener una conversación fluida.\nEn tu primera respuesta, saluda al Sr. Morales y dirígete a él por su nombre.\nAborda el tema de la ansiedad matutina del estudiante con un enfoque pedagógico y empático, explicando tus observaciones y estrategias profesionales de apoyo.",
+        "instructions_english": "Listen to the four statements from the school counselor which will be read one at a time.\nAfter each beep, respond aloud in Spanish within 20 seconds to maintain a fluid conversation.\nIn your first response, greet Mr. Morales and address him by name.\nAddress the student's morning anxiety with a pedagogical and empathetic approach, explaining your observations and professional support strategies.",
+        "heading": "Conversación",
+        "heading_english": "Conversation",
+        "content": "Escenario: Estas en una junta de coordinacion profesional con el Sr. Javier Morales, consejero escolar de la Escuela Primaria Oak Creek, hablando sobre un estudiante que llora todas las mananas al llegar a la escuela.\n\nTurno 1: Hola, maestro. El padre de Mateo me comento que el nino sigue llorando desconsoladamente cada manana al separarse de el en la entrada. ¿Has notado este comportamiento en el aula y como afecta su transicion?\nTurno 2: Comprendo perfectamente tu punto sobre la rutina, pero el padre esta muy preocupado y sugiere que quiza debamos permitirle llamar a casa si se siente abrumado. ¿Cual es tu opinion profesional sobre esa alternativa?\nTurno 3: Es un argumento muy solido sobre la autorregulacion, sin embargo, el padre insiste en que la ansiedad de Mateo esta empeorando esta semana. ¿Que estrategia especifica de intervencion socioemocional me sugieres que implementemos juntos?\nTurno 4: Me parece un plan excelente para apoyar a la familia y al estudiante. Muchas gracias por tu colaboracion y dedicacion. ¡Que tengas un excelente dia!",
+        "content_english": "Scenario: You are in a professional coordination meeting with Mr. Javier Morales, school counselor at Oak Creek Elementary School, discussing a student who cries every morning upon arriving at school.\n\nTurno 1: Hello, teacher. Mateo's father told me that the boy continues to cry inconsolably every morning when separating from him at the entrance. Have you noticed this behavior in the classroom and how does it affect his transition?\nTurno 2: I completely understand your point about routine, but the father is very worried and suggests that perhaps we should allow him to call home if he feels overwhelmed. What is your professional opinion on that alternative?\nTurno 3: That is a very solid argument about self-regulation, however, the father insists that Mateo's anxiety is worsening this week. What specific social-emotional intervention strategy do you suggest we implement together?\nTurno 4: That seems like an excellent plan to support the family and the student. Thank you very much for your collaboration and dedication. Have a great day!",
+        "spanish": "Escucha las cuatro intervenciones del consejero escolar que se leerán una por una.\nDespués de cada señal sonora, responde en voz alta en español en un plazo de 20 segundos para mantener una conversación fluida.\nEn tu primera respuesta, saluda al Sr. Morales y dirígete a él por su nombre.\nAborda el tema de la ansiedad matutina del estudiante con un enfoque pedagógico y empático, explicando tus observaciones y estrategias profesionales de apoyo.\n\nConversación\nEscenario: Estas en una junta de coordinacion profesional con el Sr. Javier Morales, consejero escolar de la Escuela Primaria Oak Creek, hablando sobre un estudiante que llora todas las mananas al llegar a la escuela.\n\nTurno 1: Hola, maestro. El padre de Mateo me comento que el nino sigue llorando desconsoladamente cada manana al separarse de el en la entrada. ¿Has notado este comportamiento en el aula y como afecta su transicion?\nTurno 2: Comprendo perfectamente tu punto sobre la rutina, pero el padre esta muy preocupado y sugiere que quiza debamos permitirle llamar a casa si se siente abrumado. ¿Cual es tu opinion profesional sobre esa alternativa?\nTurno 3: Es un argumento muy solido sobre la autorregulacion, sin embargo, el padre insiste en que la ansiedad de Mateo esta empeorando esta semana. ¿Que estrategia especifica de intervencion socioemocional me sugieres que implementemos juntos?\nTurno 4: Me parece un plan excelente para apoyar a la familia y al estudiante. Muchas gracias por tu colaboracion y dedicacion. ¡Que tengas un excelente dia!",
+        "english": "Listen to the four statements from the school counselor which will be read one at a time.\nAfter each beep, respond aloud in Spanish within 20 seconds to maintain a fluid conversation.\nIn your first response, greet Mr. Morales and address him by name.\nAddress the student's morning anxiety with a pedagogical and empathetic approach, explaining your observations and professional support strategies.\n\nConversation\nScenario: You are in a professional coordination meeting with Mr. Javier Morales, school counselor at Oak Creek Elementary School, discussing a student who cries every morning upon arriving at school.\n\nTurno 1: Hello, teacher. Mateo's father told me that the boy continues to cry inconsolably every morning when separating from him at the entrance. Have you noticed this behavior in the classroom and how does it affect his transition?\nTurno 2: I completely understand your point about routine, but the father is very worried and suggests that perhaps we should allow him to call home if he feels overwhelmed. What is your professional opinion on that alternative?\nTurno 3: That is a very solid argument about self-regulation, however, the father insists that Mateo's anxiety is worsening this week. What specific social-emotional intervention strategy do you suggest we implement together?\nTurno 4: That seems like an excellent plan to support the family and the student. Thank you very much for your collaboration and dedication. Have a great day!"
+      },
+      "turns": [
+        "Hola, maestro. El padre de Mateo me comento que el nino sigue llorando desconsoladamente cada manana al separarse de el en la entrada. ¿Has notado este comportamiento en el aula y como afecta su transicion?",
+        "Comprendo perfectamente tu punto sobre la rutina, pero el padre esta muy preocupado y sugiere que quiza debamos permitirle llamar a casa si se siente abrumado. ¿Cual es tu opinion profesional sobre esa alternativa?",
+        "Es un argumento muy solido sobre la autorregulacion, sin embargo, el padre insiste en que la ansiedad de Mateo esta empeorando esta semana. ¿Que estrategia especifica de intervencion socioemocional me sugieres que implementemos juntos?",
+        "Me parece un plan excelente para apoyar a la familia y al estudiante. Muchas gracias por tu colaboracion y dedicacion. ¡Que tengas un excelente dia!"
+      ],
+      "turns_english": [],
+      "shown": "Escenario: Estas en una junta de coordinacion profesional con el Sr. Javier Morales, consejero escolar de la Escuela Primaria Oak Creek, hablando sobre un estudiante que llora todas las mananas al llegar a la escuela.",
+      "shown_english": "Scenario: You are in a professional coordination meeting with Mr. Javier Morales, school counselor at Oak Creek Elementary School, discussing a student who cries every morning upon arriving at school.\n\nTurno 1: Hello, teacher. Mateo's father told me that the boy continues to cry inconsolably every morning when separating from him at the entrance. Have you noticed this behavior in the classroom and how does it affect his transition?\nTurno 2: I completely understand your point about routine, but the father is very worried and suggests that perhaps we should allow him to call home if he feels overwhelmed. What is your professional opinion on that alternative?\nTurno 3: That is a very solid argument about self-regulation, however, the father insists that Mateo's anxiety is worsening this week. What specific social-emotional intervention strategy do you suggest we implement together?\nTurno 4: That seems like an excellent plan to support the family and the student. Thank you very much for your collaboration and dedication. Have a great day!"
+    },
+    {
+      "type": "qa",
+      "topic": "a pen-pal project with a school in Mexico",
+      "task": {
+        "instructions": "Graba una sola respuesta para las dos preguntas a continuación.\nSaluda a la Sra. Elena Cárdenas y dirígete a ella por su nombre.\nProporciona una respuesta detallada para cada pregunta que dure aproximadamente 60 segundos.",
+        "instructions_english": "Record a single response for both questions below.\nGreet Ms. Elena Cárdenas and address her by name.\nProvide a detailed response for each question lasting approximately 60 seconds.",
+        "heading": "Preguntas",
+        "heading_english": "Questions",
+        "content": "Escenario: Propusiste integrar un proyecto de correspondencia escolar con una escuela primaria en Oaxaca durante la junta del comité curricular. La coordinadora académica, la Sra. Elena Cárdenas, te hace dos preguntas sobre esta iniciativa.\n\nPregunta 1: ¿Cómo estructuraría usted la correspondencia epistolar para alinearse con los estándares estatales de lectoescritura bilingüe y qué herramientas digitales emplearía?\n\nPregunta 2: ¿De qué manera este intercambio intercultural fomentaría la conciencia sociolingüística en los estudiantes y qué impacto a largo plazo tendría en su identidad bilingüe?",
+        "content_english": "Scenario: You proposed integrating a pen-pal project with an elementary school in Oaxaca during the curriculum committee meeting. The academic coordinator, Ms. Elena Cárdenas, asks you two questions about this initiative.\n\nPregunta 1: How would you structure the letter-writing correspondence to align with state bilingual literacy standards and what digital tools would you employ?\n\nPregunta 2: In what ways would this intercultural exchange foster sociolinguistic awareness in students and what long-term impact would it have on their bilingual identity?",
+        "spanish": "Graba una sola respuesta para las dos preguntas a continuación.\nSaluda a la Sra. Elena Cárdenas y dirígete a ella por su nombre.\nProporciona una respuesta detallada para cada pregunta que dure aproximadamente 60 segundos.\n\nPreguntas\nEscenario: Propusiste integrar un proyecto de correspondencia escolar con una escuela primaria en Oaxaca durante la junta del comité curricular. La coordinadora académica, la Sra. Elena Cárdenas, te hace dos preguntas sobre esta iniciativa.\n\nPregunta 1: ¿Cómo estructuraría usted la correspondencia epistolar para alinearse con los estándares estatales de lectoescritura bilingüe y qué herramientas digitales emplearía?\n\nPregunta 2: ¿De qué manera este intercambio intercultural fomentaría la conciencia sociolingüística en los estudiantes y qué impacto a largo plazo tendría en su identidad bilingüe?",
+        "english": "Record a single response for both questions below.\nGreet Ms. Elena Cárdenas and address her by name.\nProvide a detailed response for each question lasting approximately 60 seconds.\n\nQuestions\nScenario: You proposed integrating a pen-pal project with an elementary school in Oaxaca during the curriculum committee meeting. The academic coordinator, Ms. Elena Cárdenas, asks you two questions about this initiative.\n\nPregunta 1: How would you structure the letter-writing correspondence to align with state bilingual literacy standards and what digital tools would you employ?\n\nPregunta 2: In what ways would this intercultural exchange foster sociolinguistic awareness in students and what long-term impact would it have on their bilingual identity?"
+      },
+      "questions": [
+        "¿Cómo estructuraría usted la correspondencia epistolar para alinearse con los estándares estatales de lectoescritura bilingüe y qué herramientas digitales emplearía?",
+        "¿De qué manera este intercambio intercultural fomentaría la conciencia sociolingüística en los estudiantes y qué impacto a largo plazo tendría en su identidad bilingüe?"
+      ],
+      "questions_english": [],
+      "shown": "Escenario: Propusiste integrar un proyecto de correspondencia escolar con una escuela primaria en Oaxaca durante la junta del comité curricular. La coordinadora académica, la Sra. Elena Cárdenas, te hace dos preguntas sobre esta iniciativa.",
+      "shown_english": "Scenario: You proposed integrating a pen-pal project with an elementary school in Oaxaca during the curriculum committee meeting. The academic coordinator, Ms. Elena Cárdenas, asks you two questions about this initiative.\n\nPregunta 1: How would you structure the letter-writing correspondence to align with state bilingual literacy standards and what digital tools would you employ?\n\nPregunta 2: In what ways would this intercultural exchange foster sociolinguistic awareness in students and what long-term impact would it have on their bilingual identity?"
+    },
+    {
+      "type": "presentation",
+      "topic": "1st grade, social studies: community helpers",
+      "task": {
+        "instructions": "Presente a su clase una breve exposición sobre los ayudantes de la comunidad.\nIntroduzca el tema de manera clara para sus alumnos de primer grado.\nExplique dos o tres ideas importantes sobre el rol de estos trabajadores en nuestra escuela y vecindario.\nProporcione un ejemplo concreto de cómo nos ayudan todos los días.\nConecte el tema con las experiencias cotidianas de los estudiantes.\nUtilice vocabulario académico apropiado para el nivel.\nTermine con una breve conclusión o transición hacia la siguiente actividad.",
+        "instructions_english": "Present a short presentation to your class about community helpers.\nIntroduce the topic clearly to your first-grade students.\nExplain two or three important ideas about the role of these workers in our school and neighborhood.\nProvide a concrete example of how they help us every day.\nConnect the topic to the daily experiences of the students.\nUse appropriate academic vocabulary for the level.\nEnd with a brief conclusion or transition to the next activity.",
+        "heading": "Presentación",
+        "heading_english": "Presentation",
+        "content": "Grado: Primer grado\nTema: Los ayudantes de la comunidad y su importancia en nuestro entorno escolar y local\nInformación de apoyo:\n- Los bomberos y la policía protegen nuestra seguridad en la escuela y en las casas.\n- Los carteros y los recolectores de basura mantienen nuestros servicios funcionando cada día.\n- Los trabajadores de la salud cuidan de nuestro bienestar para que podamos asistir a clases con salud.",
+        "content_english": "Grade: First grade\nTopic: Community helpers and their importance in our school and local environment\nSupporting information:\n- Firefighters and police officers protect our safety at school and at home.\n- Mail carriers and sanitation workers keep our services running every day.\n- Healthcare workers look after our well-being so we can attend classes in good health.",
+        "spanish": "Presente a su clase una breve exposición sobre los ayudantes de la comunidad.\nIntroduzca el tema de manera clara para sus alumnos de primer grado.\nExplique dos o tres ideas importantes sobre el rol de estos trabajadores en nuestra escuela y vecindario.\nProporcione un ejemplo concreto de cómo nos ayudan todos los días.\nConecte el tema con las experiencias cotidianas de los estudiantes.\nUtilice vocabulario académico apropiado para el nivel.\nTermine con una breve conclusión o transición hacia la siguiente actividad.\n\nPresentación\nGrado: Primer grado\nTema: Los ayudantes de la comunidad y su importancia en nuestro entorno escolar y local\nInformación de apoyo:\n- Los bomberos y la policía protegen nuestra seguridad en la escuela y en las casas.\n- Los carteros y los recolectores de basura mantienen nuestros servicios funcionando cada día.\n- Los trabajadores de la salud cuidan de nuestro bienestar para que podamos asistir a clases con salud.",
+        "english": "Present a short presentation to your class about community helpers.\nIntroduce the topic clearly to your first-grade students.\nExplain two or three important ideas about the role of these workers in our school and neighborhood.\nProvide a concrete example of how they help us every day.\nConnect the topic to the daily experiences of the students.\nUse appropriate academic vocabulary for the level.\nEnd with a brief conclusion or transition to the next activity.\n\nPresentation\nGrade: First grade\nTopic: Community helpers and their importance in our school and local environment\nSupporting information:\n- Firefighters and police officers protect our safety at school and at home.\n- Mail carriers and sanitation workers keep our services running every day.\n- Healthcare workers look after our well-being so we can attend classes in good health."
+      }
+    },
+    {
+      "type": "situation",
+      "topic": "assigning homework every night or as one weekly packet",
+      "task": {
+        "instructions": "Grabe un mensaje de voz de dos minutos dirigido al Dr. Roberto Garza, director académico de la escuela.\nComience saludando al Dr. Garza por su nombre.\nIndique claramente si prefiere asignar tarea todas las noches o un paquete semanal de tareas.\nProporcione al menos dos razones convincentes para respaldar su recomendación.\nExplique de qué manera su elección beneficia a los estudiantes y a las familias.\nAborde las consecuencias prácticas de su recomendación para la organización escolar.",
+        "instructions_english": "Record a two-minute voice message addressed to Dr. Roberto Garza, the academic director of the school.\nBegin by greeting Dr. Garza by name.\nClearly state whether you prefer assigning homework every night or a weekly homework packet.\nProvide at least two convincing reasons to support your recommendation.\nExplain how your choice benefits students and families.\nAddress the practical consequences of your recommendation for school organization.",
+        "heading": "Situación",
+        "heading_english": "Situation",
+        "content": "El Dr. Roberto Garza, director académico de la escuela, está evaluando la política de tareas para el próximo ciclo escolar y busca la opinión del personal docente.\nExisten dos propuestas principales bajo consideración: asignar tareas breves todas las noches para reforzar el aprendizaje diario, o enviar un paquete semanal que los estudiantes completen a su propio ritmo antes del viernes.\nEl Dr. Garza le ha pedido su recomendación profesional para decidir cuál de las dos opciones implementaremos en nuestra institución.",
+        "content_english": "Dr. Roberto Garza, the academic director of the school, is evaluating the homework policy for the upcoming school year and is seeking the opinion of the teaching staff.\nThere are two main proposals under consideration: assigning short homework every night to reinforce daily learning, or sending a weekly packet that students complete at their own pace before Friday.\nDr. Garza has asked for your professional recommendation to decide which of the two options we will implement in our institution.",
+        "spanish": "Grabe un mensaje de voz de dos minutos dirigido al Dr. Roberto Garza, director académico de la escuela.\nComience saludando al Dr. Garza por su nombre.\nIndique claramente si prefiere asignar tarea todas las noches o un paquete semanal de tareas.\nProporcione al menos dos razones convincentes para respaldar su recomendación.\nExplique de qué manera su elección beneficia a los estudiantes y a las familias.\nAborde las consecuencias prácticas de su recomendación para la organización escolar.\n\nSituación\nEl Dr. Roberto Garza, director académico de la escuela, está evaluando la política de tareas para el próximo ciclo escolar y busca la opinión del personal docente.\nExisten dos propuestas principales bajo consideración: asignar tareas breves todas las noches para reforzar el aprendizaje diario, o enviar un paquete semanal que los estudiantes completen a su propio ritmo antes del viernes.\nEl Dr. Garza le ha pedido su recomendación profesional para decidir cuál de las dos opciones implementaremos en nuestra institución.",
+        "english": "Record a two-minute voice message addressed to Dr. Roberto Garza, the academic director of the school.\nBegin by greeting Dr. Garza by name.\nClearly state whether you prefer assigning homework every night or a weekly homework packet.\nProvide at least two convincing reasons to support your recommendation.\nExplain how your choice benefits students and families.\nAddress the practical consequences of your recommendation for school organization.\n\nSituation\nDr. Roberto Garza, the academic director of the school, is evaluating the homework policy for the upcoming school year and is seeking the opinion of the teaching staff.\nThere are two main proposals under consideration: assigning short homework every night to reinforce daily learning, or sending a weekly packet that students complete at their own pace before Friday.\nDr. Garza has asked for your professional recommendation to decide which of the two options we will implement in our institution."
+      }
+    }
+  ],
+  "writing": [
+    {
+      "type": "correspondence",
+      "topic": "the district bilingual coordinator asking for input on new bilingual textbooks",
+      "task": {
+        "instructions": "Escribe una respuesta formal en español de entre 150 y 200 palabras dirigida a la coordinadora bilingüe.\nIncluye un saludo formal que termine con dos puntos y una despedida apropiada.\nProporciona tu opinión profesional sobre la integración de los nuevos libros de texto bilingües.\nResponde a cada una de las preguntas planteadas en el mensaje sobre el rigor académico y la representación cultural.",
+        "instructions_english": "Write a formal response in Spanish between 150 and 200 words addressed to the bilingual coordinator.\nInclude a formal greeting ending with a colon and an appropriate closing.\nProvide your professional opinion on the integration of the new bilingual textbooks.\nAnswer each of the questions raised in the message regarding academic rigor and cultural representation.",
+        "heading": "Carta de la Dra. Elena Vásquez (Coordinadora Bilingüe del Distrito)",
+        "heading_english": "Letter from Dr. Elena Vásquez (District Bilingual Coordinator)",
+        "content": "12 de octubre de 2023\n\nEstimada maestra de cuarto grado:\n\nEspero que este mensaje la encuentre muy bien en su aula de la Escuela Primaria Oak Creek.\n\nComo parte de nuestra revisión curricular anual para el próximo ciclo escolar, estamos evaluando la adopción de una nueva serie de libros de texto para el programa de educación bilingüe de doble vía.\n\nNos interesa mucho conocer su perspectiva docente sobre este cambio pedagógico.\n\n¿Considera usted que las muestras actuales de los libros ofrecen un nivel adecuado de rigor académico en español para estudiantes de nivel B2, o cree que el vocabulario propuesto es demasiado simplista?\n\nAdemás, ¿piensa que los materiales reflejan de manera auténtica la diversidad cultural de nuestra comunidad en Texas y apoyan eficazmente el desarrollo de la lectoescritura avanzada?\n\nAgradezco de antemano sus comentarios detallados para tomar la mejor decisión institucional.\n\nAtentamente,\n\nDra. Elena Vásquez\nCoordinadora Bilingüe",
+        "content_english": "October 12, 2023\n\nDear fourth-grade teacher:\n\nI hope this message finds you very well in your classroom at Oak Creek Elementary School.\n\nAs part of our annual curricular review for the upcoming school year, we are evaluating the adoption of a new series of textbooks for the dual-language bilingual program.\n\nWe are very interested in knowing your teaching perspective on this pedagogical change.\n\nDo you consider that the current textbook samples offer an adequate level of academic rigor in Spanish for students at a B2 level, or do you believe the proposed vocabulary is too simplistic?\n\nAdditionally, do you think the materials authentically reflect the cultural diversity of our community in Texas and effectively support the development of advanced literacy?\n\nI thank you in advance for your detailed comments to make the best institutional decision.\n\nSincerely,\n\nDr. Elena Vásquez\nBilingual Coordinator",
+        "spanish": "Escribe una respuesta formal en español de entre 150 y 200 palabras dirigida a la coordinadora bilingüe.\nIncluye un saludo formal que termine con dos puntos y una despedida apropiada.\nProporciona tu opinión profesional sobre la integración de los nuevos libros de texto bilingües.\nResponde a cada una de las preguntas planteadas en el mensaje sobre el rigor académico y la representación cultural.\n\nCarta de la Dra. Elena Vásquez (Coordinadora Bilingüe del Distrito)\n12 de octubre de 2023\n\nEstimada maestra de cuarto grado:\n\nEspero que este mensaje la encuentre muy bien en su aula de la Escuela Primaria Oak Creek.\n\nComo parte de nuestra revisión curricular anual para el próximo ciclo escolar, estamos evaluando la adopción de una nueva serie de libros de texto para el programa de educación bilingüe de doble vía.\n\nNos interesa mucho conocer su perspectiva docente sobre este cambio pedagógico.\n\n¿Considera usted que las muestras actuales de los libros ofrecen un nivel adecuado de rigor académico en español para estudiantes de nivel B2, o cree que el vocabulario propuesto es demasiado simplista?\n\nAdemás, ¿piensa que los materiales reflejan de manera auténtica la diversidad cultural de nuestra comunidad en Texas y apoyan eficazmente el desarrollo de la lectoescritura avanzada?\n\nAgradezco de antemano sus comentarios detallados para tomar la mejor decisión institucional.\n\nAtentamente,\n\nDra. Elena Vásquez\nCoordinadora Bilingüe",
+        "english": "Write a formal response in Spanish between 150 and 200 words addressed to the bilingual coordinator.\nInclude a formal greeting ending with a colon and an appropriate closing.\nProvide your professional opinion on the integration of the new bilingual textbooks.\nAnswer each of the questions raised in the message regarding academic rigor and cultural representation.\n\nLetter from Dr. Elena Vásquez (District Bilingual Coordinator)\nOctober 12, 2023\n\nDear fourth-grade teacher:\n\nI hope this message finds you very well in your classroom at Oak Creek Elementary School.\n\nAs part of our annual curricular review for the upcoming school year, we are evaluating the adoption of a new series of textbooks for the dual-language bilingual program.\n\nWe are very interested in knowing your teaching perspective on this pedagogical change.\n\nDo you consider that the current textbook samples offer an adequate level of academic rigor in Spanish for students at a B2 level, or do you believe the proposed vocabulary is too simplistic?\n\nAdditionally, do you think the materials authentically reflect the cultural diversity of our community in Texas and effectively support the development of advanced literacy?\n\nI thank you in advance for your detailed comments to make the best institutional decision.\n\nSincerely,\n\nDr. Elena Vásquez\nBilingual Coordinator"
+      }
+    },
+    {
+      "type": "opinion",
+      "topic": "whether schools should move to a year-round calendar",
+      "task": {
+        "instructions": "Escribe un ensayo de opinión dirigido a los administradores del distrito escolar sobre si las escuelas deben implementar un calendario escolar de todo el año.\nSustenta tus ideas indicando un mínimo de dos ventajas y dos desventajas.",
+        "instructions_english": "Write an opinion essay addressed to school district administrators on whether schools should implement a year-round school calendar.\nSupport your ideas by indicating a minimum of two advantages and two disadvantages.",
+        "heading": "",
+        "heading_english": "",
+        "content": "",
+        "content_english": "",
+        "spanish": "Escribe un ensayo de opinión dirigido a los administradores del distrito escolar sobre si las escuelas deben implementar un calendario escolar de todo el año.\nSustenta tus ideas indicando un mínimo de dos ventajas y dos desventajas.",
+        "english": "Write an opinion essay addressed to school district administrators on whether schools should implement a year-round school calendar.\nSupport your ideas by indicating a minimum of two advantages and two disadvantages."
+      }
+    }
+  ]
+}

@@ -7,6 +7,7 @@ import ProgressScreen  from './screens/ProgressScreen'
 import VoiceScreen     from './screens/VoiceScreen'
 import GradingScreen   from './screens/GradingScreen'
 import ListeningScreen from './screens/ListeningScreen'
+import AssessmentScreen from './screens/AssessmentScreen'
 import { strings }     from './i18n'
 import './App.css'
 
@@ -23,6 +24,7 @@ const LEVELS = [
 // 'speaking' is the free-topic Graded Speaking grader.
 const TAB_LABELS = {
   en: {
+    assessment: 'Assessments',
     listening: 'Listening',
     oral: 'Speaking',
     reading: 'Reading',
@@ -35,6 +37,7 @@ const TAB_LABELS = {
     progress: 'Progress',
   },
   es: {
+    assessment: 'Evaluaciones',
     listening: 'Comprensión auditiva',
     oral: 'Expresión oral',
     reading: 'Lectura',
@@ -50,6 +53,7 @@ const TAB_LABELS = {
 
 // Sidebar sections, in display order. Empty tabs[] renders a "coming soon" stub.
 const TAB_SECTIONS = [
+  { en: 'Assessments', es: 'Evaluaciones', tabs: ['assessment'] },
   { en: 'Listening', es: 'Comprensión auditiva', tabs: ['listening'] },
   { en: 'Speaking',  es: 'Expresión oral',       tabs: ['oral'] },
   { en: 'Reading',   es: 'Lectura',              tabs: ['reading'] },
@@ -427,6 +431,7 @@ function App() {
       {/* Main content */}
       <main id="main" className="screen-area" tabIndex={0}>
         <h1 className="sr-only">{`Avanza Español: ${tabLabels[activeTab]}`}</h1>
+        {activeTab === 'assessment' && <AssessmentScreen sessionId={SESSION_ID} lang={labelLanguage} />}
         {activeTab === 'chat'      && <ChatScreen      level={userLevel} sessionId={SESSION_ID} lang={labelLanguage} />}
         {activeTab === 'flashcard' && <FlashcardScreen level={userLevel} sessionId={SESSION_ID} lang={labelLanguage} />}
         {activeTab === 'quiz'      && <QuizScreen      level={userLevel} sessionId={SESSION_ID} quizType="grammar" lang={labelLanguage} />}

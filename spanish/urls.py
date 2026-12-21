@@ -1,5 +1,5 @@
 from django.urls import path
-from . import views
+from . import views, assessment_views
 
 urlpatterns = [
     path('chat/',         views.chat_view,          name='chat'),
@@ -18,6 +18,16 @@ urlpatterns = [
     path('grade/essay/',  views.grade_essay_view,   name='grade_essay'),
     path('grade/audio/',  views.grade_audio_view,   name='grade_audio'),
     path('grade/history/', views.submissions_view,  name='submissions'),
+
+    # ── Assessments (Pre / Practice / Post) ──────────────────
+    path('assessments/',                          assessment_views.overview_view),
+    path('assessments/start/',                    assessment_views.start_view),
+    path('assessments/<int:attempt_id>/',         assessment_views.state_view),
+    path('assessments/<int:attempt_id>/answer/',  assessment_views.answer_view),
+    path('assessments/<int:attempt_id>/audio/',   assessment_views.audio_view),
+    path('assessments/<int:attempt_id>/next/',    assessment_views.next_view),
+    path('assessments/<int:attempt_id>/listening/<int:number>/', assessment_views.listening_audio_view),
+    path('assessments/<int:attempt_id>/results/', assessment_views.results_view),
 
     # ── Authentication ────────────────────────────────────────
     # Returns current logged in user info

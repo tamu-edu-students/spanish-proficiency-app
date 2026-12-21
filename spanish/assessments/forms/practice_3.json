@@ -1,0 +1,577 @@
+{
+  "id": "practice_3",
+  "kind": "practice",
+  "level": "B2",
+  "listening": [
+    {
+      "level": "B2",
+      "selection_type": "dialogue",
+      "title": "Refuerzo Académico en Matemáticas",
+      "speakers": [
+        {
+          "name": "Maestra Carmen Morales",
+          "role": "Maestra de educación bilingüe de cuarto grado"
+        },
+        {
+          "name": "Señor Alejandro Garza",
+          "role": "Padre de familia"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Maestra Carmen Morales",
+          "text": "Buenas tardes, señor Garza. Gracias por acudir a nuestra cita para hablar sobre el rendimiento de Mateo en la clase de matemáticas de cuarto grado."
+        },
+        {
+          "speaker": "Señor Alejandro Garza",
+          "text": "Buenas tardes, maestra. Vine tan pronto como pude porque me preocupó mucho ver su reciente boleta de calificaciones y quiero saber qué está pasando."
+        },
+        {
+          "speaker": "Maestra Carmen Morales",
+          "text": "Comprendo su inquietud. Mateo es un alumno brillante y muy participativo en las clases de lenguaje dual, pero en las últimas semanas sus calificaciones en resolución de problemas han bajado considerablemente."
+        },
+        {
+          "speaker": "Señor Alejandro Garza",
+          "text": "Eso mismo noté en casa. Él me dice que entiende las explicaciones en clase, pero cuando se enfrenta a los exámenes parciales se bloquea y comete errores básicos."
+        },
+        {
+          "speaker": "Maestra Carmen Morales",
+          "text": "Exactamente. He observado que domina las operaciones básicas, pero le cuesta aplicar el razonamiento lógico cuando los problemas se presentan en formato escrito y requiere análisis profundo."
+        },
+        {
+          "speaker": "Señor Alejandro Garza",
+          "text": "Agradezco que me lo señale tan claramente. Me gustaría que me sugiriera alguna estrategia para apoyarlo desde el hogar y evitar que esta situación afecte su promedio final."
+        },
+        {
+          "speaker": "Maestra Carmen Morales",
+          "text": "Le sugiero que practiquemos con problemas contextualizados todas las semanas y que usted me permita asignarle sesiones de tutoría adicional aquí en la escuela los martes por la tarde."
+        },
+        {
+          "speaker": "Señor Alejandro Garza",
+          "text": "Me parece una excelente iniciativa. Yo me encargaré de repasar con él los ejercicios en casa cada noche, sin importar que a veces mi jornada laboral termine muy tarde."
+        },
+        {
+          "speaker": "Maestra Carmen Morales",
+          "text": "Perfecto. Entonces acordemos que Mateo se quede a la tutoría el próximo martes y evaluaremos su progreso a finales de mes."
+        },
+        {
+          "speaker": "Señor Alejandro Garza",
+          "text": "De acuerdo, maestra. Ahí estaré puntualmente para recogerlo después de la clase de apoyo. Muchas gracias por su dedicación."
+        }
+      ],
+      "questions": [
+        {
+          "question": "¿Cuál es el motivo principal por el cual el padre asiste a la cita con la maestra?",
+          "options": [
+            "La falta de participación del alumno en las clases de lenguaje dual",
+            "La inasistencia constante del estudiante a la escuela primaria",
+            "Las bajas calificaciones recientes de su hijo en matemáticas",
+            "El cambio de horario en las sesiones de tutoría escolar"
+          ],
+          "answer": "Las bajas calificaciones recientes de su hijo en matemáticas",
+          "explanation": "El padre afirma que acudió tan pronto como pudo porque le preocupó ver la boleta de calificaciones de su hijo y quería saber qué pasaba con su rendimiento en matemáticas.",
+          "explanation_english": "The father states that he came as soon as he could because he was worried to see his son's report card and wanted to know what was happening with his performance in mathematics."
+        },
+        {
+          "question": "¿En qué entorno escolar se lleva a cabo esta conversación entre la maestra y el padre de familia?",
+          "options": [
+            "En una junta directiva del distrito escolar independiente",
+            "En un centro comunitario de tutorías extracurriculares",
+            "En una institución privada de educación secundaria",
+            "En una escuela primaria pública con un programa bilingüe"
+          ],
+          "answer": "En una escuela primaria pública con un programa bilingüe",
+          "explanation": "La maestra se identifica como docente de cuarto grado en un contexto de lenguaje dual, lo que ubica la conversación dentro de una escuela primaria pública.",
+          "explanation_english": "The teacher identifies herself as a fourth-grade educator in a dual-language context, placing the conversation within a public elementary school."
+        },
+        {
+          "question": "¿Qué se puede inferir razonablemente sobre la actitud y la disposición del padre ante el problema académico de su hijo?",
+          "options": [
+            "Considera que las calificaciones de su hijo no requieren atención inmediata",
+            "Culpa exclusivamente a la maestra por la falta de comprensión de los exámenes",
+            "Está dispuesto a colaborar activamente desde el hogar y acepta la ayuda ofrecida",
+            "Prefiere contratar a un tutor externo para no interferir con su trabajo"
+          ],
+          "answer": "Está dispuesto a colaborar activamente desde el hogar y acepta la ayuda ofrecida",
+          "explanation": "El padre agradece los consejos, acepta que su hijo se quede a las tutorías de los martes y se compromete a repasar los ejercicios todas las noches a pesar de su trabajo.",
+          "explanation_english": "The father appreciates the advice, accepts that his son stay for Tuesday tutoring, and commits to reviewing exercises every night despite his work."
+        },
+        {
+          "question": "¿Qué propósito principal tiene la maestra al mencionar que Mateo domina las operaciones básicas pero le cuesta el razonamiento lógico?",
+          "options": [
+            "Demostrar que el estudiante no presta atención durante las explicaciones en el salón",
+            "Sugerir que el alumno debe repetir el cuarto grado escolar el próximo año",
+            "Explicar con precisión la causa exacta de la dificultad matemática que enfrenta el alumno",
+            "Indicar que el programa de lenguaje dual es demasiado avanzado para el nivel del niño"
+          ],
+          "answer": "Explicar con precisión la causa exacta de la dificultad matemática que enfrenta el alumno",
+          "explanation": "La maestra aclara que el problema no es el cálculo numérico, sino la aplicación del análisis profundo en problemas escritos, delimitando así la verdadera raíz del bajo rendimiento.",
+          "explanation_english": "The teacher clarifies that the problem is not numerical calculation, but the application of deep analysis in written problems, thereby defining the true root of the low performance."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "a teacher and a parent arranging tutoring after a drop in math grades",
+      "audio": "practice_3_L1.mp3"
+    },
+    {
+      "level": "B2",
+      "selection_type": "narrative",
+      "title": "La gran aventura en la granja",
+      "speakers": [
+        {
+          "name": "Maestra Elena",
+          "role": "Maestra de educación bilingüe"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Maestra Elena",
+          "text": "Buenos días, colegas. Quiero compartir con ustedes lo que ocurrió ayer durante la excursión de nuestro grupo de tercer grado a la granja educativa del condado. Organizamos este viaje para que los estudiantes del programa bilingüe pudieran conectar el vocabulario sobre la agricultura y los animales con una experiencia vivencia real. Todo marchaba según lo planeado; los niños observaron los cultivos de hortalizas y escucharon con atención la explicación sobre el cuidado de las vacas lecheras."
+        },
+        {
+          "speaker": "Maestra Elena",
+          "text": "Sin embargo, el momento inesperado surgió cuando nos disponíamos a almorzar cerca del corral de las cabras. Un grupo pequeño de cabras logró abrir una cerca trasera que no estaba bien asegurada y se acercó sigilosamente hacia nuestras mesas. A pesar de que algunos niños se asustaron al principio, la mayoría mantuvo la calma y siguió las instrucciones que habíamos practicado previamente en clase sobre cómo reaccionar ante animales sueltos."
+        },
+        {
+          "speaker": "Maestra Elena",
+          "text": "Para evitar cualquier incidente mayor, el personal de la granja intervino con rapidez y guio a los animales de regreso a su refugio sin que nadie saliera lastimado. Aunque al principio sentí bastante preocupación por la seguridad de mis alumnos, ahora reconozco que esta situación imprevista se convirtió en una valiosa lección práctica sobre la importancia de estar preparados y mantener la calma ante circunstancias imprevistas fuera del aula."
+        }
+      ],
+      "questions": [
+        {
+          "question": "¿Qué estaban haciendo los estudiantes justo antes de que las cabras se acercaran a las mesas?",
+          "options": [
+            "Observaban los cultivos de hortalizas",
+            "Escuchaban la explicación sobre las vacas",
+            "Se disponían a almorzar cerca del corral",
+            "Practicaban cómo reaccionar ante animales"
+          ],
+          "answer": "Se disponían a almorzar cerca del corral",
+          "explanation": "La narración indica claramente que el momento inesperado ocurrió cuando los estudiantes se disponían a almorzar cerca del corral de las cabras.",
+          "explanation_english": "The narration clearly indicates that the unexpected moment occurred when the students were getting ready to have lunch near the goat pen."
+        },
+        {
+          "question": "¿Cuál es el propósito principal de este relato en el contexto escolar?",
+          "options": [
+            "Describir la historia agrícola del condado a través de los ojos de los niños",
+            "Explicar el currículo de ciencias naturales para el programa bilingüe",
+            "Criticar la falta de seguridad en las instalaciones de la granja educativa",
+            "Compartir una anécdota sobre un evento imprevisto durante una excursión escolar"
+          ],
+          "answer": "Compartir una anécdota sobre un evento imprevisto durante una excursión escolar",
+          "explanation": "La maestra narra una experiencia vivida durante un viaje escolar para ilustrar cómo manejaron un incidente inesperado.",
+          "explanation_english": "The teacher narrates an experience lived during a school trip to illustrate how they handled an unexpected incident."
+        },
+        {
+          "question": "¿Qué se puede inferir sobre la reacción de los estudiantes ante el incidente?",
+          "options": [
+            "Demostraron que las preparaciones previas en clase fueron efectivas",
+            "Se negaron a continuar con las actividades programadas en la granja",
+            "Decidieron ignorar las instrucciones y jugar con los animales",
+            "Perdieron el control por completo a pesar de las advertencias"
+          ],
+          "answer": "Demostraron que las preparaciones previas en clase fueron efectivas",
+          "explanation": "Se infiere que la preparación previa dio resultado porque, aunque algunos se asustaron, la mayoría siguió las instrucciones practicadas en clase.",
+          "explanation_english": "It can be inferred that the prior preparation paid off because, although some were scared, most followed the instructions practiced in class."
+        },
+        {
+          "question": "¿Cómo cambió la actitud de la maestra al final de la experiencia?",
+          "options": [
+            "Lamentó haber organizado la excursión para el tercer grado",
+            "Sintió indiferencia ante el peligro que corrieron sus alumnos",
+            "Mantuvo un enojo constante por la falta de organización de la granja",
+            "Pasó de la preocupación inicial a ver el suceso como una valiosa lección"
+          ],
+          "answer": "Pasó de la preocupación inicial a ver el suceso como una valiosa lección",
+          "explanation": "La maestra menciona que sintió preocupación al principio, pero que al final reconoce que la situación fue una lección práctica muy útil.",
+          "explanation_english": "The teacher mentions that she felt worried at first, but in the end she recognizes that the situation was a very useful practical lesson."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "a teacher telling about a class trip to a farm where something unexpected happened",
+      "audio": "practice_3_L2.mp3"
+    },
+    {
+      "level": "B2",
+      "selection_type": "informational",
+      "title": "La Revolución de Texas y el Álamo",
+      "speakers": [
+        {
+          "name": "Maestra Gómez",
+          "role": "Maestra de cuarto grado"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Maestra Gómez",
+          "text": "Buenos días, queridos estudiantes. Hoy continuaremos nuestra unidad de estudios sociales explorando los acontecimientos de la Revolución de Texas, centrándonos específicamente en el sitio y la batalla del Álamo en mil ochocientos treinta y seis. Es fundamental comprender que este conflicto no surgió de la noche a la mañana; fue el resultado de crecientes tensiones políticas y culturales entre los colonos texanos y el gobierno centralista del presidente mexicano Antonio López de Santa Anna. Las leyes restrictivas impuestas por México generaron un profundo descontento, lo que eventualmente provocó que los texanos exigieran mayor autonomía y decidieran luchar por su separación."
+        },
+        {
+          "speaker": "Maestra Gómez",
+          "text": "Durante trece días cruciales, un pequeño grupo de defensores voluntarios, incluyendo figuras muy conocidas como Davy Crockett y el coronel William Travis, resistió valientemente dentro de las murallas de la antigua misión del Álamo contra un ejército considerablemente superior en número. Aunque la derrota militar fue trágica y todos los defensores varones perdieron la vida, el sacrificio de aquellos hombres no fue en vano. Su heroica resistencia tuvo una consecuencia directa e inmediata en el desarrollo de la guerra: sirvió como un poderoso grito de guerra que unificó a los rebeldes y inspiró a cientos de nuevos voluntarios a unirse al ejército texano bajo el mando de Sam Houston."
+        },
+        {
+          "speaker": "Maestra Gómez",
+          "text": "Semanas más tarde, en la decisiva batalla de San Jacinto, el grito de recuerden el Álamo motivó a las tropas texanas a lograr una victoria rápida y contundente, asegurando así la independencia de Texas. Al estudiar este periodo histórico, es esencial que analicemos múltiples perspectivas para entender cómo estos eventos moldearon la identidad cultural y política de nuestro estado. Para nuestra actividad de hoy, cada uno de ustedes examinará un documento de la época para contrastar los puntos de vista de ambos bandos en conflicto."
+        }
+      ],
+      "questions": [
+        {
+          "question": "¿Cuál fue una de las consecuencias directas de la resistencia en el Álamo según la presentación?",
+          "options": [
+            "Provocó la renuncia inmediata del presidente Santa Anna",
+            "Garantizó un tratado de paz definitivo con México",
+            "Permitió que los defensores sobrevivieran a la batalla",
+            "Inspiró a nuevos voluntarios a unirse al ejército texano"
+          ],
+          "answer": "Inspiró a nuevos voluntarios a unirse al ejército texano",
+          "explanation": "La maestra explica que la heroica resistencia sirvió como un grito de guerra que unificó a los rebeldes e inspiró a cientos de nuevos voluntarios a unirse al ejército bajo el mando de Sam Houston.",
+          "explanation_english": "The teacher explains that the heroic resistance served as a war cry that unified the rebels and inspired hundreds of new volunteers to join the army under the command of Sam Houston."
+        },
+        {
+          "question": "¿Cuál es el tema principal de esta lección impartida por la maestra?",
+          "options": [
+            "El sistema educativo en el México centralista del siglo diecinueve",
+            "Las diferencias económicas entre los colonos y el gobierno",
+            "La biografía del general Sam Houston y su carrera política",
+            "Los antecedentes y el impacto histórico de la batalla del Álamo"
+          ],
+          "answer": "Los antecedentes y el impacto histórico de la batalla del Álamo",
+          "explanation": "La presentación se enfoca en explicar las causas, el desarrollo y las consecuencias de la Revolución de Texas, centrándose específicamente en el evento del Álamo.",
+          "explanation_english": "The presentation focuses on explaining the causes, development, and consequences of the Texas Revolution, focusing specifically on the event of the Alamo."
+        },
+        {
+          "question": "¿Qué se puede inferir razonablemente sobre la actitud de la maestra hacia el estudio de este periodo histórico?",
+          "options": [
+            "Valora la importancia de analizar diversas perspectivas en la historia",
+            "Cree que solo un bando tuvo la razón durante el conflicto armado",
+            "Piensa que los estudiantes deben memorizar fechas sin cuestionarlas",
+            "Considera que los eventos del Álamo no tienen relevancia hoy en día"
+          ],
+          "answer": "Valora la importancia de analizar diversas perspectivas en la historia",
+          "explanation": "Se infiere su postura al mencionar explícitamente que es esencial analizar múltiples perspectivas para entender cómo los eventos moldearon la identidad cultural del estado.",
+          "explanation_english": "Her stance is inferred when she explicitly mentions that it is essential to analyze multiple perspectives to understand how the events shaped the cultural identity of the state."
+        },
+        {
+          "question": "¿Cómo desarrolla la maestra su punto principal sobre el conflicto en el Álamo?",
+          "options": [
+            "Presentando una secuencia de causas, eventos clave y consecuencias",
+            "Mediante la lectura de cartas escritas por los soldados mexicanos",
+            "Utilizando estadísticas detalladas sobre el número de tropas enemigas",
+            "Comparando la arquitectura de las misiones con la de los fuertes"
+          ],
+          "answer": "Presentando una secuencia de causas, eventos clave y consecuencias",
+          "explanation": "La maestra desarrolla el tema explicando primero el origen del descontento, luego detallando los trece días de resistencia y finalmente describiendo el impacto del evento en la batalla de San Jacinto.",
+          "explanation_english": "The teacher develops the topic by first explaining the origin of the discontent, then detailing the thirteen days of resistance, and finally describing the impact of the event on the Battle of San Jacinto."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "a 4th-grade social studies lesson about the Texas Revolution and the Alamo",
+      "audio": "practice_3_L3.mp3"
+    }
+  ],
+  "reading": [
+    {
+      "topic": "urban growth in Texas metropolitan areas",
+      "passage": "El crecimiento urbano en las principales áreas metropolitanas de Texas ha sido un fenómeno de ritmo acelerado y sostenido durante las últimas décadas. Ciudades como Houston, Dallas, Austin y San Antonio han experimentado una expansión demográfica y territorial sin precedentes, transformando el paisaje y la estructura socioeconómica del estado. Este auge se atribuye a una confluencia de factores, incluyendo una economía robusta impulsada por sectores como la energía, la tecnología y la manufactura, una política fiscal favorable y un costo de vida relativamente bajo en comparación con otras regiones del país. La afluencia de nuevos residentes, tanto de otras partes de Estados Unidos como del extranjero, ha generado una demanda creciente de vivienda, infraestructura y servicios.\n\nSin embargo, esta rápida urbanización no ha estado exenta de desafíos. La expansión descontrolada, a menudo denominada 'sprawl', ha llevado a una mayor dependencia del automóvil, a la proliferación de desarrollos de baja densidad y a la pérdida de terrenos agrícolas y espacios naturales. La congestión del tráfico se ha convertido en un problema crónico en muchas de estas metrópolis, afectando la calidad de vida y la productividad económica. Asimismo, la necesidad de proveer servicios públicos esenciales, como agua, alcantarillado y transporte público, a poblaciones cada vez más dispersas y numerosas representa un reto financiero y logístico considerable para las administraciones locales.\n\nEn respuesta a estas presiones, muchas ciudades texanas están explorando e implementando estrategias de planificación urbana más sostenibles. Se observa un creciente interés en el desarrollo de centros urbanos más densos y de uso mixto, la mejora del transporte público y la promoción de comunidades transitables a pie o en bicicleta. La revitalización de áreas urbanas centrales y la reutilización adaptativa de edificios existentes son también enfoques que ganan tracción. Estos esfuerzos buscan equilibrar el crecimiento económico con la preservación del medio ambiente y la mejora de la habitabilidad urbana, aunque su éxito a largo plazo dependerá de la voluntad política, la inversión continua y la participación ciudadana.\n\nEl impacto de este crecimiento se extiende más allá de las fronteras municipales inmediatas. Las regiones metropolitanas de Texas actúan cada vez más como nodos de interconexión en la economía global, atrayendo inversión extranjera y fomentando la innovación. La diversidad cultural que acompaña a esta migración también enriquece el tejido social, aunque plantea interrogantes sobre la cohesión comunitaria y la equidad en el acceso a oportunidades. La gestión de este crecimiento dinámico y multifacético es, sin duda, uno de los principales desafíos y oportunidades para el futuro de Texas.",
+      "questions": [
+        {
+          "question": "¿Cuál es la idea principal del texto?",
+          "type": "main_idea",
+          "options": [
+            "El texto describe el rápido crecimiento urbano en Texas, sus causas, desafíos y las estrategias emergentes para gestionarlo de manera sostenible.",
+            "La diversidad cultural en Texas es un resultado directo de la migración interna y externa causada por el crecimiento económico.",
+            "La expansión de las ciudades texanas se debe principalmente a la política fiscal favorable y la industria energética.",
+            "Las ciudades texanas enfrentan problemas de congestión de tráfico y falta de vivienda debido a la falta de planificación urbana."
+          ],
+          "answer": "El texto describe el rápido crecimiento urbano en Texas, sus causas, desafíos y las estrategias emergentes para gestionarlo de manera sostenible.",
+          "explanation": "Esta opción resume de manera integral los temas abordados en el pasaje: el crecimiento, sus motivos (causas), los problemas que genera (desafíos) y las soluciones que se están considerando (estrategias emergentes)."
+        },
+        {
+          "question": "¿Qué se puede inferir acerca de la planificación urbana en Texas antes de las estrategias recientes mencionadas?",
+          "type": "inference",
+          "options": [
+            "Era inexistente y las ciudades crecían de manera completamente orgánica.",
+            "Estaba fuertemente influenciada por la inmigración europea, no por la nacional.",
+            "Se centraba en la densificación y el transporte público, pero con menos éxito.",
+            "Probablemente se caracterizaba por una expansión menos controlada, lo que contribuyó a problemas como el 'sprawl'."
+          ],
+          "answer": "Probablemente se caracterizaba por una expansión menos controlada, lo que contribuyó a problemas como el 'sprawl'.",
+          "explanation": "El texto menciona que el crecimiento rápido ha llevado a la 'expansión descontrolada' y al 'sprawl', y que las estrategias recientes buscan un equilibrio. Esto sugiere que la planificación previa podría haber sido menos enfocada en la sostenibilidad y el control, permitiendo que estos problemas surgieran."
+        },
+        {
+          "question": "Según el texto, ¿cuál es una consecuencia directa de la expansión descontrolada (sprawl) en las áreas metropolitanas de Texas?",
+          "type": "literal_comprehension",
+          "options": [
+            "Una mayor dependencia del transporte público y ciclovías.",
+            "Una disminución en la demanda de vivienda y servicios.",
+            "Una mejora significativa en la calidad del aire urbano.",
+            "Una pérdida de terrenos agrícolas y espacios naturales."
+          ],
+          "answer": "Una pérdida de terrenos agrícolas y espacios naturales.",
+          "explanation": "El segundo párrafo establece explícitamente: 'La expansión descontrolada, a menudo denominada 'sprawl', ha llevado a [...] la pérdida de terrenos agrícolas y espacios naturales.'"
+        },
+        {
+          "question": "¿Qué función cumple el tercer párrafo en el desarrollo del texto?",
+          "type": "text_organization",
+          "options": [
+            "Presenta evidencia histórica que contrasta con el crecimiento actual.",
+            "Detalla los problemas específicos de infraestructura que enfrentan las ciudades.",
+            "Expone las respuestas y enfoques que se están adoptando para abordar los desafíos del crecimiento.",
+            "Introduce las causas económicas que impulsaron el crecimiento urbano."
+          ],
+          "answer": "Expone las respuestas y enfoques que se están adoptando para abordar los desafíos del crecimiento.",
+          "explanation": "El tercer párrafo comienza con 'En respuesta a estas presiones...' y describe estrategias como el desarrollo de centros urbanos densos, la mejora del transporte público y la revitalización de áreas, que son las respuestas a los desafíos mencionados en el párrafo anterior."
+        },
+        {
+          "question": "¿Qué se puede deducir acerca de la perspectiva del autor sobre el futuro de las áreas metropolitanas de Texas?",
+          "type": "point_of_view",
+          "options": [
+            "Es cautelosamente esperanzada, reconociendo tanto los desafíos como las oportunidades inherentes a su gestión.",
+            "Es optimista, confiando en que la innovación tecnológica resolverá todos los problemas.",
+            "Es pesimista debido a los inmanejables desafíos ambientales y sociales.",
+            "Es neutral, limitándose a presentar datos sin emitir juicios de valor."
+          ],
+          "answer": "Es cautelosamente esperanzada, reconociendo tanto los desafíos como las oportunidades inherentes a su gestión.",
+          "explanation": "El autor describe el crecimiento como un 'fenómeno de ritmo acelerado', menciona 'desafíos' y 'presiones', pero también habla de 'estrategias más sostenibles', 'esfuerzos que ganan tracción' y concluye que la gestión es un 'principal desafío y oportunidad'. Esto indica una visión equilibrada que reconoce las dificultades pero también el potencial para un futuro positivo."
+        }
+      ]
+    },
+    {
+      "topic": "parent-teacher conferences: preparing for and conducting them well",
+      "passage": "Las conferencias entre padres y maestros representan un pilar fundamental en el proceso educativo, ofreciendo una oportunidad única para la colaboración y el entendimiento mutuo. Sin embargo, su efectividad depende en gran medida de una preparación adecuada por parte de ambos actores. Para los educadores, esto implica no solo recopilar información sobre el rendimiento académico del estudiante, sino también observar su comportamiento en el aula, sus interacciones sociales y cualquier posible desafío que pueda estar enfrentando. Una documentación detallada y organizada, que incluya ejemplos concretos de trabajos y observaciones, es crucial para sustentar la conversación.\n\nPor otro lado, se espera que los padres lleguen a estas reuniones con una mente abierta y dispuesta a escuchar. Es recomendable que preparen sus propias preguntas y preocupaciones, basadas en lo que observan en casa y en la comunicación previa con el docente. Evitar interrupciones constantes y permitir que el maestro exponga su visión completa del progreso del estudiante son prácticas que facilitan un diálogo constructivo. La actitud con la que se abordan estas citas puede marcar una diferencia significativa en la percepción y la resolución de cualquier problema.\n\nDurante la conferencia, el objetivo primordial debe ser establecer metas compartidas para el estudiante. Esto requiere un intercambio honesto y respetuoso de información. Los maestros deben ser capaces de comunicar las fortalezas y áreas de mejora del alumno de manera clara y constructiva, evitando jerga pedagógica excesiva. Asimismo, deben estar receptivos a los comentarios de los padres, reconociendo que ellos poseen una perspectiva valiosa sobre el niño fuera del entorno escolar. La empatía y la profesionalidad por ambas partes son esenciales para construir una relación de confianza.\n\nFinalmente, la conclusión de la reunión debe ser tan importante como su inicio. Es vital acordar pasos concretos a seguir, tanto en el hogar como en la escuela, para apoyar el desarrollo del estudiante. Esto puede incluir estrategias de estudio, recursos adicionales o actividades específicas. Un resumen de los acuerdos alcanzados y un plan de seguimiento, incluso si es informal, aseguran que la conversación se traduzca en acciones tangibles. La continuidad en la comunicación después de la conferencia es, sin duda, el sello de una colaboración verdaderamente efectiva.",
+      "questions": [
+        {
+          "question": "¿Cuál es la idea principal del texto?",
+          "type": "main idea",
+          "options": [
+            "Argumentar que la comunicación exclusiva entre padres y maestros es suficiente para el éxito académico de un estudiante.",
+            "Describir los desafíos comunes que enfrentan los maestros al evaluar el rendimiento de los estudiantes.",
+            "Detallar las estrategias específicas que los maestros deben usar para enseñar a los estudiantes en casa.",
+            "Explicar la importancia de las conferencias padres-maestros y cómo prepararse para maximizar su efectividad."
+          ],
+          "answer": "Explicar la importancia de las conferencias padres-maestros y cómo prepararse para maximizar su efectividad.",
+          "explanation": "El texto aborda la importancia de las conferencias padres-maestros, la preparación necesaria por parte de educadores y padres, y cómo llevar a cabo una reunión productiva para el beneficio del estudiante, lo cual constituye la idea central."
+        },
+        {
+          "question": "¿Qué se puede inferir acerca de la actitud recomendada para los padres al asistir a una conferencia?",
+          "type": "inference",
+          "options": [
+            "Deben priorizar la expresión de sus quejas sobre el desempeño del maestro.",
+            "Deben limitarse a asentir y no hacer preguntas para no interrumpir al maestro.",
+            "Es beneficioso que estén abiertos a escuchar y a compartir sus propias observaciones.",
+            "Se espera que asuman una postura defensiva para proteger a sus hijos."
+          ],
+          "answer": "Es beneficioso que estén abiertos a escuchar y a compartir sus propias observaciones.",
+          "explanation": "El segundo párrafo sugiere que los padres deben llegar con una 'mente abierta y dispuesta a escuchar' y que preparen 'sus propias preguntas y preocupaciones', lo que implica una actitud de colaboración y participación activa, no de defensiva o de mera aprobación."
+        },
+        {
+          "question": "Según el texto, ¿cuál es la función del último párrafo?",
+          "type": "text organization",
+          "options": [
+            "Introducir un nuevo tema sobre la participación comunitaria en la educación.",
+            "Resumir los acuerdos y enfatizar la importancia de las acciones posteriores a la conferencia.",
+            "Criticar la falta de continuidad en la comunicación entre escuelas y familias.",
+            "Presentar un ejemplo concreto de un plan de seguimiento."
+          ],
+          "answer": "Resumir los acuerdos y enfatizar la importancia de las acciones posteriores a la conferencia.",
+          "explanation": "El último párrafo habla sobre 'acordar pasos concretos a seguir', 'un resumen de los acuerdos alcanzados y un plan de seguimiento', y que esto asegura que la conversación se traduzca en 'acciones tangibles', cumpliendo así la función de cerrar la discusión con un enfoque en la acción y la continuidad."
+        },
+        {
+          "question": "En el contexto del primer párrafo, ¿qué significa la frase 'sustentar la conversación'?",
+          "type": "vocabulary in context",
+          "options": [
+            "Asegurar que la conversación sea lo más larga posible.",
+            "Evitar que la conversación se desvíe hacia temas irrelevantes.",
+            "Mantener la conversación en un tono amigable y relajado.",
+            "Proporcionar evidencia sólida para respaldar los puntos discutidos."
+          ],
+          "answer": "Proporcionar evidencia sólida para respaldar los puntos discutidos.",
+          "explanation": "El primer párrafo menciona que una 'documentación detallada y organizada, que incluya ejemplos concretos de trabajos y observaciones, es crucial para sustentar la conversación'. Esto indica que la documentación sirve como base y respaldo (evidencia) para lo que se va a discutir."
+        },
+        {
+          "question": "¿Qué se puede deducir acerca de la relación ideal entre padres y maestros según el texto?",
+          "type": "inference",
+          "options": [
+            "Debe limitarse a discutir únicamente los problemas académicos del estudiante.",
+            "Requiere que los maestros asuman la responsabilidad principal del éxito del estudiante sin intervención parental.",
+            "Debe basarse principalmente en la autoridad del maestro y la obediencia de los padres.",
+            "Se fortalece a través de la comunicación abierta, el respeto mutuo y el establecimiento de metas comunes."
+          ],
+          "answer": "Se fortalece a través de la comunicación abierta, el respeto mutuo y el establecimiento de metas comunes.",
+          "explanation": "El texto enfatiza la 'colaboración y el entendimiento mutuo', el 'intercambio honesto y respetuoso de información', la 'empatía y la profesionalidad', y el 'establecer metas compartidas'. Estos elementos sugieren una relación de confianza y cooperación, no de autoridad unilateral o comunicación limitada."
+        }
+      ]
+    },
+    {
+      "topic": "hurricanes on the Gulf Coast and how schools prepare for emergencies",
+      "passage": "La costa del Golfo de México, una región de inmensa belleza natural y valor económico, es también un área de vulnerabilidad significativa ante los fenómenos meteorológicos extremos, particularmente los huracanes. La temporada de huracanes, que se extiende oficialmente del 1 de junio al 30 de noviembre, representa un desafío recurrente para las comunidades que habitan estas zonas. La proximidad al océano y las condiciones atmosféricas propician la formación y el desplazamiento de estas poderosas tormentas.\n\nAnte esta realidad, la preparación y la respuesta ante emergencias se han convertido en pilares fundamentales para la sostenibilidad y seguridad de la región. Las instituciones educativas, al ser centros neurálgicos para miles de niños, jóvenes y personal, juegan un papel crucial en estos planes. No se trata solo de asegurar la integridad física de los estudiantes y el personal durante un evento, sino también de garantizar la continuidad educativa en la medida de lo posible y ofrecer un espacio de estabilidad y apoyo en momentos de crisis.\n\nLos distritos escolares en la costa del Golfo implementan protocolos detallados que abarcan desde la planificación preventiva hasta la recuperación post-huracán. Estos planes suelen incluir la evacuación de instalaciones consideradas de alto riesgo, la coordinación con agencias de gestión de emergencias locales y estatales, y la capacitación del personal en procedimientos de seguridad y primeros auxilios. La comunicación efectiva con padres y tutores es otro componente esencial, asegurando que todos estén informados sobre los planes de emergencia, las rutas de evacuación y los puntos de encuentro designados.\n\nAdemás de las medidas de seguridad inmediatas, las escuelas también se preparan para el impacto a largo plazo. Esto puede implicar la provisión de recursos educativos adaptados a situaciones de interrupción de clases, el apoyo psicosocial para estudiantes y familias afectadas por la pérdida o el desplazamiento, y la restauración de la infraestructura escolar dañada. La resiliencia de una comunidad ante un desastre natural está intrínsecamente ligada a la capacidad de sus instituciones educativas para adaptarse y recuperarse, mitigando así el impacto en el desarrollo y bienestar de las futuras generaciones.",
+      "questions": [
+        {
+          "question": "¿Cuál es la idea principal del texto?",
+          "type": "main idea",
+          "options": [
+            "El impacto a largo plazo de los huracanes en la infraestructura escolar y la necesidad de restauración.",
+            "La importancia de la belleza natural y el valor económico de la costa del Golfo de México.",
+            "Los desafíos que enfrentan las escuelas en la costa del Golfo para prepararse ante la temporada de huracanes y asegurar la continuidad educativa.",
+            "Los protocolos detallados que implementan los distritos escolares para la evacuación de instalaciones de alto riesgo."
+          ],
+          "answer": "Los desafíos que enfrentan las escuelas en la costa del Golfo para prepararse ante la temporada de huracanes y asegurar la continuidad educativa.",
+          "explanation": "El texto se centra en cómo las escuelas en la costa del Golfo se preparan para los huracanes, abordando tanto la seguridad inmediata como la continuidad educativa y el apoyo a largo plazo, lo cual se resume mejor en esta opción."
+        },
+        {
+          "question": "¿Qué se puede inferir acerca de la comunicación entre las escuelas y las familias en la costa del Golfo?",
+          "type": "inference",
+          "options": [
+            "La comunicación es un elemento pasivo que se activa solo después de que el huracán ha pasado.",
+            "Las escuelas asumen que las familias conocen todos los procedimientos de emergencia sin necesidad de ser informadas.",
+            "Es un componente vital para el éxito de los planes de emergencia, asegurando que todos estén al tanto de los procedimientos y puntos de encuentro.",
+            "Las familias son completamente autosuficientes y no requieren información adicional de las escuelas durante una emergencia."
+          ],
+          "answer": "Es un componente vital para el éxito de los planes de emergencia, asegurando que todos estén al tanto de los procedimientos y puntos de encuentro.",
+          "explanation": "El tercer párrafo menciona explícitamente que 'La comunicación efectiva con padres y tutores es otro componente esencial, asegurando que todos estén informados sobre los planes de emergencia, las rutas de evacuación y los puntos de encuentro designados'. Esto permite inferir su importancia crucial."
+        },
+        {
+          "question": "Según el texto, ¿cuál es el propósito de los planes de emergencia escolares en la costa del Golfo?",
+          "type": "author's purpose",
+          "options": [
+            "Restaurar la infraestructura escolar dañada y reconstruir las instalaciones afectadas por el huracán.",
+            "Garantizar la continuidad educativa y ofrecer un espacio de estabilidad y apoyo en momentos de crisis, además de la seguridad.",
+            "Coordinar únicamente con agencias de gestión de emergencias locales y estatales sin involucrar a las familias.",
+            "Únicamente asegurar la integridad física de estudiantes y personal durante un evento meteorológico."
+          ],
+          "answer": "Garantizar la continuidad educativa y ofrecer un espacio de estabilidad y apoyo en momentos de crisis, además de la seguridad.",
+          "explanation": "El segundo párrafo establece claramente que los planes 'No se trata solo de asegurar la integridad física de los estudiantes y el personal durante un evento, sino también de garantizar la continuidad educativa en la medida de lo posible y ofrecer un espacio de estabilidad y apoyo en momentos de crisis'."
+        },
+        {
+          "question": "El autor describe los huracanes como 'fenómenos meteorológicos extremos' y menciona que la temporada se extiende 'del 1 de junio al 30 de noviembre'. ¿Qué función cumplen estas frases dentro del primer párrafo?",
+          "type": "text organization",
+          "options": [
+            "Establecer una comparación entre la temporada de huracanes y otras estaciones del año.",
+            "Introducir un argumento personal sobre la imprevisibilidad del clima.",
+            "Detallar los diferentes tipos de huracanes que afectan la costa del Golfo.",
+            "Proporcionar contexto y definir la naturaleza del riesgo al que se enfrenta la región."
+          ],
+          "answer": "Proporcionar contexto y definir la naturaleza del riesgo al que se enfrenta la región.",
+          "explanation": "Estas frases sirven para contextualizar el tema principal (huracanes en la costa del Golfo) y establecer la naturaleza seria y temporal del riesgo, preparando al lector para la discusión sobre la preparación y respuesta."
+        },
+        {
+          "question": "En el contexto del cuarto párrafo, la palabra 'resiliencia' se refiere principalmente a:",
+          "type": "vocabulary in context",
+          "options": [
+            "La reconstrucción rápida de la infraestructura escolar dañada después de un huracán.",
+            "La capacidad de una comunidad para resistir el impacto físico de un huracán.",
+            "La fortaleza emocional del personal escolar para afrontar situaciones de crisis.",
+            "La habilidad de las escuelas para recuperarse y adaptarse ante un desastre natural, minimizando su impacto."
+          ],
+          "answer": "La habilidad de las escuelas para recuperarse y adaptarse ante un desastre natural, minimizando su impacto.",
+          "explanation": "El párrafo continúa diciendo que 'La resiliencia de una comunidad ante un desastre natural está intrínsecamente ligada a la capacidad de sus instituciones educativas para adaptarse y recuperarse, mitigando así el impacto...'. Esto define 'resiliencia' en este contexto como la capacidad de adaptación y recuperación para reducir el daño."
+        }
+      ]
+    }
+  ],
+  "oral": [
+    {
+      "type": "conversation",
+      "topic": "a first-year teacher asking for advice on classroom management",
+      "task": {
+        "instructions": "Vas a participar en una conversación simulada de cuatro turnos como profesor de primer año que pide consejos sobre la gestión del aula.\nSaluda a la otra persona y dirígete a ella por su nombre usando su título correspondiente.\nLas líneas de la otra persona se leerán en voz alta una por una y no aparecerán en la pantalla.\nDespués de cada pitido, tendrás 20 segundos para responder en voz alta como en una conversación real.",
+        "instructions_english": "You will participate in a simulated four-turn conversation as a first-year teacher asking for advice on classroom management.\nGreet the other person and address them by name using their appropriate title.\nThe other person's lines will be read aloud one at a time and will not appear on the screen.\nAfter each beep, you will have 20 seconds to answer aloud as in a real conversation.",
+        "heading": "Conversación",
+        "heading_english": "Conversation",
+        "content": "Escenario: Te acercas al Sr. Roberto Mendoza, un colega veterano y especialista en conducta escolar, para pedirle orientación profesional sobre la gestión del aula durante tu primer año como docente.\n\nTurno 1: Hola, colega. Veo que tienes algunas dudas con la dinámica del grupo. ¿Cuál dirías que es el mayor desafío que enfrentas en este momento con tus alumnos?\nTurno 2: Entiendo perfectamente esa situación. ¿Has intentado implementar alguna estrategia específica para mitigar esas interrupciones y, de ser así, por qué crees que no funcionó?\nTurno 3: Es un enfoque común al principio. ¿Qué te parecería si rediseñamos juntos las normas de convivencia para darles más autonomía a los estudiantes?\nTurno 4: Me parece una excelente iniciativa para empezar a cambiar el ambiente del salón. Mucho éxito con eso, y nos vemos pronto.",
+        "content_english": "Scenario: You approach Mr. Roberto Mendoza, a veteran colleague and behavior specialist, to ask for professional guidance on classroom management during your first year as a teacher.\n\nTurno 1: Hello, colleague. I see you have some doubts about group dynamics. What would you say is the biggest challenge you are facing right now with your students?\nTurno 2: I completely understand that situation. Have you tried implementing any specific strategy to mitigate those interruptions and, if so, why do you think it didn't work?\nTurno 3: That is a common approach at the beginning. How would you feel if we redesign the classroom rules together to give the students more autonomy?\nTurno 4: That seems like an excellent initiative to start changing the classroom environment. Much success with that, and see you soon.",
+        "spanish": "Vas a participar en una conversación simulada de cuatro turnos como profesor de primer año que pide consejos sobre la gestión del aula.\nSaluda a la otra persona y dirígete a ella por su nombre usando su título correspondiente.\nLas líneas de la otra persona se leerán en voz alta una por una y no aparecerán en la pantalla.\nDespués de cada pitido, tendrás 20 segundos para responder en voz alta como en una conversación real.\n\nConversación\nEscenario: Te acercas al Sr. Roberto Mendoza, un colega veterano y especialista en conducta escolar, para pedirle orientación profesional sobre la gestión del aula durante tu primer año como docente.\n\nTurno 1: Hola, colega. Veo que tienes algunas dudas con la dinámica del grupo. ¿Cuál dirías que es el mayor desafío que enfrentas en este momento con tus alumnos?\nTurno 2: Entiendo perfectamente esa situación. ¿Has intentado implementar alguna estrategia específica para mitigar esas interrupciones y, de ser así, por qué crees que no funcionó?\nTurno 3: Es un enfoque común al principio. ¿Qué te parecería si rediseñamos juntos las normas de convivencia para darles más autonomía a los estudiantes?\nTurno 4: Me parece una excelente iniciativa para empezar a cambiar el ambiente del salón. Mucho éxito con eso, y nos vemos pronto.",
+        "english": "You will participate in a simulated four-turn conversation as a first-year teacher asking for advice on classroom management.\nGreet the other person and address them by name using their appropriate title.\nThe other person's lines will be read aloud one at a time and will not appear on the screen.\nAfter each beep, you will have 20 seconds to answer aloud as in a real conversation.\n\nConversation\nScenario: You approach Mr. Roberto Mendoza, a veteran colleague and behavior specialist, to ask for professional guidance on classroom management during your first year as a teacher.\n\nTurno 1: Hello, colleague. I see you have some doubts about group dynamics. What would you say is the biggest challenge you are facing right now with your students?\nTurno 2: I completely understand that situation. Have you tried implementing any specific strategy to mitigate those interruptions and, if so, why do you think it didn't work?\nTurno 3: That is a common approach at the beginning. How would you feel if we redesign the classroom rules together to give the students more autonomy?\nTurno 4: That seems like an excellent initiative to start changing the classroom environment. Much success with that, and see you soon."
+      },
+      "turns": [
+        "Hola, colega. Veo que tienes algunas dudas con la dinámica del grupo. ¿Cuál dirías que es el mayor desafío que enfrentas en este momento con tus alumnos?",
+        "Entiendo perfectamente esa situación. ¿Has intentado implementar alguna estrategia específica para mitigar esas interrupciones y, de ser así, por qué crees que no funcionó?",
+        "Es un enfoque común al principio. ¿Qué te parecería si rediseñamos juntos las normas de convivencia para darles más autonomía a los estudiantes?",
+        "Me parece una excelente iniciativa para empezar a cambiar el ambiente del salón. Mucho éxito con eso, y nos vemos pronto."
+      ],
+      "turns_english": [],
+      "shown": "Escenario: Te acercas al Sr. Roberto Mendoza, un colega veterano y especialista en conducta escolar, para pedirle orientación profesional sobre la gestión del aula durante tu primer año como docente.",
+      "shown_english": "Scenario: You approach Mr. Roberto Mendoza, a veteran colleague and behavior specialist, to ask for professional guidance on classroom management during your first year as a teacher.\n\nTurno 1: Hello, colleague. I see you have some doubts about group dynamics. What would you say is the biggest challenge you are facing right now with your students?\nTurno 2: I completely understand that situation. Have you tried implementing any specific strategy to mitigate those interruptions and, if so, why do you think it didn't work?\nTurno 3: That is a common approach at the beginning. How would you feel if we redesign the classroom rules together to give the students more autonomy?\nTurno 4: That seems like an excellent initiative to start changing the classroom environment. Much success with that, and see you soon."
+    },
+    {
+      "type": "qa",
+      "topic": "using tablets for reading practice in 1st grade",
+      "task": {
+        "instructions": "Grabe una sola respuesta en voz alta para ambas preguntas.\nSalude a la persona mencionada en el escenario y diríjase a ella por su nombre.\nResponda a cada pregunta detalladamente.",
+        "instructions_english": "Record a single spoken answer for both questions.\nGreet the person mentioned in the scenario and address them by name.\nAnswer each question in detail.",
+        "heading": "Preguntas",
+        "heading_english": "Questions",
+        "content": "Escenario: Durante la junta de planeación académica, la subdirectora, la Dra. Elena Morales, te pregunta sobre la integración pedagógica de las tabletas digitales en el programa de lectura de primer grado.\n\nPregunta 1: ¿Cómo planea incorporar el uso de tabletas en las rutinas diarias de lectura y qué aplicaciones específicas utilizará?\n\nPregunta 2: Desde una perspectiva metodológica, ¿cuáles son los beneficios de esta tecnología frente a los métodos impresos tradicionales y cómo mitiga los posibles riesgos de distracción en niños de esta edad?",
+        "content_english": "Scenario: During the academic planning meeting, the assistant principal, Dr. Elena Morales, asks you about the pedagogical integration of digital tablets in the first-grade reading program.\n\nPregunta 1: How do you plan to incorporate the use of tablets into daily reading routines and what specific applications will you use?\n\nPregunta 2: From a methodological perspective, what are the benefits of this technology compared to traditional printed methods and how do you mitigate potential distraction risks in children of this age?",
+        "spanish": "Grabe una sola respuesta en voz alta para ambas preguntas.\nSalude a la persona mencionada en el escenario y diríjase a ella por su nombre.\nResponda a cada pregunta detalladamente.\n\nPreguntas\nEscenario: Durante la junta de planeación académica, la subdirectora, la Dra. Elena Morales, te pregunta sobre la integración pedagógica de las tabletas digitales en el programa de lectura de primer grado.\n\nPregunta 1: ¿Cómo planea incorporar el uso de tabletas en las rutinas diarias de lectura y qué aplicaciones específicas utilizará?\n\nPregunta 2: Desde una perspectiva metodológica, ¿cuáles son los beneficios de esta tecnología frente a los métodos impresos tradicionales y cómo mitiga los posibles riesgos de distracción en niños de esta edad?",
+        "english": "Record a single spoken answer for both questions.\nGreet the person mentioned in the scenario and address them by name.\nAnswer each question in detail.\n\nQuestions\nScenario: During the academic planning meeting, the assistant principal, Dr. Elena Morales, asks you about the pedagogical integration of digital tablets in the first-grade reading program.\n\nPregunta 1: How do you plan to incorporate the use of tablets into daily reading routines and what specific applications will you use?\n\nPregunta 2: From a methodological perspective, what are the benefits of this technology compared to traditional printed methods and how do you mitigate potential distraction risks in children of this age?"
+      },
+      "questions": [
+        "¿Cómo planea incorporar el uso de tabletas en las rutinas diarias de lectura y qué aplicaciones específicas utilizará?",
+        "Desde una perspectiva metodológica, ¿cuáles son los beneficios de esta tecnología frente a los métodos impresos tradicionales y cómo mitiga los posibles riesgos de distracción en niños de esta edad?"
+      ],
+      "questions_english": [],
+      "shown": "Escenario: Durante la junta de planeación académica, la subdirectora, la Dra. Elena Morales, te pregunta sobre la integración pedagógica de las tabletas digitales en el programa de lectura de primer grado.",
+      "shown_english": "Scenario: During the academic planning meeting, the assistant principal, Dr. Elena Morales, asks you about the pedagogical integration of digital tablets in the first-grade reading program.\n\nPregunta 1: How do you plan to incorporate the use of tablets into daily reading routines and what specific applications will you use?\n\nPregunta 2: From a methodological perspective, what are the benefits of this technology compared to traditional printed methods and how do you mitigate potential distraction risks in children of this age?"
+    },
+    {
+      "type": "presentation",
+      "topic": "4th grade, science: simple machines",
+      "task": {
+        "instructions": "Presente a su clase una breve exposición sobre las máquinas simples.\nIntroduzca el concepto principal.\nExplique dos o tres ideas importantes.\nProporcione un ejemplo práctico.\nConecte el tema con la vida cotidiana de los estudiantes.\nUtilice vocabulario académico apropiado.\nTermine con una breve conclusión o transición.",
+        "instructions_english": "Give a short presentation to your class about simple machines.\nIntroduce the main concept.\nExplain two or three important ideas.\nProvide a practical example.\nConnect the topic to the students' daily lives.\nUse appropriate academic vocabulary.\nEnd with a brief conclusion or transition.",
+        "heading": "Presentación",
+        "heading_english": "Presentation",
+        "content": "Grado: Cuarto grado\nTema: Las máquinas simples en la vida diaria\nInformación de apoyo:\n- La palanca y el plano inclinado facilitan el trabajo diario.\n- Las máquinas simples reducen la fuerza necesaria para mover objetos.\n- Ejemplos comunes incluyen tijeras, rampas y poleas en el patio de la escuela.",
+        "content_english": "Grade: Fourth grade\nTopic: Simple machines in daily life\nSupport information:\n- The lever and the inclined plane make daily work easier.\n- Simple machines reduce the force needed to move objects.\n- Common examples include scissors, ramps, and pulleys on the school playground.",
+        "spanish": "Presente a su clase una breve exposición sobre las máquinas simples.\nIntroduzca el concepto principal.\nExplique dos o tres ideas importantes.\nProporcione un ejemplo práctico.\nConecte el tema con la vida cotidiana de los estudiantes.\nUtilice vocabulario académico apropiado.\nTermine con una breve conclusión o transición.\n\nPresentación\nGrado: Cuarto grado\nTema: Las máquinas simples en la vida diaria\nInformación de apoyo:\n- La palanca y el plano inclinado facilitan el trabajo diario.\n- Las máquinas simples reducen la fuerza necesaria para mover objetos.\n- Ejemplos comunes incluyen tijeras, rampas y poleas en el patio de la escuela.",
+        "english": "Give a short presentation to your class about simple machines.\nIntroduce the main concept.\nExplain two or three important ideas.\nProvide a practical example.\nConnect the topic to the students' daily lives.\nUse appropriate academic vocabulary.\nEnd with a brief conclusion or transition.\n\nPresentation\nGrade: Fourth grade\nTopic: Simple machines in daily life\nSupport information:\n- The lever and the inclined plane make daily work easier.\n- Simple machines reduce the force needed to move objects.\n- Common examples include scissors, ramps, and pulleys on the school playground."
+      }
+    },
+    {
+      "type": "situation",
+      "topic": "holding the end-of-year celebration at school or at a city park",
+      "task": {
+        "instructions": "Responda a la Sra. Elena Cárdenas en una grabación de dos minutos.\nSalude a la Sra. Cárdenas por su nombre.\nEstablezca claramente su preferencia o recomendación entre las dos opciones presentadas.\nProporcione al menos dos razones convincentes para apoyar su elección.\nExplique cómo esta decisión beneficia a los estudiantes, a las familias o a la escuela.\nAborde las consecuencias prácticas de su recomendación.",
+        "instructions_english": "Respond to Ms. Elena Cárdenas in a two-minute recording.\nGreet Ms. Cárdenas by name.\nClearly state your preference or recommendation between the two presented options.\nProvide at least two convincing reasons to support your choice.\nExplain how this decision benefits the students, families, or the school.\nAddress the practical consequences of your recommendation.",
+        "heading": "Situación",
+        "heading_english": "Situation",
+        "content": "La Sra. Elena Cárdenas, directora de la Escuela Primaria El Encino, está evaluando el lugar para la celebración de fin de año escolar.\nSe debate entre realizar el evento en las instalaciones de la escuela para mantener un ambiente controlado y accesible, o celebrarlo en un parque público de la ciudad para ofrecer un espacio más amplio y recreativo al aire libre.\nLa directora Cárdenas le pide a usted su recomendación profesional sobre cuál opción elegir para el bienestar de toda la comunidad escolar.",
+        "content_english": "Ms. Elena Cárdenas, principal of El Encino Elementary School, is evaluating the location for the end-of-year school celebration.\nThere is a debate between holding the event at the school facilities to maintain a controlled and accessible environment, or celebrating it at a city public park to offer a broader and more recreational outdoor space.\nPrincipal Cárdenas asks you for your professional recommendation on which option to choose for the well-being of the entire school community.",
+        "spanish": "Responda a la Sra. Elena Cárdenas en una grabación de dos minutos.\nSalude a la Sra. Cárdenas por su nombre.\nEstablezca claramente su preferencia o recomendación entre las dos opciones presentadas.\nProporcione al menos dos razones convincentes para apoyar su elección.\nExplique cómo esta decisión beneficia a los estudiantes, a las familias o a la escuela.\nAborde las consecuencias prácticas de su recomendación.\n\nSituación\nLa Sra. Elena Cárdenas, directora de la Escuela Primaria El Encino, está evaluando el lugar para la celebración de fin de año escolar.\nSe debate entre realizar el evento en las instalaciones de la escuela para mantener un ambiente controlado y accesible, o celebrarlo en un parque público de la ciudad para ofrecer un espacio más amplio y recreativo al aire libre.\nLa directora Cárdenas le pide a usted su recomendación profesional sobre cuál opción elegir para el bienestar de toda la comunidad escolar.",
+        "english": "Respond to Ms. Elena Cárdenas in a two-minute recording.\nGreet Ms. Cárdenas by name.\nClearly state your preference or recommendation between the two presented options.\nProvide at least two convincing reasons to support your choice.\nExplain how this decision benefits the students, families, or the school.\nAddress the practical consequences of your recommendation.\n\nSituation\nMs. Elena Cárdenas, principal of El Encino Elementary School, is evaluating the location for the end-of-year school celebration.\nThere is a debate between holding the event at the school facilities to maintain a controlled and accessible environment, or celebrating it at a city public park to offer a broader and more recreational outdoor space.\nPrincipal Cárdenas asks you for your professional recommendation on which option to choose for the well-being of the entire school community."
+      }
+    }
+  ],
+  "writing": [
+    {
+      "type": "correspondence",
+      "topic": "a parent asking whether their child should repeat 1st grade",
+      "task": {
+        "instructions": "Escriba una respuesta formal en español a la carta recibida.\nUtilice un saludo formal apropiado que termine con dos puntos.\nAborde detalladamente cada una de las preguntas e inquietudes planteadas por la madre sobre la retención escolar.\nIncluya una despedida formal y firme con su nombre y cargo.",
+        "instructions_english": "Write a formal reply in Spanish to the received letter.\nUse an appropriate formal greeting ending with a colon.\nAddress in detail each of the questions and concerns raised by the mother regarding school retention.\nInclude a formal closing and sign with your name and title.",
+        "heading": "Carta de la Sra. Carmen Garza (madre de familia)",
+        "heading_english": "Letter from Mrs. Carmen Garza (parent)",
+        "content": "12 de mayo de 2024\n\nEstimada maestra de primer grado:\n\nLe escribo desde la Primaria Oak Creek para expresarle mi profunda preocupación sobre el progreso académico de mi hijo Mateo durante este ciclo escolar.\n\nHe notado que Mateo ha tenido dificultades significativas con la lectura y la escritura en español, y me inquieta que no esté preparado para el segundo grado.\n\nQuisiera saber su opinión profesional sobre si considera que Mateo debería repetir el primer grado para consolidar sus bases.\n\nAdemás, me gustaría saber qué apoyo adicional ofrece la escuela durante el verano y cómo podemos colaborar en casa para evitar el rezago.\n\nAtentamente,\n\nCarmen Garza\nMadre de familia",
+        "content_english": "May 12, 2024\n\nDear first-grade teacher:\n\nI am writing to you from Oak Creek Elementary to express my deep concern regarding my son Mateo's academic progress during this school year.\n\nI have noticed that Mateo has had significant difficulties with reading and writing in Spanish, and I am worried that he is not prepared for second grade.\n\nI would like to know your professional opinion on whether you consider that Mateo should repeat first grade to solidify his foundations.\n\nIn addition, I would like to know what additional support the school offers during the summer and how we can collaborate at home to prevent falling behind.\n\nSincerely,\n\nCarmen Garza\nParent",
+        "spanish": "Escriba una respuesta formal en español a la carta recibida.\nUtilice un saludo formal apropiado que termine con dos puntos.\nAborde detalladamente cada una de las preguntas e inquietudes planteadas por la madre sobre la retención escolar.\nIncluya una despedida formal y firme con su nombre y cargo.\n\nCarta de la Sra. Carmen Garza (madre de familia)\n12 de mayo de 2024\n\nEstimada maestra de primer grado:\n\nLe escribo desde la Primaria Oak Creek para expresarle mi profunda preocupación sobre el progreso académico de mi hijo Mateo durante este ciclo escolar.\n\nHe notado que Mateo ha tenido dificultades significativas con la lectura y la escritura en español, y me inquieta que no esté preparado para el segundo grado.\n\nQuisiera saber su opinión profesional sobre si considera que Mateo debería repetir el primer grado para consolidar sus bases.\n\nAdemás, me gustaría saber qué apoyo adicional ofrece la escuela durante el verano y cómo podemos colaborar en casa para evitar el rezago.\n\nAtentamente,\n\nCarmen Garza\nMadre de familia",
+        "english": "Write a formal reply in Spanish to the received letter.\nUse an appropriate formal greeting ending with a colon.\nAddress in detail each of the questions and concerns raised by the mother regarding school retention.\nInclude a formal closing and sign with your name and title.\n\nLetter from Mrs. Carmen Garza (parent)\nMay 12, 2024\n\nDear first-grade teacher:\n\nI am writing to you from Oak Creek Elementary to express my deep concern regarding my son Mateo's academic progress during this school year.\n\nI have noticed that Mateo has had significant difficulties with reading and writing in Spanish, and I am worried that he is not prepared for second grade.\n\nI would like to know your professional opinion on whether you consider that Mateo should repeat first grade to solidify his foundations.\n\nIn addition, I would like to know what additional support the school offers during the summer and how we can collaborate at home to prevent falling behind.\n\nSincerely,\n\nCarmen Garza\nParent"
+      }
+    },
+    {
+      "type": "lesson_plan",
+      "topic": "Kindergarten, social studies: family traditions",
+      "task": {
+        "instructions": "Escriba un ensayo argumentativo dirigido a los administradores escolares en el que analice la política del distrito sobre la inclusión de las tradiciones familiares en el currículo de historia y estudios sociales de kindergarten.\nSustente su postura indicando un mínimo de dos ventajas pedagógicas y dos desafíos de implementación de esta política, utilizando vocabulario preciso de nivel B2 y un tono formal.",
+        "instructions_english": "Write an argumentative essay addressed to school administrators analyzing the district policy on the inclusion of family traditions in the kindergarten history and social studies curriculum.\nSupport your position by indicating a minimum of two pedagogical advantages and two implementation challenges of this policy, using precise B2-level vocabulary and a formal tone.",
+        "heading": "Ensayo de política educativa",
+        "heading_english": "Educational policy essay",
+        "content": "Grado: K\nMateria: Estudios Sociales\nTEKS: TEKS 113.11 Estudios Sociales, Kindergarten\nTema: La representación institucional de las tradiciones familiares en el aula\nObjetivo: Evaluar de manera crítica el impacto de integrar las costumbres del hogar en el desarrollo de la identidad cívica y la cohesión comunitaria de los estudiantes más jóvenes.",
+        "content_english": "Grade: K\nSubject: Social Studies\nTEKS: TEKS 113.11 Social Studies, Kindergarten\nTopic: Institutional representation of family traditions in the classroom\nObjective: Critically evaluate the impact of integrating household customs on the development of civic identity and community cohesion in the youngest students.",
+        "spanish": "Escriba un ensayo argumentativo dirigido a los administradores escolares en el que analice la política del distrito sobre la inclusión de las tradiciones familiares en el currículo de historia y estudios sociales de kindergarten.\nSustente su postura indicando un mínimo de dos ventajas pedagógicas y dos desafíos de implementación de esta política, utilizando vocabulario preciso de nivel B2 y un tono formal.\n\nEnsayo de política educativa\nGrado: K\nMateria: Estudios Sociales\nTEKS: TEKS 113.11 Estudios Sociales, Kindergarten\nTema: La representación institucional de las tradiciones familiares en el aula\nObjetivo: Evaluar de manera crítica el impacto de integrar las costumbres del hogar en el desarrollo de la identidad cívica y la cohesión comunitaria de los estudiantes más jóvenes.",
+        "english": "Write an argumentative essay addressed to school administrators analyzing the district policy on the inclusion of family traditions in the kindergarten history and social studies curriculum.\nSupport your position by indicating a minimum of two pedagogical advantages and two implementation challenges of this policy, using precise B2-level vocabulary and a formal tone.\n\nEducational policy essay\nGrade: K\nSubject: Social Studies\nTEKS: TEKS 113.11 Social Studies, Kindergarten\nTopic: Institutional representation of family traditions in the classroom\nObjective: Critically evaluate the impact of integrating household customs on the development of civic identity and community cohesion in the youngest students."
+      }
+    }
+  ]
+}

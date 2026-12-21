@@ -167,7 +167,7 @@ class PromptGenerationTests(TestCase):
         self.assertNotIn('two advantages', instruction)
 
     def test_level_guidance_is_included_per_level(self):
-        for level, marker in [('A1', 'Very simple'), ('B2', 'Abstract or civic')]:
+        for level, marker in [('A1', 'Very simple'), ('B2', 'abstract or policy-level')]:
             with self._generate_returning() as gen:
                 self.service.generate_task('essay', level)
             instruction = gen.call_args.args[0]

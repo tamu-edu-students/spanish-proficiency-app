@@ -1,0 +1,577 @@
+{
+  "id": "pre_2",
+  "kind": "pre",
+  "level": "B2",
+  "listening": [
+    {
+      "level": "B2",
+      "selection_type": "dialogue",
+      "title": "La planeación de la excursión al museo de ciencias",
+      "speakers": [
+        {
+          "name": "Maestra Carmen Morales",
+          "role": "Maestra de cuarto grado"
+        },
+        {
+          "name": "Maestro Javier Valdés",
+          "role": "Maestro de tercer grado"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Maestra Carmen Morales",
+          "text": "Javier, necesito que revisemos los últimos detalles logísticos para la excursión conjunta de tercer y cuarto grado al Museo de Ciencias Naturales la próxima semana."
+        },
+        {
+          "speaker": "Maestro Javier Valdés",
+          "text": "Claro que sí, Carmen. Ya tengo firmadas las autorizaciones de la gran mayoría de los estudiantes, aunque me preocupa que algunos padres aún no hayan entregado los fondos necesarios para el transporte."
+        },
+        {
+          "speaker": "Maestra Carmen Morales",
+          "text": "Ese es un obstáculo recurrente; ojalá la administración nos permita utilizar el fondo de emergencia del programa bilingüe para cubrir esos costos pendientes antes del martes."
+        },
+        {
+          "speaker": "Maestro Javier Valdés",
+          "text": "Sería una excelente solución para que ningún alumno se quede sin participar, sobre todo considerando que el taller interactivo sobre los ecosistemas tejanos requiere cupo lleno."
+        },
+        {
+          "speaker": "Maestra Carmen Morales",
+          "text": "Exactamente. Además, hablé con el coordinador de autobuses y me confirmó que el vehículo adaptado para estudiantes con movilidad reducida ya está reservado y confirmado."
+        },
+        {
+          "speaker": "Maestro Javier Valdés",
+          "text": "Qué alivio escuchar eso, porque la madre de Mateo insistió mucho en que hubiera accesibilidad total durante las caminatas por las exhibiciones de paleontología."
+        },
+        {
+          "speaker": "Maestra Carmen Morales",
+          "text": "Sí, tomé nota de eso desde nuestra primera reunión. Por otro lado, recuerda que debemos tener listas las guías de observación traducidas al español para que los grupos trabajen de manera equitativa."
+        },
+        {
+          "speaker": "Maestro Javier Valdés",
+          "text": "Las tengo listas en mi escritorio, aunque sugiero que esta vez los equipos sean mixtos entre ambos grados para fomentar la colaboración entre los estudiantes mayores y los menores."
+        },
+        {
+          "speaker": "Maestra Carmen Morales",
+          "text": "Me parece una propuesta sumamente acertada que enriquecerá la experiencia académica de todos. Te propongo que nos reunamos mañana temprano para ultimar la distribución de los equipos."
+        },
+        {
+          "speaker": "Maestro Javier Valdés",
+          "text": "Trato hecho. Nos vemos mañana en mi salón a las siete y media para finalizar el reporte y enviárselo a la directora."
+        }
+      ],
+      "questions": [
+        {
+          "question": "¿Qué aspecto específico de la logística preocupa al maestro Javier?",
+          "options": [
+            "La falta de confirmación del autobús adaptado para movilidad reducida",
+            "La falta de entrega de fondos para el transporte por parte de algunos padres",
+            "La cancelación del taller interactivo sobre los ecosistemas tejanos",
+            "La escasez de guías de observación traducidas al español"
+          ],
+          "answer": "La falta de entrega de fondos para el transporte por parte de algunos padres",
+          "explanation": "El maestro Javier menciona explícitamente que le preocupa que algunos padres aún no hayan entregado los fondos necesarios para el transporte.",
+          "explanation_english": "Teacher Javier explicitly mentions that he is worried that some parents have not yet delivered the necessary funds for transportation."
+        },
+        {
+          "question": "¿Cuál es el propósito principal de la conversación entre los dos maestros?",
+          "options": [
+            "Organizar una reunión con la directora de la escuela primaria",
+            "Planificar el currículo de ciencias naturales para el próximo semestre",
+            "Resolver los problemas de disciplina en el programa bilingüe",
+            "Revisar los últimos detalles logísticos para una excursión escolar conjunta"
+          ],
+          "answer": "Revisar los últimos detalles logísticos para una excursión escolar conjunta",
+          "explanation": "Desde el inicio, la maestra Carmen indica que necesitan revisar los últimos detalles logísticos para la excursión conjunta al museo.",
+          "explanation_english": "From the beginning, teacher Carmen indicates that they need to review the final logistical details for the joint museum excursion."
+        },
+        {
+          "question": "¿Qué se puede inferir razonablemente sobre la solución al problema financiero que menciona Carmen?",
+          "options": [
+            "Los padres pagarán el doble en la siguiente excursión escolar",
+            "Los maestros pagarán el costo de su propio bolsillo",
+            "Se cancelará la participación de los alumnos sin recursos",
+            "Es probable que la administración autorice usar un fondo especial"
+          ],
+          "answer": "Es probable que la administración autorice usar un fondo especial",
+          "explanation": "Carmen expresa su deseo de que la administración les permita usar el fondo de emergencia del programa bilingüe, lo que sugiere que es una vía viable.",
+          "explanation_english": "Carmen expresses her wish that the administration allow them to use the bilingual program's emergency fund, suggesting it is a viable avenue."
+        },
+        {
+          "question": "¿Qué actitud demuestra la maestra Carmen al responder a la sugerencia de Javier sobre los equipos mixtos?",
+          "options": [
+            "Escepticismo y rechazo hacia las nuevas metodologías pedagógicas",
+            "Aprobación entusiasta hacia una estrategia que enriquece la experiencia",
+            "Preocupación por el aumento excesivo en la carga de trabajo",
+            "Indiferencia ante la propuesta de integración entre diferentes grados"
+          ],
+          "answer": "Aprobación entusiasta hacia una estrategia que enriquece la experiencia",
+          "explanation": "Carmen califica la propuesta como sumamente acertada y señala que enriquecerá la experiencia académica, mostrando apoyo total.",
+          "explanation_english": "Carmen describes the proposal as extremely correct and points out that it will enrich the academic experience, showing total support."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "two teachers planning a joint field trip to a science museum",
+      "audio": "pre_2_L1.mp3"
+    },
+    {
+      "level": "B2",
+      "selection_type": "narrative",
+      "title": "La Tradicion Navidena de los Tamales",
+      "speakers": [
+        {
+          "name": "Dona Carmen",
+          "role": "Abuela y colaboradora comunitaria"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Dona Carmen",
+          "text": "Muy buenos dias a todos los estudiantes y estimados maestros de la escuela primaria. Me llamo Carmen Gomez, y como abuela de dos alumnos en este programa bilingue, hoy vine a compartirles como mi familia preserva nuestras raices cada ano preparando los tradicionales tamales durante las fiestas decembrinas. Para nosotros, este proceso no es simplemente cocinar, sino un ritual sagrado de unificacion familiar que comienza semanas antes de la Nochebuena. Todo se inicia cuando nos reunimos en la cocina para planificar las cantidades y comprar los ingredientes mas frescos en el mercado local. Mis hijos se encargan de conseguir las hojas de maiz secas y la carne de cerdo de la mejor calidad, mientras que los nietos mas pequenos ayudan a desgranar el maiz y limpiar las hojas con sumo cuidado para que no se rompan."
+        },
+        {
+          "speaker": "Dona Carmen",
+          "text": "El dia de la elaboracion, que llamamos la tamalada, nos levantamos antes del amanecer para cocer la carne lentamente con ajo, cebolla y chiles secos hasta que quede sumamente tierna y facil de deshebrar. Mientras tanto, la masa se bate con paciencia durante horas junto con el caldo y la manteca hasta lograr una textura esponjosa y ligera, lo cual es fundamental para que el tamal no quede pesado. Una vez que todos los componentes estan listos, nos sentamos alrededor de la mesa grande formando una cadena de produccion donde cada quien tiene una tarea especifica: unos untan la masa sobre la hoja, otros anaden el guiso picante y los mas experimentados cierran y amarran los paquetes con tiras de la misma hoja de maiz."
+        },
+        {
+          "speaker": "Dona Carmen",
+          "text": "Finalmente, acomodamos todos los tamales verticalmente en vaporeras gigantes para cocinarlos a fuego lento durante aproximadamente dos horas. El aroma que inunda toda la casa es inconfundible y anuncia la llegada oficial de la navidad a nuestro hogar. A pesar del cansancio fisico despues de tantas horas de labor continua, la satisfaccion de ver la mesa llena de familiares y amigos disfrutando de nuestro esfuerzo colectivo hace que todo valga la pena. Al terminar de cenar, nos aseguramos de repartir paquetes a nuestros vecinos y maestros para que ellos tambien degusten el fruto de nuestra tradicion, reafirmando asi el sentido de comunidad que tanto valoramos aqui en Texas."
+        }
+      ],
+      "questions": [
+        {
+          "question": "Segun el texto, ¿que hacen los nietos mas pequenos durante los preparativos previos?",
+          "options": [
+            "Baten la masa durante horas con el caldo",
+            "Cocinan la carne lentamente con chiles secos",
+            "Desgranan el maiz y limpian las hojas cuidadosamente",
+            "Compran la carne de cerdo en el mercado local"
+          ],
+          "answer": "Desgranan el maiz y limpian las hojas cuidadosamente",
+          "explanation": "El texto indica explicitamente que los nietos mas pequenos ayudan a desgranar el maiz y limpiar las hojas con sumo cuidado.",
+          "explanation_english": "The text explicitly indicates that the youngest grandchildren help shell the corn and clean the leaves with great care."
+        },
+        {
+          "question": "Cual es el tema principal de esta seleccion?",
+          "options": [
+            "Las dificultades logisticas de organizar una reunion grande antes de la Nochebuena",
+            "El impacto del programa bilingue en la participacion de las abuelas en la escuela primaria",
+            "El proceso detallado y el significado cultural de preparar tamales en familia durante las fiestas",
+            "La importancia de comprar ingredientes frescos unicamente en los mercados locales de Texas"
+          ],
+          "answer": "El proceso detallado y el significado cultural de preparar tamales en familia durante las fiestas",
+          "explanation": "La seleccion narra cronologicamente los pasos para hacer tamales y destaca como este ritual une a la familia y a la comunidad.",
+          "explanation_english": "The selection chronologically narrates the steps to make tamales and highlights how this ritual brings the family and community together."
+        },
+        {
+          "question": "Que se puede inferir razonablemente sobre la relacion entre la familia y la comunidad?",
+          "options": [
+            "La comunidad obliga a la familia a realizar la tamalada publica frente a la escuela",
+            "La familia valora compartir su tradicion con otros al regalar tamales a los vecinos y maestros",
+            "Los vecinos son quienes realmente ayudan a amasar y preparar los tamales cada ano",
+            "La familia prefiere mantener su receta en secreto para evitar que los vecinos la copien"
+          ],
+          "answer": "La familia valora compartir su tradicion con otros al regalar tamales a los vecinos y maestros",
+          "explanation": "Se infiere este aprecio comunitario porque la abuela menciona que reparten paquetes a vecinos y maestros para reafirmar el sentido de comunidad.",
+          "explanation_english": "This community appreciation is inferred because the grandmother mentions that they distribute packages to neighbors and teachers to reaffirm the sense of community."
+        },
+        {
+          "question": "Cual es la actitud principal de la hablante al reflexionar sobre el final de la tamalada?",
+          "options": [
+            "De nostalgia por las tradiciones que se han perdido completamente en la actualidad",
+            "De profunda satisfaccion y orgullo por el esfuerzo colectivo a pesar del cansancio",
+            "De frustracion debido a la falta de colaboracion de los miembros mas jovenes",
+            "De preocupacion por los altos costos de los ingredientes necesarios para la receta"
+          ],
+          "answer": "De profunda satisfaccion y orgullo por el esfuerzo colectivo a pesar del cansancio",
+          "explanation": "La hablante expresa que, a pesar del cansancio fisico, la satisfaccion de ver a todos disfrutar hace que todo valga la pena.",
+          "explanation_english": "The speaker expresses that, despite physical exhaustion, the satisfaction of seeing everyone enjoy makes it all worthwhile."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "a grandmother telling students how her family makes tamales for the holidays",
+      "audio": "pre_2_L2.mp3"
+    },
+    {
+      "level": "B2",
+      "selection_type": "informational",
+      "title": "El Proceso de Identificación para el Programa Bilingüe",
+      "speakers": [
+        {
+          "name": "Dra. Elena Vargas",
+          "role": "Coordinadora de Programas Bilingües"
+        }
+      ],
+      "script": [
+        {
+          "speaker": "Dra. Elena Vargas",
+          "text": "Bienvenidos, estimados colegas, a este episodio especial de nuestro pódcast escolar, diseñado para profundizar en cómo identificamos a nuestros estudiantes para los servicios bilingües y de doble inmersión en nuestra escuela primaria. Como educadores, es fundamental que comprendamos este procedimiento normativo no solo como un requisito burocrático, sino como el primer paso crucial para garantizar que cada alumno que ingresa a nuestras aulas reciba el apoyo lingüístico adecuado desde su primer día de clases. El proceso inicia en el momento de la inscripción, cuando los padres o tutores completan la encuesta de la lengua materna en el hogar. Si el inglés no es el idioma principal indicado, o si se habla otro idioma en el entorno familiar, el distrito procede a administrar una evaluación de dominio del idioma inglés aprobada por el estado, la cual medirá las destrezas de comprensión auditiva, expresión oral, lectura y escritura en el caso de los grados superiores."
+        },
+        {
+          "speaker": "Dra. Elena Vargas",
+          "text": "Una vez obtenidos estos resultados cuantitativos, se convoca al Comité de Evaluación de Idiomas, conocido en nuestro distrito como el LPAC. Este comité, compuesto por un administrador escolar, un maestro bilingüe certificado, un miembro del personal docente regular y los padres del estudiante, analiza de manera integral el perfil académico y lingüístico del alumno. No nos basamos únicamente en una puntuación numérica estricta; evaluamos también las muestras de su trabajo diario, su desenvolvimiento en el aula y las recomendaciones específicas de sus maestros anteriores. Si el comité determina que el estudiante tiene dominio limitado del inglés y que el programa bilingüe es el más idóneo para fomentar su desarrollo cognitivo y bilingüe, se recomienda formalmente la colocación en el programa, requiriendo siempre la autorización y firma por escrito de los padres para proceder con la matriculación definitiva."
+        },
+        {
+          "speaker": "Dra. Elena Vargas",
+          "text": "Es vital recordar que este seguimiento no culmina con la admisión al programa. La meta a largo plazo es que los estudiantes alcancen un dominio académico y fluido tanto en español como en inglés, permitiéndoles eventualmente salir del programa con las destrezas necesarias para el éxito académico futuro. Agradezco profundamente su dedicación diaria y su compromiso inquebrantable con la equidad educativa de nuestros niños. Los invito a consultar los recursos adicionales en nuestra plataforma interna para mantenerse actualizados sobre las normativas vigentes y las mejores prácticas pedagógicas en la enseñanza bilingüe."
+        }
+      ],
+      "questions": [
+        {
+          "question": "¿Cuál es el primer documento o paso que se requiere al iniciar el proceso de identificación para los servicios bilingües?",
+          "options": [
+            "La encuesta de la lengua materna en el hogar completada por los padres",
+            "La evaluación estandarizada de dominio del inglés administrada en el aula",
+            "La autorización formal firmada por el director de la escuela primaria",
+            "La recomendación escrita del comité LPAC antes de la inscripción"
+          ],
+          "answer": "La encuesta de la lengua materna en el hogar completada por los padres",
+          "explanation": "El texto señala explícitamente que el proceso inicia en el momento de la inscripción cuando los padres completan la encuesta de la lengua materna.",
+          "explanation_english": "The text explicitly states that the process begins at the time of registration when parents complete the home language survey."
+        },
+        {
+          "question": "¿Cuál es el propósito principal de este episodio del pódcast escolar dirigido a los maestros bilingües?",
+          "options": [
+            "Explicar detalladamente el procedimiento normativo para identificar a los alumnos que recibirán servicios bilingües",
+            "Discutir los problemas presupuestarios que afectan la expansión del programa de doble inmersión en la primaria",
+            "Convencer a los padres de familia sobre los beneficios académicos de aprender una segunda lengua",
+            "Criticar los requisitos burocráticos impuestos por el estado en la evaluación de los estudiantes de inglés"
+          ],
+          "answer": "Explicar detalladamente el procedimiento normativo para identificar a los alumnos que recibirán servicios bilingües",
+          "explanation": "La ponente indica al inicio que el episodio está diseñado para profundizar en cómo se identifican los estudiantes para los servicios bilingües y de doble inmersión.",
+          "explanation_english": "The speaker indicates at the beginning that the episode is designed to delve into how students are identified for bilingual and dual-immersion services."
+        },
+        {
+          "question": "¿Qué se puede inferir razonablemente acerca de las decisiones que toma el Comité de Evaluación de Idiomas o LPAC?",
+          "options": [
+            "Son tomadas únicamente por el maestro bilingüe certificado sin la intervención de otros miembros",
+            "Dependen exclusivamente de los resultados obtenidos en la evaluación estandarizada de dominio del inglés",
+            "Se realizan sin la necesidad de contar con la aprobación previa de los padres o tutores del alumno",
+            "Son integrales porque consideran múltiples fuentes de información más allá de una sola puntuación numérica"
+          ],
+          "answer": "Son integrales porque consideran múltiples fuentes de información más allá de una sola puntuación numérica",
+          "explanation": "Se infiere que son decisiones integrales ya que la ponente menciona que no se basan únicamente en una puntuación numérica, sino que evalúan trabajos, desenvolvimiento y recomendaciones.",
+          "explanation_english": "It can be inferred that they are comprehensive decisions because the speaker mentions that they do not rely solely on a numerical score, but evaluate coursework, performance, and recommendations."
+        },
+        {
+          "question": "¿Cómo desarrolla la ponente su punto sobre el seguimiento a largo plazo de los estudiantes en el programa?",
+          "options": [
+            "Presentando estadísticas detalladas sobre el porcentaje de estudiantes que abandonan el programa bilingüe cada año",
+            "Comparando el rendimiento académico de la escuela primaria actual con el de los distritos escolares vecinos",
+            "Describiendo los desafíos emocionales que enfrentan los niños al integrarse en un ambiente de doble inmersión",
+            "Indicando que la meta final es que los alumnos alcancen fluidez en ambos idiomas para eventualmente salir del programa con éxito"
+          ],
+          "answer": "Indicando que la meta final es que los alumnos alcancen fluidez en ambos idiomas para eventualmente salir del programa con éxito",
+          "explanation": "La ponente explica el seguimiento a largo plazo mencionando que la meta es que los estudiantes logren dominio académico en español e inglés para salir del programa.",
+          "explanation_english": "The speaker develops the long-term monitoring point by mentioning that the goal is for students to achieve academic mastery in Spanish and English to exit the program."
+        }
+      ],
+      "audio_mime": "audio/mpeg",
+      "situation": "a district podcast explaining how students are identified for bilingual services",
+      "audio": "pre_2_L3.mp3"
+    }
+  ],
+  "reading": [
+    {
+      "topic": "how early childhood play supports language development",
+      "passage": "El juego en la primera infancia trasciende la mera diversión; constituye un pilar fundamental en el desarrollo lingüístico de los niños. Durante las etapas iniciales de la vida, el cerebro infantil es excepcionalmente receptivo a los estímulos del entorno, y el juego proporciona un contexto rico y dinámico para la adquisición y consolidación del lenguaje. La interacción lúdica, ya sea individual o en grupo, fomenta la exploración activa de sonidos, palabras y estructuras gramaticales.\n\nEn particular, el juego simbólico, donde los niños adoptan roles y crean escenarios imaginarios, es un motor poderoso para el desarrollo del vocabulario y la comprensión. Al representar situaciones cotidianas o fantásticas, los niños no solo utilizan las palabras que ya conocen, sino que también se enfrentan al desafío de encontrar nuevas formas de expresarse para comunicar sus ideas y emociones. Esta práctica constante de 'ensayar' el lenguaje en un entorno seguro y estimulante fortalece la memoria semántica y la fluidez verbal.\n\nAdemás, el juego cooperativo, que implica la participación de varios niños en una actividad compartida, promueve el desarrollo de habilidades comunicativas pragmáticas. Los niños aprenden a negociar, a pedir y dar instrucciones, a expresar desacuerdos de manera constructiva y a escuchar activamente a sus compañeros. Estas interacciones sociales, mediadas por el juego, son cruciales para entender las convenciones del discurso, el uso del lenguaje en diferentes contextos y la importancia de la comunicación efectiva para alcanzar metas comunes.\n\nLa investigación en neurociencia y psicología del desarrollo ha evidenciado que las experiencias de juego ricas en interacciones verbales están asociadas con un mayor desarrollo de las redes neuronales implicadas en el procesamiento del lenguaje. Por lo tanto, ofrecer oportunidades de juego variadas y estimulantes, tanto en el hogar como en entornos educativos, no es un accesorio, sino una estrategia educativa esencial para sentar las bases de una competencia lingüística sólida y duradera.",
+      "questions": [
+        {
+          "question": "¿Cuál es la idea principal del texto?",
+          "type": "main idea",
+          "options": [
+            "El juego cooperativo como herramienta para la negociación entre niños.",
+            "El papel esencial del juego en la adquisición y desarrollo del lenguaje infantil.",
+            "Las investigaciones en neurociencia que demuestran la conexión entre juego y lenguaje.",
+            "La importancia del juego simbólico para el desarrollo del vocabulario."
+          ],
+          "answer": "El papel esencial del juego en la adquisición y desarrollo del lenguaje infantil.",
+          "explanation": "El texto aborda cómo el juego, en sus diversas formas (individual, simbólico, cooperativo), contribuye de manera fundamental a la adquisición y consolidación del lenguaje en la primera infancia, desde la exploración de sonidos hasta el desarrollo de habilidades comunicativas pragmáticas, lo cual constituye la idea central que articula todos los párrafos."
+        },
+        {
+          "question": "¿Qué se puede inferir acerca de la relación entre el juego y el desarrollo cognitivo según el texto?",
+          "type": "inference",
+          "options": [
+            "El desarrollo de redes neuronales para el lenguaje está directamente estimulado por experiencias lúdicas ricas en interacción verbal.",
+            "La falta de juego en la infancia conduce inevitablemente a problemas de aprendizaje en etapas posteriores.",
+            "El juego es una actividad secundaria que no impacta significativamente el desarrollo cognitivo.",
+            "La neurociencia ha demostrado que el juego es más importante para el desarrollo motor que para el cognitivo."
+          ],
+          "answer": "El desarrollo de redes neuronales para el lenguaje está directamente estimulado por experiencias lúdicas ricas en interacción verbal.",
+          "explanation": "El último párrafo menciona explícitamente que 'La investigación en neurociencia... ha evidenciado que las experiencias de juego ricas en interacciones verbales están asociadas con un mayor desarrollo de las redes neuronales implicadas en el procesamiento del lenguaje', lo que permite inferir una conexión directa entre el juego y la estimulación neuronal."
+        },
+        {
+          "question": "Según el texto, ¿por qué el juego simbólico es particularmente beneficioso para el desarrollo del lenguaje?",
+          "type": "interpretation",
+          "options": [
+            "Porque promueve la competencia en el uso de un vocabulario técnico específico.",
+            "Porque enseña a los niños a seguir instrucciones complejas en un contexto de juego.",
+            "Porque permite a los niños imitar a los adultos y aprender a hablar formalmente.",
+            "Porque fomenta la creación de escenarios imaginarios donde los niños practican la expresión verbal para comunicar sus ideas."
+          ],
+          "answer": "Porque fomenta la creación de escenarios imaginarios donde los niños practican la expresión verbal para comunicar sus ideas.",
+          "explanation": "El segundo párrafo explica que en el juego simbólico, 'los niños adoptan roles y crean escenarios imaginarios, [...] no solo utilizan las palabras que ya conocen, sino que también se enfrentan al desafío de encontrar nuevas formas de expresarse para comunicar sus ideas y emociones', lo que valida la opción seleccionada."
+        },
+        {
+          "question": "¿Cuál es la función del último párrafo del texto?",
+          "type": "text organization",
+          "options": [
+            "Presentar un ejemplo específico de juego cooperativo.",
+            "Concluir la argumentación principal del texto y respaldarla con evidencia científica.",
+            "Criticar las metodologías educativas tradicionales en favor del juego.",
+            "Introducir un nuevo tema sobre la neurociencia en la educación infantil."
+          ],
+          "answer": "Concluir la argumentación principal del texto y respaldarla con evidencia científica.",
+          "explanation": "El último párrafo cierra el texto reforzando la idea central sobre la importancia del juego para el desarrollo lingüístico, al mencionar la evidencia de la neurociencia y concluir que ofrecer oportunidades de juego es una 'estrategia educativa esencial', lo que cumple una función de conclusión y respaldo."
+        },
+        {
+          "question": "En el contexto del tercer párrafo, ¿qué significa la expresión 'habilidades comunicativas pragmáticas'?",
+          "type": "vocabulary in context",
+          "options": [
+            "La habilidad de usar el lenguaje de manera efectiva en interacciones sociales para lograr objetivos.",
+            "La capacidad de memorizar largas listas de palabras.",
+            "El conocimiento de las reglas formales para escribir textos académicos.",
+            "El dominio de la gramática y la sintaxis para construir oraciones complejas."
+          ],
+          "answer": "La habilidad de usar el lenguaje de manera efectiva en interacciones sociales para lograr objetivos.",
+          "explanation": "El tercer párrafo describe el juego cooperativo como promotor de 'negociar, pedir y dar instrucciones, expresar desacuerdos [...] y escuchar activamente', todas ellas acciones relacionadas con el uso del lenguaje en un contexto social para alcanzar metas comunes, lo cual define las habilidades comunicativas pragmáticas."
+        }
+      ]
+    },
+    {
+      "topic": "the history of the Spanish missions of San Antonio",
+      "passage": "Las Misiones de San Antonio, un conjunto de cinco puestos fortificados establecidos por España en el siglo XVIII, representan no solo un legado arquitectónico e histórico de incalculable valor, sino también un testimonio complejo de la interacción entre culturas y las ambiciones imperiales. Fundadas con el propósito de expandir la influencia española y evangelizar a las poblaciones indígenas, estas misiones se convirtieron en centros de vida comunitaria y económica en la frontera de la Nueva España.\n\nLa misión de San Antonio de Valero, más conocida hoy como El Álamo, fue la primera en ser establecida en 1718. Le siguieron la Purísima Concepción, San José y San Miguel de Aguayo, San Juan Capistrano y, finalmente, La Bahía (o Nuestra Señora de la Purísima Concepción de Acuña), esta última trasladada posteriormente a su ubicación actual en Goliad. Cada misión poseía tierras de cultivo, ranchos para el ganado y talleres donde los indígenas, bajo la guía de los frailes franciscanos, aprendían oficios y desarrollaban habilidades agrícolas y artesanales.\n\nSin embargo, la vida en las misiones no estuvo exenta de tensiones. Si bien se buscaba la integración y la conversión pacífica, la resistencia indígena, las enfermedades introducidas y las dificultades inherentes a la colonización marcaron la experiencia. Los frailes, a menudo, se encontraban en una posición delicada, mediando entre las autoridades civiles y militares, y las necesidades y costumbres de las comunidades nativas.\n\nTras la independencia de México en 1821 y la posterior anexión de Texas a Estados Unidos, el propósito original de las misiones cambió drásticamente. Muchas cayeron en desuso o fueron secularizadas, perdiendo su función religiosa y comunitaria. No obstante, su importancia histórica y cultural perduró, y en el siglo XX se inició un esfuerzo concertado para su preservación y restauración, culminando en su designación como Patrimonio de la Humanidad por la UNESCO en 2015. Hoy, las Misiones de San Antonio son visitadas por millones de personas, ofreciendo una ventana a un capítulo crucial de la historia de Texas y del suroeste de Estados Unidos.",
+      "questions": [
+        {
+          "question": "¿Cuál es el propósito principal del texto?",
+          "type": "author's purpose",
+          "options": [
+            "Narrar las batallas y conflictos que ocurrieron en las Misiones de San Antonio durante la independencia de México.",
+            "Explicar la importancia histórica y el desarrollo de las Misiones de San Antonio, incluyendo sus complejidades.",
+            "Describir detalladamente la arquitectura de cada una de las Misiones de San Antonio.",
+            "Argumentar a favor de la preservación de las Misiones de San Antonio como Patrimonio de la Humanidad."
+          ],
+          "answer": "Explicar la importancia histórica y el desarrollo de las Misiones de San Antonio, incluyendo sus complejidades.",
+          "explanation": "El texto abarca la fundación, el propósito original, la vida en las misiones, las tensiones, la secularización y la preservación, lo que indica un enfoque en la importancia histórica y el desarrollo evolutivo de las misiones, reconociendo también sus aspectos complejos."
+        },
+        {
+          "question": "¿Qué se puede inferir acerca de la relación entre los frailes y las poblaciones indígenas en las misiones?",
+          "type": "inference",
+          "options": [
+            "Los frailes actuaron como intermediarios en un contexto de interacciones culturales complejas y, a menudo, conflictivas.",
+            "Los frailes impusieron uniformemente sus costumbres religiosas sin considerar las de los indígenas.",
+            "Los indígenas adoptaron rápidamente las prácticas religiosas y los oficios enseñados por los frailes sin mostrar resistencia.",
+            "La relación fue puramente de imposición religiosa y cultural, sin espacio para la adaptación mutua."
+          ],
+          "answer": "Los frailes actuaron como intermediarios en un contexto de interacciones culturales complejas y, a menudo, conflictivas.",
+          "explanation": "El texto menciona que los frailes 'se encontraban en una posición delicada, mediando entre las autoridades civiles y militares, y las necesidades y costumbres de las comunidades nativas', lo que sugiere un rol de intermediación en un entorno complejo y no una imposición unilateral."
+        },
+        {
+          "question": "Según el texto, ¿cuál fue una consecuencia directa de la independencia de México para las misiones?",
+          "type": "literal comprehension",
+          "options": [
+            "Se inició un esfuerzo de restauración y preservación a gran escala.",
+            "Se fundaron nuevas misiones para expandir la influencia española.",
+            "Muchas cayeron en desuso o fueron secularizadas, perdiendo su función original.",
+            "La UNESCO las designó Patrimonio de la Humanidad."
+          ],
+          "answer": "Muchas cayeron en desuso o fueron secularizadas, perdiendo su función original.",
+          "explanation": "El tercer párrafo establece claramente que 'Tras la independencia de México en 1821... Muchas cayeron en desuso o fueron secularizadas, perdiendo su función religiosa y comunitaria'."
+        },
+        {
+          "question": "¿Qué función cumple la mención de la Misión de San Antonio de Valero (El Álamo) al inicio del segundo párrafo?",
+          "type": "text organization",
+          "options": [
+            "Introducir un ejemplo específico para ilustrar el concepto de expansión territorial española.",
+            "Destacar la misión que tuvo mayor importancia militar durante el periodo de colonización.",
+            "Presentar el caso más conocido para captar el interés del lector antes de detallar otras misiones.",
+            "Servir como punto de partida cronológico para enumerar las misiones fundadas posteriormente."
+          ],
+          "answer": "Servir como punto de partida cronológico para enumerar las misiones fundadas posteriormente.",
+          "explanation": "El texto afirma que El Álamo fue 'la primera en ser establecida en 1718', y luego procede a enumerar las misiones que le siguieron, estableciendo así un orden cronológico para la fundación de las misiones."
+        },
+        {
+          "question": "En el contexto del primer párrafo, ¿qué significa la frase 'un testimonio complejo de la interacción entre culturas y las ambiciones imperiales'?",
+          "type": "vocabulary in context",
+          "options": [
+            "Que las misiones reflejan tanto los esfuerzos de España por expandir su dominio como las diversas y a menudo conflictivas relaciones con los pueblos nativos.",
+            "Que las misiones evidencian principalmente las aspiraciones militares de España en la región.",
+            "Que las misiones son un símbolo de la armonía cultural lograda por España.",
+            "Que las misiones solo representan un legado arquitectónico sin mayor profundidad histórica o social."
+          ],
+          "answer": "Que las misiones reflejan tanto los esfuerzos de España por expandir su dominio como las diversas y a menudo conflictivas relaciones con los pueblos nativos.",
+          "explanation": "La frase 'interacción entre culturas' alude a las relaciones con los pueblos nativos, mientras que 'ambiciones imperiales' se refiere a los esfuerzos de España por expandir su dominio. El término 'complejo' sugiere que estas interacciones no fueron simples ni uniformemente pacíficas, lo cual se corrobora con la mención posterior de tensiones y resistencia."
+        }
+      ]
+    },
+    {
+      "topic": "the monarch butterfly migration between Mexico and Texas",
+      "passage": "La mariposa monarca (Danaus plexippus) realiza una de las migraciones más impresionantes y complejas del reino animal. Cada año, millones de estos frágiles insectos emprenden un viaje épico desde sus áreas de reproducción en el norte de Estados Unidos y Canadá hacia los santuarios de hibernación en los bosques de oyamel (Abies religiosa) del centro de México. Este fenómeno natural, que se repite generación tras generación, ha sido objeto de estudio y admiración durante décadas.\n\nEl ciclo de vida de la mariposa monarca es fundamental para comprender esta migración. Las mariposas nacidas en primavera y verano viven solo unas pocas semanas, tiempo suficiente para reproducirse y asegurar la continuidad de la especie. Sin embargo, la generación que nace a finales del verano y principios del otoño es diferente. Estas mariposas son más longevas, capaces de vivir hasta ocho o nueve meses, y son las encargadas de emprender el largo viaje hacia el sur. Su objetivo no es reproducirse, sino sobrevivir al invierno en un clima más favorable y, al regresar la primavera, iniciar el camino de vuelta al norte para poner sus huevos y dar vida a las siguientes generaciones.\n\nTexas juega un papel crucial en esta travesía. Para las monarcas que migran hacia México, el estado sirve como un puente vital. Durante su descenso hacia el sur, las mariposas dependen de los recursos florales disponibles en el vasto territorio texano para alimentarse y reponer energías. La disponibilidad de néctar en plantas como el algodoncillo (Asclepias spp.), su planta huésped exclusiva para la puesta de huevos, es indispensable. La salud de las poblaciones de algodoncillo a lo largo de las rutas migratorias del estado impacta directamente la viabilidad del viaje completo.\n\nSin embargo, esta migración milenaria enfrenta amenazas significativas. La pérdida de hábitat, tanto en las áreas de reproducción como en las de hibernación, es una preocupación primordial. La agricultura intensiva, el uso de pesticidas y la urbanización han reducido drásticamente las extensiones de algodoncillo y otras plantas nectaríferas. Además, el cambio climático introduce variables impredecibles, como patrones climáticos extremos o cambios en la floración, que pueden desorientar a las mariposas o afectar la disponibilidad de alimento. La conservación de los corredores migratorios y la restauración de los hábitats son, por tanto, esfuerzos esenciales para garantizar la supervivencia de esta maravilla natural.",
+      "questions": [
+        {
+          "question": "¿Cuál es la idea principal del texto?",
+          "type": "main_idea",
+          "options": [
+            "Las causas del cambio climático y su impacto directo en la reducción de las poblaciones de mariposas monarca a nivel mundial.",
+            "Los diferentes tipos de plantas que consumen las mariposas monarca durante su migración y su importancia ecológica.",
+            "El ciclo de vida detallado de la mariposa monarca y su reproducción en América del Norte.",
+            "La importancia de Texas como corredor migratorio para la mariposa monarca, las amenazas que enfrenta y la necesidad de su conservación."
+          ],
+          "answer": "La importancia de Texas como corredor migratorio para la mariposa monarca, las amenazas que enfrenta y la necesidad de su conservación.",
+          "explanation": "El texto se centra en la migración de la mariposa monarca, destacando el papel de Texas, las amenazas que enfrenta la especie (pérdida de hábitat, pesticidas, cambio climático) y la urgencia de su conservación. Las otras opciones presentan información que es secundaria o no abarca la totalidad del tema principal."
+        },
+        {
+          "question": "¿Qué se puede inferir acerca de la generación de mariposas monarca que nace a finales del verano y principios del otoño?",
+          "type": "inference",
+          "options": [
+            "Que su esperanza de vida es significativamente más corta que la de las generaciones anteriores.",
+            "Que su ruta migratoria se limita a las áreas de reproducción del norte de Estados Unidos y Canadá.",
+            "Que su principal función es reproducirse y expandir la población en el norte.",
+            "Que están biológicamente adaptadas para realizar el largo viaje migratorio hacia el sur."
+          ],
+          "answer": "Que están biológicamente adaptadas para realizar el largo viaje migratorio hacia el sur.",
+          "explanation": "El texto indica que esta generación es 'más longeva, capaz de vivir hasta ocho o nueve meses, y son las encargadas de emprender el largo viaje hacia el sur'. Esto sugiere una adaptación biológica para la migración, a diferencia de las generaciones anteriores que viven pocas semanas y cuya función principal es la reproducción en el norte."
+        },
+        {
+          "question": "Según el texto, ¿cuál es la razón principal por la que la mariposa monarca utiliza el algodoncillo (Asclepias spp.)?",
+          "type": "cause_and_effect",
+          "options": [
+            "Es la planta más abundante en los hábitats de hibernación en México.",
+            "Proporciona el néctar necesario para que las mariposas completen su viaje migratorio.",
+            "Ayuda a las mariposas a orientarse durante su migración hacia el norte.",
+            "Es la planta exclusiva donde depositan sus huevos, asegurando la supervivencia de la especie."
+          ],
+          "answer": "Es la planta exclusiva donde depositan sus huevos, asegurando la supervivencia de la especie.",
+          "explanation": "El tercer párrafo menciona que el algodoncillo es la 'planta huésped exclusiva para la puesta de huevos'. Si bien el néctar es importante para la energía (mencionado en el mismo párrafo como recurso floral), la función biológica esencial del algodoncillo para la continuidad de la especie es ser el lugar de reproducción."
+        },
+        {
+          "question": "¿Qué función cumple el tercer párrafo del texto?",
+          "type": "text_organization",
+          "options": [
+            "Contrastar las rutas migratorias de las mariposas monarca con las de otras especies de insectos.",
+            "Enfatizar el rol geográfico de Texas en el contexto de la migración completa de la especie.",
+            "Detallar los ecosistemas específicos de los bosques de oyamel en México.",
+            "Presentar una hipótesis científica sobre la orientación de las mariposas monarca."
+          ],
+          "answer": "Enfatizar el rol geográfico de Texas en el contexto de la migración completa de la especie.",
+          "explanation": "El tercer párrafo comienza diciendo 'Texas juega un papel crucial en esta travesía' y explica cómo el estado sirve de 'puente vital', mencionando la importancia de los recursos florales texanos para la alimentación y la supervivencia de las monarcas en su camino hacia México. Esto subraya la función geográfica del estado en el viaje."
+        },
+        {
+          "question": "En el contexto del último párrafo, ¿qué significa la expresión 'variables impredecibles'?",
+          "type": "vocabulary_in_context",
+          "options": [
+            "Cambios geográficos que afectan directamente las rutas de migración.",
+            "Condiciones climáticas que son consistentemente favorables para las mariposas.",
+            "Alteraciones en la flora que son fácilmente predecibles por los científicos.",
+            "Factores que son difíciles de anticipar o prever con certeza."
+          ],
+          "answer": "Factores que son difíciles de anticipar o prever con certeza.",
+          "explanation": "El último párrafo habla de 'variables impredecibles' en relación con el cambio climático, mencionando 'patrones climáticos extremos' y 'cambios en la floración'. La palabra 'impredecible' se refiere a algo que no se puede prever. Por lo tanto, 'variables impredecibles' se refiere a factores cuya ocurrencia o impacto es difícil de anticipar."
+        }
+      ]
+    }
+  ],
+  "oral": [
+    {
+      "type": "conversation",
+      "topic": "the principal interviewing the student for a 2nd-grade dual-language teaching position",
+      "task": {
+        "instructions": "Escucharas cuatro turnos de conversacion leidos en voz alta, uno a la vez, sin verlos en pantalla.\nDespues de cada tono, tendras 20 segundos para responder en voz alta como en una conversacion real.\nSaluda y dirigete a la otra persona por su nombre desde el primer turno.",
+        "instructions_english": "You will hear four conversational turns read aloud one at a time without seeing them on screen.\nAfter each tone, you will have 20 seconds to answer aloud as in a real conversation.\nGreet and address the other person by name starting from the first turn.",
+        "heading": "Conversacion",
+        "heading_english": "Conversation",
+        "content": "Escenario: Te entrevistas con el Dr. Carlos Morales, director de la Escuela Primaria El Encino, para una plaza de segundo grado en el programa de doble inmersion.\n\nTurno 1: Buenos dias, gracias por asistir. Para comenzar, ¿como fomenta usted la equidad linguistica y el desarrollo equilibrado del ingles y del espanol en un salon de segundo grado?\nTurno 2: Entiendo su punto sobre el valor de la lengua materna, pero algunos padres temen que los ninos pierdan tiempo de instruccion en ingles. ¿Como responderia a esa preocupacion de politica escolar?\nTurno 3: Considerando que tendra estudiantes con niveles muy diversos de competencia bilingue, ¿que estrategias especificas utilizaria para la diferenciacion pedagogica en la lectoescritura?\nTurno 4: Ha sido una conversacion muy estimulante sobre nuestro enfoque educativo. Le agradezco su tiempo y le deseo mucho exito. ¡Adios!",
+        "content_english": "Scenario: You are interviewing with Dr. Carlos Morales, principal of El Encino Elementary School, for a second-grade dual immersion teaching position.\n\nTurno 1: Good morning, thank you for attending. To begin, how do you promote linguistic equity and the balanced development of English and Spanish in a second-grade classroom?\nTurno 2: I understand your point about the value of the native language, but some parents worry that children lose English instructional time. How would you respond to that school policy concern?\nTurno 3: Considering you will have students with very diverse levels of bilingual proficiency, what specific strategies would you use for pedagogical differentiation in literacy?\nTurno 4: It has been a very stimulating conversation about our educational approach. I thank you for your time and wish you much success. Goodbye!",
+        "spanish": "Escucharas cuatro turnos de conversacion leidos en voz alta, uno a la vez, sin verlos en pantalla.\nDespues de cada tono, tendras 20 segundos para responder en voz alta como en una conversacion real.\nSaluda y dirigete a la otra persona por su nombre desde el primer turno.\n\nConversacion\nEscenario: Te entrevistas con el Dr. Carlos Morales, director de la Escuela Primaria El Encino, para una plaza de segundo grado en el programa de doble inmersion.\n\nTurno 1: Buenos dias, gracias por asistir. Para comenzar, ¿como fomenta usted la equidad linguistica y el desarrollo equilibrado del ingles y del espanol en un salon de segundo grado?\nTurno 2: Entiendo su punto sobre el valor de la lengua materna, pero algunos padres temen que los ninos pierdan tiempo de instruccion en ingles. ¿Como responderia a esa preocupacion de politica escolar?\nTurno 3: Considerando que tendra estudiantes con niveles muy diversos de competencia bilingue, ¿que estrategias especificas utilizaria para la diferenciacion pedagogica en la lectoescritura?\nTurno 4: Ha sido una conversacion muy estimulante sobre nuestro enfoque educativo. Le agradezco su tiempo y le deseo mucho exito. ¡Adios!",
+        "english": "You will hear four conversational turns read aloud one at a time without seeing them on screen.\nAfter each tone, you will have 20 seconds to answer aloud as in a real conversation.\nGreet and address the other person by name starting from the first turn.\n\nConversation\nScenario: You are interviewing with Dr. Carlos Morales, principal of El Encino Elementary School, for a second-grade dual immersion teaching position.\n\nTurno 1: Good morning, thank you for attending. To begin, how do you promote linguistic equity and the balanced development of English and Spanish in a second-grade classroom?\nTurno 2: I understand your point about the value of the native language, but some parents worry that children lose English instructional time. How would you respond to that school policy concern?\nTurno 3: Considering you will have students with very diverse levels of bilingual proficiency, what specific strategies would you use for pedagogical differentiation in literacy?\nTurno 4: It has been a very stimulating conversation about our educational approach. I thank you for your time and wish you much success. Goodbye!"
+      },
+      "turns": [
+        "Buenos dias, gracias por asistir. Para comenzar, ¿como fomenta usted la equidad linguistica y el desarrollo equilibrado del ingles y del espanol en un salon de segundo grado?",
+        "Entiendo su punto sobre el valor de la lengua materna, pero algunos padres temen que los ninos pierdan tiempo de instruccion en ingles. ¿Como responderia a esa preocupacion de politica escolar?",
+        "Considerando que tendra estudiantes con niveles muy diversos de competencia bilingue, ¿que estrategias especificas utilizaria para la diferenciacion pedagogica en la lectoescritura?",
+        "Ha sido una conversacion muy estimulante sobre nuestro enfoque educativo. Le agradezco su tiempo y le deseo mucho exito. ¡Adios!"
+      ],
+      "turns_english": [],
+      "shown": "Escenario: Te entrevistas con el Dr. Carlos Morales, director de la Escuela Primaria El Encino, para una plaza de segundo grado en el programa de doble inmersion.",
+      "shown_english": "Scenario: You are interviewing with Dr. Carlos Morales, principal of El Encino Elementary School, for a second-grade dual immersion teaching position.\n\nTurno 1: Good morning, thank you for attending. To begin, how do you promote linguistic equity and the balanced development of English and Spanish in a second-grade classroom?\nTurno 2: I understand your point about the value of the native language, but some parents worry that children lose English instructional time. How would you respond to that school policy concern?\nTurno 3: Considering you will have students with very diverse levels of bilingual proficiency, what specific strategies would you use for pedagogical differentiation in literacy?\nTurno 4: It has been a very stimulating conversation about our educational approach. I thank you for your time and wish you much success. Goodbye!"
+    },
+    {
+      "type": "qa",
+      "topic": "the student's plan for 5th graders to tutor 2nd graders in reading",
+      "task": {
+        "instructions": "Grabe una sola respuesta oral de sesenta segundos para ambas preguntas.\nSalude y diríjase a la Sra. Elena Morales por su nombre al comenzar su intervención.",
+        "instructions_english": "Record a single sixty-second spoken response for both questions.\nGreet and address Ms. Elena Morales by name at the beginning of your response.",
+        "heading": "Preguntas",
+        "heading_english": "Questions",
+        "content": "Escenario: La directora de instrucción, la Sra. Elena Morales, le pide detalles sobre su estrategia para implementar un programa donde los alumnos de quinto grado tutorizan en lectura a los estudiantes de segundo grado.\n\nPregunta 1: ¿Cómo estructuraría usted las sesiones semanales de lectura compartida entre los dos grupos y qué criterios usaría para formar las parejas de tutoría?\n\nPregunta 2: ¿De qué manera este programa de mentoría entre pares promueve la equidad y el desarrollo socioemocional a largo plazo para ambos grados?",
+        "content_english": "Scenario: The instructional director, Ms. Elena Morales, asks you for details about your strategy to implement a program where fifth-grade students tutor second-grade students in reading.\n\nPregunta 1: How would you structure the weekly shared reading sessions between the two groups and what criteria would you use to form the tutoring pairs?\n\nPregunta 2: In what way does this peer mentoring program promote equity and long-term social-emotional development for both grades?",
+        "spanish": "Grabe una sola respuesta oral de sesenta segundos para ambas preguntas.\nSalude y diríjase a la Sra. Elena Morales por su nombre al comenzar su intervención.\n\nPreguntas\nEscenario: La directora de instrucción, la Sra. Elena Morales, le pide detalles sobre su estrategia para implementar un programa donde los alumnos de quinto grado tutorizan en lectura a los estudiantes de segundo grado.\n\nPregunta 1: ¿Cómo estructuraría usted las sesiones semanales de lectura compartida entre los dos grupos y qué criterios usaría para formar las parejas de tutoría?\n\nPregunta 2: ¿De qué manera este programa de mentoría entre pares promueve la equidad y el desarrollo socioemocional a largo plazo para ambos grados?",
+        "english": "Record a single sixty-second spoken response for both questions.\nGreet and address Ms. Elena Morales by name at the beginning of your response.\n\nQuestions\nScenario: The instructional director, Ms. Elena Morales, asks you for details about your strategy to implement a program where fifth-grade students tutor second-grade students in reading.\n\nPregunta 1: How would you structure the weekly shared reading sessions between the two groups and what criteria would you use to form the tutoring pairs?\n\nPregunta 2: In what way does this peer mentoring program promote equity and long-term social-emotional development for both grades?"
+      },
+      "questions": [
+        "¿Cómo estructuraría usted las sesiones semanales de lectura compartida entre los dos grupos y qué criterios usaría para formar las parejas de tutoría?",
+        "¿De qué manera este programa de mentoría entre pares promueve la equidad y el desarrollo socioemocional a largo plazo para ambos grados?"
+      ],
+      "questions_english": [],
+      "shown": "Escenario: La directora de instrucción, la Sra. Elena Morales, le pide detalles sobre su estrategia para implementar un programa donde los alumnos de quinto grado tutorizan en lectura a los estudiantes de segundo grado.",
+      "shown_english": "Scenario: The instructional director, Ms. Elena Morales, asks you for details about your strategy to implement a program where fifth-grade students tutor second-grade students in reading.\n\nPregunta 1: How would you structure the weekly shared reading sessions between the two groups and what criteria would you use to form the tutoring pairs?\n\nPregunta 2: In what way does this peer mentoring program promote equity and long-term social-emotional development for both grades?"
+    },
+    {
+      "type": "presentation",
+      "topic": "4th grade, social studies: the regions of Texas",
+      "task": {
+        "instructions": "Prepare y dé una breve presentación oral a su clase de cuarto grado sobre las regiones de Texas.\nIntroduzca el tema de las cuatro regiones naturales y culturales.\nExplique dos o tres ideas importantes sobre las características geográficas y económicas de cada región.\nProporcione un ejemplo específico de cómo la geografía afecta la vida diaria.\nConecte el tema con las experiencias de los estudiantes y su comunidad local.\nUtilice vocabulario académico apropiado para el área de estudios sociales.\nTermine con una breve conclusión o transición hacia la siguiente actividad.",
+        "instructions_english": "Prepare and give a short oral presentation to your fourth-grade class about the regions of Texas.\nIntroduce the topic of the four natural and cultural regions.\nExplain two or three important ideas about the geographic and economic characteristics of each region.\nProvide a specific example of how geography affects daily life.\nConnect the topic to the students' experiences and their local community.\nUse appropriate academic vocabulary for the social studies content area.\nEnd with a brief conclusion or transition to the next activity.",
+        "heading": "Presentación",
+        "heading_english": "Presentation",
+        "content": "Grado: Cuarto grado\nTema: Las regiones de Texas y su impacto en la vida diaria\n\nInformación de apoyo:\n- Texas se divide en cuatro grandes regiones: las Planicies Costeras, las Llanuras del Norte, las Praderas y Tierras Altas, y la Región de Montañas y Cuencas.\n- Cada región tiene diferentes climas, recursos naturales y actividades económicas principales, como la agricultura, la ganadería o el petróleo.\n- Los estudiantes deben comprender cómo el medio ambiente influye en las comunidades donde vivimos hoy en día.",
+        "content_english": "Grade: Fourth grade\nTopic: The regions of Texas and their impact on daily life\n\nSupport information:\n- Texas is divided into four major regions: the Coastal Plains, the North Central Plains, the Great Plains, and the Mountains and Basins Region.\n- Each region has different climates, natural resources, and main economic activities, such as agriculture, ranching, or oil.\n- Students must understand how the environment influences the communities where we live today.",
+        "spanish": "Prepare y dé una breve presentación oral a su clase de cuarto grado sobre las regiones de Texas.\nIntroduzca el tema de las cuatro regiones naturales y culturales.\nExplique dos o tres ideas importantes sobre las características geográficas y económicas de cada región.\nProporcione un ejemplo específico de cómo la geografía afecta la vida diaria.\nConecte el tema con las experiencias de los estudiantes y su comunidad local.\nUtilice vocabulario académico apropiado para el área de estudios sociales.\nTermine con una breve conclusión o transición hacia la siguiente actividad.\n\nPresentación\nGrado: Cuarto grado\nTema: Las regiones de Texas y su impacto en la vida diaria\n\nInformación de apoyo:\n- Texas se divide en cuatro grandes regiones: las Planicies Costeras, las Llanuras del Norte, las Praderas y Tierras Altas, y la Región de Montañas y Cuencas.\n- Cada región tiene diferentes climas, recursos naturales y actividades económicas principales, como la agricultura, la ganadería o el petróleo.\n- Los estudiantes deben comprender cómo el medio ambiente influye en las comunidades donde vivimos hoy en día.",
+        "english": "Prepare and give a short oral presentation to your fourth-grade class about the regions of Texas.\nIntroduce the topic of the four natural and cultural regions.\nExplain two or three important ideas about the geographic and economic characteristics of each region.\nProvide a specific example of how geography affects daily life.\nConnect the topic to the students' experiences and their local community.\nUse appropriate academic vocabulary for the social studies content area.\nEnd with a brief conclusion or transition to the next activity.\n\nPresentation\nGrade: Fourth grade\nTopic: The regions of Texas and their impact on daily life\n\nSupport information:\n- Texas is divided into four major regions: the Coastal Plains, the North Central Plains, the Great Plains, and the Mountains and Basins Region.\n- Each region has different climates, natural resources, and main economic activities, such as agriculture, ranching, or oil.\n- Students must understand how the environment influences the communities where we live today."
+      }
+    },
+    {
+      "type": "situation",
+      "topic": "grouping students for reading by language proficiency or in mixed groups",
+      "task": {
+        "instructions": "Salude a la Dra. Elena Castillo por su nombre.\nIndique claramente su preferencia o recomendación entre agrupar a los estudiantes por nivel de competencia lingüística o en grupos mixtos para la lectura.\nProporcione al menos dos razones convincentes para respaldar su decisión.\nExplique cómo esta estrategia beneficia a los estudiantes, las familias o los docentes.\nAborde las consecuencias prácticas de su recomendación en un tiempo aproximado de dos minutos.",
+        "instructions_english": "Greet Dr. Elena Castillo by name.\nClearly state your preference or recommendation between grouping students by language proficiency level or in mixed groups for reading.\nProvide at least two convincing reasons to support your decision.\nExplain how this strategy benefits students, families, or teachers.\nAddress the practical consequences of your recommendation in a response of approximately two minutes.",
+        "heading": "Situación",
+        "heading_english": "Situation",
+        "content": "La Dra. Elena Castillo, directora académica del Distrito Escolar, le ha pedido a usted que recomiende un enfoque pedagógico para la instrucción de lectura en las clases bilingües.\nExisten dos alternativas bajo consideración: agrupar a los estudiantes según su nivel de competencia en el idioma para ofrecer instrucción diferenciada y dirigida, o utilizar grupos heterogéneos y mixtos que fomenten la colaboración entre pares con diferentes grados de dominio lingüístico.\nPor favor, prepare un mensaje de voz para la Dra. Castillo explicando su postura profesional sobre este asunto crucial para el rendimiento académico.",
+        "content_english": "Dr. Elena Castillo, academic director of the school district, has asked you to recommend a pedagogical approach for reading instruction in bilingual classrooms.\nThere are two alternatives under consideration: grouping students according to their language proficiency level to provide targeted, differentiated instruction, or using heterogeneous, mixed groups that encourage peer collaboration among students with varying degrees of language mastery.\nPlease prepare a voice message for Dr. Castillo explaining your professional stance on this crucial matter for academic performance.",
+        "spanish": "Salude a la Dra. Elena Castillo por su nombre.\nIndique claramente su preferencia o recomendación entre agrupar a los estudiantes por nivel de competencia lingüística o en grupos mixtos para la lectura.\nProporcione al menos dos razones convincentes para respaldar su decisión.\nExplique cómo esta estrategia beneficia a los estudiantes, las familias o los docentes.\nAborde las consecuencias prácticas de su recomendación en un tiempo aproximado de dos minutos.\n\nSituación\nLa Dra. Elena Castillo, directora académica del Distrito Escolar, le ha pedido a usted que recomiende un enfoque pedagógico para la instrucción de lectura en las clases bilingües.\nExisten dos alternativas bajo consideración: agrupar a los estudiantes según su nivel de competencia en el idioma para ofrecer instrucción diferenciada y dirigida, o utilizar grupos heterogéneos y mixtos que fomenten la colaboración entre pares con diferentes grados de dominio lingüístico.\nPor favor, prepare un mensaje de voz para la Dra. Castillo explicando su postura profesional sobre este asunto crucial para el rendimiento académico.",
+        "english": "Greet Dr. Elena Castillo by name.\nClearly state your preference or recommendation between grouping students by language proficiency level or in mixed groups for reading.\nProvide at least two convincing reasons to support your decision.\nExplain how this strategy benefits students, families, or teachers.\nAddress the practical consequences of your recommendation in a response of approximately two minutes.\n\nSituation\nDr. Elena Castillo, academic director of the school district, has asked you to recommend a pedagogical approach for reading instruction in bilingual classrooms.\nThere are two alternatives under consideration: grouping students according to their language proficiency level to provide targeted, differentiated instruction, or using heterogeneous, mixed groups that encourage peer collaboration among students with varying degrees of language mastery.\nPlease prepare a voice message for Dr. Castillo explaining your professional stance on this crucial matter for academic performance."
+      }
+    }
+  ],
+  "writing": [
+    {
+      "type": "correspondence",
+      "topic": "the principal asking teachers for ideas for Hispanic Heritage Month events",
+      "task": {
+        "instructions": "Escriba una respuesta formal en español al memorándum del director.\nUtilice un saludo formal que termine con dos puntos, como Estimado Sr. Delgado:\nResponda a cada una de las preguntas o solicitudes planteadas sobre las actividades del Mes de la Herencia Hispana.\nIncluya una conclusión y una despedida formal apropiada para un entorno escolar.",
+        "instructions_english": "Write a formal reply in Spanish to the principal's memorandum.\nUse a formal greeting that ends with a colon, such as Dear Mr. Delgado:\nRespond to each of the questions or requests raised regarding the Hispanic Heritage Month activities.\nInclude a conclusion and a formal closing appropriate for a school setting.",
+        "heading": "Memorándum del Sr. Carlos Delgado (director)",
+        "heading_english": "Memorandum from Mr. Carlos Delgado (principal)",
+        "content": "A: Maestra de cuarto grado\nDe: Carlos Delgado, director\nFecha: 15 de agosto\nAsunto: Propuestas pedagógicas para el Mes de la Herencia Hispana\n\nEstimada maestra de cuarto grado:\n\nSe acerca el Mes de la Herencia Hispana y este año queremos trascender las celebraciones superficiales para conectar los eventos con el currículo y fomentar una reflexión crítica sobre la identidad cultural en nuestra comunidad escolar en la Escuela Primaria Los Fresnos.\n\nLe escribo para pedirle sus ideas sobre cómo podemos integrar mejor las perspectivas históricas complejas de los hispanos en Texas y en los Estados Unidos.\n\nEspecíficamente, ¿qué tipo de talleres o paneles comunitarios sugeriría para involucrar a las familias de manera significativa en lugar de limitarnos a presentaciones artísticas tradicionales?\n\nAsimismo, ¿cómo recomendaría evaluar el impacto de estas actividades en el desarrollo de la conciencia intercultural de nuestros estudiantes de cuarto grado?\n\nAgradezco de antemano sus valiosas aportaciones profesionales para enriquecer nuestro plan escolar.\n\nAtentamente,\n\nCarlos Delgado\nDirector",
+        "content_english": "To: Fourth grade teacher\nFrom: Carlos Delgado, principal\nDate: August 15\nSubject: Pedagogical proposals for Hispanic Heritage Month\n\nDear fourth grade teacher:\n\nHispanic Heritage Month is approaching and this year we want to go beyond superficial celebrations to connect the events with the curriculum and foster a critical reflection on cultural identity in our school community at Los Fresnos Elementary School.\n\nI am writing to ask for your ideas on how we can better integrate the complex historical perspectives of Hispanics in Texas and the United States.\n\nSpecifically, what kind of workshops or community panels would you suggest to involve families in a meaningful way rather than limiting ourselves to traditional artistic performances?\n\nLikewise, how would you recommend evaluating the impact of these activities on the development of intercultural awareness in our fourth-grade students?\n\nI thank you in advance for your valuable professional contributions to enrich our school plan.\n\nSincerely,\n\nCarlos Delgado\nPrincipal",
+        "spanish": "Escriba una respuesta formal en español al memorándum del director.\nUtilice un saludo formal que termine con dos puntos, como Estimado Sr. Delgado:\nResponda a cada una de las preguntas o solicitudes planteadas sobre las actividades del Mes de la Herencia Hispana.\nIncluya una conclusión y una despedida formal apropiada para un entorno escolar.\n\nMemorándum del Sr. Carlos Delgado (director)\nA: Maestra de cuarto grado\nDe: Carlos Delgado, director\nFecha: 15 de agosto\nAsunto: Propuestas pedagógicas para el Mes de la Herencia Hispana\n\nEstimada maestra de cuarto grado:\n\nSe acerca el Mes de la Herencia Hispana y este año queremos trascender las celebraciones superficiales para conectar los eventos con el currículo y fomentar una reflexión crítica sobre la identidad cultural en nuestra comunidad escolar en la Escuela Primaria Los Fresnos.\n\nLe escribo para pedirle sus ideas sobre cómo podemos integrar mejor las perspectivas históricas complejas de los hispanos en Texas y en los Estados Unidos.\n\nEspecíficamente, ¿qué tipo de talleres o paneles comunitarios sugeriría para involucrar a las familias de manera significativa en lugar de limitarnos a presentaciones artísticas tradicionales?\n\nAsimismo, ¿cómo recomendaría evaluar el impacto de estas actividades en el desarrollo de la conciencia intercultural de nuestros estudiantes de cuarto grado?\n\nAgradezco de antemano sus valiosas aportaciones profesionales para enriquecer nuestro plan escolar.\n\nAtentamente,\n\nCarlos Delgado\nDirector",
+        "english": "Write a formal reply in Spanish to the principal's memorandum.\nUse a formal greeting that ends with a colon, such as Dear Mr. Delgado:\nRespond to each of the questions or requests raised regarding the Hispanic Heritage Month activities.\nInclude a conclusion and a formal closing appropriate for a school setting.\n\nMemorandum from Mr. Carlos Delgado (principal)\nTo: Fourth grade teacher\nFrom: Carlos Delgado, principal\nDate: August 15\nSubject: Pedagogical proposals for Hispanic Heritage Month\n\nDear fourth grade teacher:\n\nHispanic Heritage Month is approaching and this year we want to go beyond superficial celebrations to connect the events with the curriculum and foster a critical reflection on cultural identity in our school community at Los Fresnos Elementary School.\n\nI am writing to ask for your ideas on how we can better integrate the complex historical perspectives of Hispanics in Texas and the United States.\n\nSpecifically, what kind of workshops or community panels would you suggest to involve families in a meaningful way rather than limiting ourselves to traditional artistic performances?\n\nLikewise, how would you recommend evaluating the impact of these activities on the development of intercultural awareness in our fourth-grade students?\n\nI thank you in advance for your valuable professional contributions to enrich our school plan.\n\nSincerely,\n\nCarlos Delgado\nPrincipal"
+      }
+    },
+    {
+      "type": "lesson_plan",
+      "topic": "2nd grade, mathematics: telling time to the hour and half hour",
+      "task": {
+        "instructions": "Escriba un plan de clase detallado en español para su aula bilingüe de segundo grado.\nSu plan de clase debe incorporar una perspectiva pedagógica matizada sobre la integración de conceptos abstractos en el tiempo y el desarrollo del pensamiento espacial.\nIncluya obligatoriamente las siguientes cinco categorías:\n- Grado escolar\n- Vocabulario\n- Materiales\n- Procedimientos\n- Evaluación\nAsegúrese de que los procedimientos demuestren cómo facilitar la comprensión conceptual y que la evaluación mida de manera precisa el logro del objetivo establecido.",
+        "instructions_english": "Write a detailed lesson plan in Spanish for your second-grade bilingual classroom.\nYour lesson plan must incorporate a nuanced pedagogical perspective on integrating abstract concepts of time and the development of spatial thinking.\nYou must include the following five categories:\n- Grade level\n- Vocabulary\n- Materials\n- Procedures\n- Evaluation\nEnsure that the procedures demonstrate how to facilitate conceptual understanding and that the evaluation accurately measures the achievement of the stated objective.",
+        "heading": "Plan de clase",
+        "heading_english": "Lesson plan",
+        "content": "Grado: Segundo grado\nMateria: Matemáticas\nTEKS: TEKS §111.4 - Matemáticas, 2.º grado\nTema: Medición del tiempo en horas y medias horas usando relojes analógicos y digitales\nObjetivo: Los estudiantes explicarán y demostrarán la hora en punto y la media hora utilizando las posiciones de las manecillas del reloj analógico, articulando el razonamiento matemático con precisión.",
+        "content_english": "Grade: Second grade\nSubject: Mathematics\nTEKS: TEKS §111.4 - Mathematics, 2nd grade\nTopic: Telling time to the hour and half hour using analog and digital clocks\nObjective: Students will explain and demonstrate time to the hour and half hour using the positions of analog clock hands, articulating mathematical reasoning with precision.",
+        "spanish": "Escriba un plan de clase detallado en español para su aula bilingüe de segundo grado.\nSu plan de clase debe incorporar una perspectiva pedagógica matizada sobre la integración de conceptos abstractos en el tiempo y el desarrollo del pensamiento espacial.\nIncluya obligatoriamente las siguientes cinco categorías:\n- Grado escolar\n- Vocabulario\n- Materiales\n- Procedimientos\n- Evaluación\nAsegúrese de que los procedimientos demuestren cómo facilitar la comprensión conceptual y que la evaluación mida de manera precisa el logro del objetivo establecido.\n\nPlan de clase\nGrado: Segundo grado\nMateria: Matemáticas\nTEKS: TEKS §111.4 - Matemáticas, 2.º grado\nTema: Medición del tiempo en horas y medias horas usando relojes analógicos y digitales\nObjetivo: Los estudiantes explicarán y demostrarán la hora en punto y la media hora utilizando las posiciones de las manecillas del reloj analógico, articulando el razonamiento matemático con precisión.",
+        "english": "Write a detailed lesson plan in Spanish for your second-grade bilingual classroom.\nYour lesson plan must incorporate a nuanced pedagogical perspective on integrating abstract concepts of time and the development of spatial thinking.\nYou must include the following five categories:\n- Grade level\n- Vocabulary\n- Materials\n- Procedures\n- Evaluation\nEnsure that the procedures demonstrate how to facilitate conceptual understanding and that the evaluation accurately measures the achievement of the stated objective.\n\nLesson plan\nGrade: Second grade\nSubject: Mathematics\nTEKS: TEKS §111.4 - Mathematics, 2nd grade\nTopic: Telling time to the hour and half hour using analog and digital clocks\nObjective: Students will explain and demonstrate time to the hour and half hour using the positions of analog clock hands, articulating mathematical reasoning with precision."
+      }
+    }
+  ]
+}
