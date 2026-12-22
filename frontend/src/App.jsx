@@ -277,6 +277,9 @@ function App() {
   }
 
   const SESSION_ID = user.session_id
+  // ponytail: no real logins in DEV_MODE, so give each tab its own assessment id: a new tab
+  // starts fresh and can't see the last person's results. Drop once CAS login is on.
+  const ASSESSMENT_ID = user.dev_mode ? devAssessmentId() : SESSION_ID
 
   return (
     <div className="app">
@@ -431,7 +434,7 @@ function App() {
       {/* Main content */}
       <main id="main" className="screen-area" tabIndex={0}>
         <h1 className="sr-only">{`Avanza Español: ${tabLabels[activeTab]}`}</h1>
-        {activeTab === 'assessment' && <AssessmentScreen sessionId={SESSION_ID} lang={labelLanguage} />}
+        {activeTab === 'assessment' && <AssessmentScreen sessionId={ASSESSMENT_ID} lang={labelLanguage} />}
         {activeTab === 'chat'      && <ChatScreen      level={userLevel} sessionId={SESSION_ID} lang={labelLanguage} />}
         {activeTab === 'flashcard' && <FlashcardScreen level={userLevel} sessionId={SESSION_ID} lang={labelLanguage} />}
         {activeTab === 'quiz'      && <QuizScreen      level={userLevel} sessionId={SESSION_ID} quizType="grammar" lang={labelLanguage} />}
@@ -452,3 +455,9 @@ function App() {
 }
 
 export default App
+
+function devAssessmentId() {
+  let id = sessionStorage.getItem('assessmentId')
+  if (!id) sessionStorage.setItem('assessmentId', id = `guest_${crypto.randomUUID()}`)
+  return id
+}
